@@ -51,7 +51,7 @@ info:
       rtitle: "OWASP Web Security Testing Guide"
     - rlink: "https://owasp.org/www-project-application-security-verification-standard/"
       rtitle: "OWASP Application Security Verification Standard (ASVS)"
-    - rlink: "http://www.pentest-standard.org/index.php/Main_Page"
+    - rlink: "https://web.archive.org/web/20261001065739/http://www.pentest-standard.org/index.php/Main_Page"
       rtitle: "Penetration Testing Execution Standard (PTES)"
     - rlink: "https://codeql.github.com/"
       rtitle: "CodeQL by GitHub"
@@ -87,7 +87,7 @@ These checks must **pass (green) on your main branch**, and your report must lin
 
 ### 3. Penetration Test (Verification)
 
-Conduct a penetration test following a **documented methodology** -- the [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/) or the [PTES](http://www.pentest-standard.org/index.php/Main_Page). Define and state your **scope** and **rules of engagement** first (only test systems you are authorized to test). For each finding, record:
+Conduct a penetration test following a **documented methodology** -- the [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/) or the [PTES](https://web.archive.org/web/20261001065739/http://www.pentest-standard.org/index.php/Main_Page). Define and state your **scope** and **rules of engagement** first (only test systems you are authorized to test). For each finding, record:
 
 * reproduction steps and evidence (request/response, screenshot, or script);
 * the vulnerability class (OWASP/CWE);

@@ -196,6 +196,7 @@ schedule:
       - dtitle: "Homework Assignment: Warmup Handed Out"
         dlink: "./Assignments/Warmup"
         points: 10
+        rubricpath: "_pages/Assignments/asmt-warmup.md"
   - week: "0"
     date: "2"
     title: "Introduction"
@@ -205,6 +206,7 @@ schedule:
         dlink: "./Assignments/Participation/PreAssessment"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Assignments/Participation/participation-preassessment.md"
   - week: "1"
     date: "0"
     title: "Software Project Brainstorm"
@@ -224,6 +226,7 @@ schedule:
       - dtitle: "Homework Assignment: Warmup Due"
         dlink: "./Assignments/Warmup"
         points: 10
+        rubricpath: "_pages/Assignments/asmt-warmup.md"
       - dtitle: "Software Requirements Report: Project Concept (Requirements Part 1) First Draft Due"
         dlink: "./Project/Requirements"
         points: 9
@@ -238,9 +241,11 @@ schedule:
         dlink: "./Assignments/Participation/PreAssessment"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Assignments/Participation/participation-preassessment.md"
       - dtitle: "Homework Assignment: git Handed Out"
         dlink: "./Assignments/git"
         points: 100
+        rubricpath: "_pages/Assignments/assignment-git.md"
   - week: "3"
     date: "0"
     title: "Software Engineering: from Waterfall to Agile"
@@ -269,6 +274,7 @@ schedule:
       - dtitle: "Homework Assignment: git Due"
         dlink: "./Assignments/git"
         points: 100
+        rubricpath: "_pages/Assignments/assignment-git.md"
       - dtitle: "Homework Assignment: Weekly Standup Reflection Handed Out"
         dlink: "./Assignments/StandupReflection"
         points: 10
@@ -326,6 +332,7 @@ schedule:
         dlink: "./Assignments/Participation/SelfAssessment"
         points: 10
         submission_types: "written"    
+        rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
       - dtitle: "Objects/API Summary: Objects/API Summary Report First Draft Due"
         dlink: "./Project/Design"
         points: 9
@@ -403,6 +410,7 @@ schedule:
         dlink: "./Assignments/Participation/SelfAssessment"
         points: 10
         submission_types: "written"      
+        rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
   - week: "10"
     date: "0"
     title: "GUI"
@@ -464,6 +472,7 @@ schedule:
         dlink: "./Assignments/Participation/SecurityQuiz"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Assignments/Participation/participation-securityquiz.md"
       - dtitle: "Secure Code Review Assessment Handed Out"
         dlink: "./Assignments/SecurityCodeReview"
         points: 100
@@ -503,6 +512,7 @@ schedule:
         dlink: "./Assignments/Participation/SecurityQuiz"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Assignments/Participation/participation-securityquiz.md"
       - dtitle: "Homework Assignment: Securing Your Software First Draft Due"
         dlink: "./Assignments/Security"
         points: 9
@@ -516,6 +526,7 @@ schedule:
         dlink: "./Project/DocumentationFinalReport"
         points: 100
         submission_types: "written"
+        rubricpath: "_pages/Project/project-documentationfinalreport.md"
   - week: "12"
     date: "2"
     title: "Project Workshop"
@@ -541,6 +552,7 @@ schedule:
       - dtitle: "Final Presentation: Code and Presentation Handed Out"
         dlink: "./Project/Presentation"
         points: 100
+        rubricpath: "_pages/Project/project-presentation.md"
   - week: "13"
     date: "2"
     title: "Project Workshop"
@@ -549,6 +561,7 @@ schedule:
         dlink: "./Assignments/Participation/SelfAssessment"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
   - week: "14"
     date: "0"
     title: "Project Workshop"
@@ -557,6 +570,7 @@ schedule:
         dlink: "./Assignments/PeerReview"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Assignments/assignment-peerreview.md"
   - week: "14"
     date: "1"
     title: "Project Workshop"
@@ -568,6 +582,7 @@ schedule:
         dlink: "./Project/DocumentationFinalReport"
         points: 100
         submission_types: "written"
+        rubricpath: "_pages/Project/project-documentationfinalreport.md"
       - dtitle: "Cybersecurity Capstone (Optional Specialization) Due"
         dlink: "./Assignments/SecurityCapstone"
         points: 100
@@ -581,6 +596,7 @@ schedule:
         dlink: "./Assignments/Participation/SelfAssessment"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
   - week: "15"
     date: "1"
     title: "Project Workshop"
@@ -588,11 +604,13 @@ schedule:
       - dtitle: "Final Presentation: Code and Presentation Due"
         dlink: "./Project/Presentation"
         points: 100
+        rubricpath: "_pages/Project/project-presentation.md"
       - dtitle: "Peer Review: Peer Review Survey Due"
         dlink: "./Assignments/PeerReview"
         points: 10
         submission_types: "written"
             
+        rubricpath: "_pages/Assignments/assignment-peerreview.md"
 university:
   semester: "Spring"
   academicyear: "2024-25"

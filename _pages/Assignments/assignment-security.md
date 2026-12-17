@@ -17,55 +17,121 @@ info:
   first_draft:
     description: "A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft."
     rubric:
-      - description: "Plan"
-        one: "No plan yet."
-        two: "A plan with gaps: some steps, but not how you will test them."
-        three: "A clear plan: the steps, the data you need, and how you will check it works."
+      - description: "Plan for the four fixes"
+        one: "No plan for the four fixes"
+        two: "A plan for some fixes, without how you will check each works"
+        three: "A plan names the dependency, injection, access-control, and secret you will fix and how you will check each"
       - description: "Working start"
-        one: "Little or no code runs yet."
-        two: "Part of the program runs, or it runs only on the simplest case."
-        three: "The core of the program runs on a simple case, and you can show it."
-      - description: "Questions for feedback"
-        one: "No questions or notes."
-        two: "A question or a blocker is described, but not what you tried."
-        three: "Specific questions about what is hard, with what you already tried."
+        one: "No fix is started"
+        two: "One or two fixes are started, and the build or tests do not yet pass"
+        three: "At least one fix is working with its before and after captured, and the build and tests pass"
+      - description: "Documentation and questions"
+        one: "No notes or questions"
+        two: "Notes exist but no OWASP category or question for feedback"
+        three: "Notes name the OWASP category for each fix and ask specific questions about what is hard"
+      - description: "Submitted on time"
+        one: "Submitted more than 4 days after the due date, or not at all"
+        two: "Submitted 1 to 4 days after the due date"
+        three: "Submitted on or before the due date"
+      - description: "Files and organization"
+        one: "Most required items are missing (the draft report and any links), or the layout is hard to follow"
+        two: "Most items are present (the draft report and any links), with some clutter (unrelated files or junk) or an unclear layout"
+        three: "Every item is present (the draft report and any links), in a clear order, with nothing extraneous (unrelated files or junk)"
+      - description: "Naming"
+        one: "Names are generic or ignore the course report names"
+        two: "Some names follow the course report names, others are generic"
+        three: "Every file and heading is named as the course report names asks"
   rubric:
-  - weight: 18
-    description: Dependency Remediation (OWASP A06)
-    preemerging: No dependency scan was run, or no evidence of scanning is provided
-    beginning: A dependency scan (Dependabot, npm audit, or equivalent) was run and its output is included, but no flagged dependency was remediated
-    progressing: A dependency scan was run and at least one flagged dependency was updated or replaced, with the advisory referenced
-    proficient: A dependency scan was run, at least one flagged dependency was remediated with the CVE/advisory and severity cited, and the project still builds and passes its tests after the change
-  - weight: 22.5
-    description: Injection Fix (OWASP A03)
-    preemerging: No injection-class issue is identified or the change does not address one
-    beginning: An injection-class issue is identified but the fix is incomplete or still concatenates untrusted input into executable code
-    progressing: One injection-class issue is fixed by parameterizing the query (or equivalent encoding/escaping), with a brief explanation of the root cause
-    proficient: One injection-class issue is fixed with a parameterized query (or appropriate output encoding), the root cause is explained, and the writeup notes why input validation alone would be insufficient
-  - weight: 22.5
-    description: Access-Control Fix (OWASP A01)
-    preemerging: No authorization concern is identified or addressed
-    beginning: An authorization concern is identified but the added check is missing, incorrect, or enforced in the wrong layer
-    progressing: An ownership/authorization check is added so a user can only act on their own resources, enforced in an appropriate layer
-    proficient: An ownership/authorization check is added and enforced in the correct layer, distinguishes authentication from authorization in the writeup, and is covered by a test demonstrating that another user is denied
-  - weight: 18
-    description: Secrets Management (OWASP A02/A05)
-    preemerging: A secret remains hardcoded in source, or no secret handling is addressed
-    beginning: A hardcoded secret is identified but is not fully removed from source or from version-control history
-    progressing: A hardcoded secret is moved to an environment variable or secrets store and excluded via .gitignore
-    proficient: A hardcoded secret is moved out of source, excluded from version control, loaded from the environment (or CI secrets), and the writeup explains the risk of committing secrets and what to do if one is leaked
-  - weight: 9
-    description: Before/After Writeup
-    preemerging: No writeup, or the writeup does not let a reviewer understand what changed
-    beginning: The writeup lists changes but without clear before/after evidence
-    progressing: Each fix has a clear before/after (code snippet, screenshot, or diff) that a reviewer can follow
-    proficient: Each fix has a clear before/after with the vulnerability category (OWASP/CWE) named, and the writeup connects each fix to a threat from your STRIDE model
-  - weight: 10
+  - weight: !!int "12"
+    description: "Dependency remediation (OWASP A06)"
+    preemerging: "No vulnerable dependency is identified or updated"
+    beginning: "A dependency is updated, but without a scan result or advisory, or the project no longer builds"
+    progressing: "A flagged dependency is updated and the project builds, but the CVE or severity is not cited"
+    proficient: "Dependabot or an audit tool flags a dependency, the dependency is updated or replaced, the build and tests still pass, and the advisory (CVE) and severity are cited"
+  - weight: !!int "12"
+    description: "Injection fix (OWASP A03)"
+    preemerging: "No injection vulnerability is identified"
+    beginning: "An injection point is identified but not fixed, or is fixed only by rejecting characters"
+    progressing: "A query is converted to a parameterized one, but the root cause is not explained"
+    proficient: "Untrusted input concatenated into a query or command is converted to a parameterized query, the root cause is explained in one or two sentences, and you say why input validation alone is fragile"
+  - weight: !!int "12"
+    description: "Access-control fix (OWASP A01)"
+    preemerging: "No access-control weakness is identified"
+    beginning: "A weakness is identified but no check is added, or the check is in the wrong layer"
+    progressing: "An ownership check is added, but there is no test, or authentication and authorization are not distinguished"
+    proficient: "An ownership or authorization check is added in the appropriate layer, a test shows that a different user is denied, and the writeup distinguishes authentication from authorization"
+  - weight: !!int "12"
+    description: "Secrets management (OWASP A02/A05)"
+    preemerging: "No hardcoded secret is identified"
+    beginning: "A secret is identified but still appears in source, or is only moved to another committed file"
+    progressing: "The secret is moved to an environment variable or CI secret, but the old value remains in the code or history, or the .gitignore is missing"
+    proficient: "A hardcoded secret is moved to an environment variable (.env excluded by .gitignore) or a CI secrets store, the risk (CWE-798) is explained, and you say what you would do if a secret leaked"
+  - weight: !!int "5"
+    description: "Before and after evidence"
+    preemerging: "No before/after is shown"
+    beginning: "Before/after is shown for fewer than 3 of the 4 fixes"
+    progressing: "Before/after is shown for all four fixes, but some are screenshots too small to read"
+    proficient: "Each of the four fixes has a before/after snippet, diff, or screenshot that clearly shows the vulnerable and the fixed state"
+  - weight: !!int "5"
+    description: "OWASP, CWE, and STRIDE mapping"
+    preemerging: "No category is named for the fixes"
+    beginning: "OWASP categories are named for some fixes only"
+    progressing: "Every fix names its OWASP category, with CWE identifiers for some"
+    proficient: "Every fix names its OWASP category and, where available, its CWE, and connects to a threat from your STRIDE threat model"
+  - weight: !!int "4"
+    description: "Build and tests still pass"
+    preemerging: "The project does not build"
+    beginning: "The project builds but tests fail"
+    progressing: "The project builds and existing tests pass, but there is no new test"
+    proficient: "The project builds and its test suite, including the new access-control test from task 3, passes"
+  - weight: !!int "10"
     description: "Use of first-draft feedback"
     preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
     beginning: "The feedback is mentioned, but the revision changes little."
     progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
     proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
+  - weight: !!int "5"
+    description: "Submitted on time"
+    preemerging: "The submission arrived after the deliverable closed (10 days past the due date, or in finals week), or never arrived, so it earns no credit"
+    beginning: "The submission arrived 5 to 10 days after the due date, so the late penalty of 10% per day is at least 50%"
+    progressing: "The submission arrived 1 to 4 days after the due date, so the late penalty of 10% per day applies"
+    proficient: "The submission is time-stamped on or before the due date and time, with no late penalty"
+  - weight: !!int "4"
+    description: "Submission logistics"
+    preemerging: "Nothing is in your project repository, linked from your project website, or the grader cannot open what was submitted"
+    beginning: "Something was submitted, but it is in the wrong place or format, or several of these checks fail: the report link opens for the grader, the repository is shared, and the right project is linked"
+    progressing: "Submitted in your project repository, linked from your project website with at most one small slip in these checks: the report link opens for the grader, the repository is shared, and the right project is linked"
+    proficient: "Submitted once, in your project repository, linked from your project website, and every check passes: the report link opens for the grader, the repository is shared, and the right project is linked"
+  - weight: !!int "5"
+    description: "Documentation"
+    preemerging: "There is no report, so a reader cannot tell how to read, build, or run the work"
+    beginning: "The report is present but thin, and parts are missing or hard to follow: each fix has a short writeup, and the README says how to run the build, the tests, and set the environment variable"
+    progressing: "The report covers most of what a reader needs (each fix has a short writeup, and the README says how to run the build, the tests, and set the environment variable), with one or two gaps or unclear steps"
+    proficient: "The report is complete and clear (each fix has a short writeup, and the README says how to run the build, the tests, and set the environment variable), so a reader who has never seen the work can follow it without asking"
+  - weight: !!int "4"
+    description: "All required files included"
+    preemerging: "Most of the required items are missing: the report with four before/after entries, the code changes, the new test, and the .gitignore entry"
+    beginning: "Several required items are missing or will not open: the report with four before/after entries, the code changes, the new test, and the .gitignore entry"
+    progressing: "All but one of the required items are present and open: the report with four before/after entries, the code changes, the new test, and the .gitignore entry"
+    proficient: "Every required item is present and opens: the report with four before/after entries, the code changes, the new test, and the .gitignore entry"
+  - weight: !!int "3"
+    description: "Nothing extraneous"
+    preemerging: "The submission is cluttered with unrelated material (build output, node_modules, an .env file with real values, or a secret in the repository), or contains a secret or password"
+    beginning: "Several unneeded items are included (build output, node_modules, an .env file with real values, or a secret in the repository), or old and duplicate copies sit beside the final version"
+    progressing: "One or two unneeded items are included (build output, node_modules, an .env file with real values, or a secret in the repository), with no secrets"
+    proficient: "Only what the assignment asks for is included: no build output, node_modules, an .env file with real values, or a secret in the repository, no duplicates or old copies, and no secrets"
+  - weight: !!int "4"
+    description: "Organization"
+    preemerging: "The report has no visible structure, so the grader must hunt for each part"
+    beginning: "The report has some structure, but the order is illogical or formatting changes from section to section"
+    progressing: "The report follows a sensible order with headings or folders, with a few inconsistencies"
+    proficient: "The report follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
+  - weight: !!int "3"
+    description: "Naming"
+    preemerging: "Names of files, branches, and commits do not let the grader tell what each is (the project's conventions, with a commit per fix named for the fix is ignored)"
+    beginning: "Some files, branches, and commits follow the project's conventions, with a commit per fix named for the fix, but many names are generic (for example final2, untitled, or doc1)"
+    progressing: "Most files, branches, and commits follow the project's conventions, with a commit per fix named for the fix, with one or two unclear names"
+    proficient: "All files, branches, and commits are named as the project's conventions, with a commit per fix named for the fix asks, and each name says what the item is"
   readings:
     - rlink: "https://owasp.org/www-project-top-ten/"
       rtitle: "OWASP Top 10"

@@ -15,36 +15,138 @@ info:
     - To remediate discovered vulnerabilities and report the engagement in a professional format validated against the OWASP Application Security Verification Standard (ASVS)
 
   rubric:
-  - weight: 20
-    description: Threat Model and Data-Flow Diagram
-    preemerging: No threat model is provided, or it is a list of generic risks not tied to the system
-    beginning: A partial threat model is provided but lacks a data-flow diagram or applies STRIDE to only part of the system
-    progressing: A data-flow diagram identifies trust boundaries, and STRIDE is applied to the major components with plausible threats and mitigations
-    proficient: A clear data-flow diagram marks every trust boundary, STRIDE is applied systematically to each element and data flow, threats are prioritized, and each carries a mapped mitigation (OWASP/CWE) and a link to where it is (or will be) addressed
-  - weight: 20
-    description: Automated Scanning in CI (Static Analysis and Dependencies)
-    preemerging: No automated security scanning is present in the pipeline
-    beginning: A scanner (CodeQL, Semgrep, or dependency review) is configured but does not run on push or is failing on the main branch
-    progressing: Static analysis and dependency scanning run on each push and pass on the main branch, with findings triaged
-    proficient: Static analysis and dependency scanning both run on each push, gate the pipeline, pass on the main branch with a linked run, and the report explains how triaged findings were resolved or justified as accepted risk
-  - weight: 25
-    description: Penetration Test Methodology and Findings
-    preemerging: No penetration testing was performed, or testing is undocumented and not reproducible
-    beginning: Some testing was performed but without a stated methodology, or findings lack evidence or severity ratings
-    progressing: Testing follows a documented methodology (OWASP Testing Guide or PTES), and each finding has evidence, a CVSS severity, and reproduction steps
-    proficient: Testing follows a documented methodology with defined scope and rules of engagement, and each finding has evidence, reproduction steps, a CVSS vector and score, and an assessed impact tied to the CIA triad
-  - weight: 20
-    description: Remediation and Security Regression Tests
-    preemerging: Findings were not remediated and no security tests were added
-    beginning: Some findings were remediated but without tests, or abuse-case tests exist but do not cover the findings
-    progressing: The significant findings are remediated and each is covered by an abuse-case regression test that fails before the fix and passes after
-    proficient: Findings are remediated by severity order, each is covered by an abuse-case regression test wired into CI, and the report demonstrates the before/after (failing then passing) for each
-  - weight: 15
-    description: Security Report and ASVS Validation
-    preemerging: No report, or the report does not follow a recognizable professional structure
-    beginning: A report exists but omits key sections (scope, methodology, findings, remediation) or does not reference ASVS
-    progressing: The report follows a professional structure and maps the system against a chosen OWASP ASVS level
-    proficient: The report follows a professional pentest structure with an executive summary and technical detail, maps the system against a justified ASVS level with per-requirement pass/fail, and states residual risk and next steps
+  - weight: !!int "6"
+    description: "Data-flow diagram with trust boundaries"
+    preemerging: "No data-flow diagram is provided"
+    beginning: "A diagram is provided but shows only part of the system or marks no trust boundaries"
+    progressing: "A diagram shows the major components and flows and marks most trust boundaries (browser to server, server to database)"
+    proficient: "A clear diagram shows every component, data store, and flow, and marks every trust boundary where data crosses from less-trusted to more-trusted"
+  - weight: !!int "8"
+    description: "STRIDE applied to each element and flow"
+    preemerging: "No threat model is provided, or it lists generic risks not tied to the system"
+    beginning: "STRIDE is applied to only part of the system, or threats are not tied to elements"
+    progressing: "STRIDE is applied to the major components with plausible threats and mitigations"
+    proficient: "STRIDE is applied systematically to each element and data flow, each threat names the CIA property it violates, is prioritized, and carries a mapped mitigation (OWASP and CWE) and where it is addressed"
+  - weight: !!int "5"
+    description: "Static analysis (SAST) in CI"
+    preemerging: "No static analysis is configured"
+    beginning: "CodeQL or Semgrep is configured but does not run on push"
+    progressing: "Static analysis runs on each push, but findings are not triaged"
+    proficient: "CodeQL or Semgrep runs on every push, gates the pipeline, and its findings are triaged as fixed or accepted risk with a reason"
+  - weight: !!int "5"
+    description: "Dependency and supply-chain scanning in CI"
+    preemerging: "No dependency scanning is configured"
+    beginning: "A scanner (Dependabot, npm audit, or dependency review) is configured but does not run on push"
+    progressing: "Dependency scanning runs on each push, but findings are not triaged"
+    proficient: "Dependency scanning runs on every push, gates the pipeline, and each finding is fixed or justified as accepted risk"
+  - weight: !!int "4"
+    description: "Passing CI run on the main branch"
+    preemerging: "The security checks fail on main, or no run exists"
+    beginning: "The checks pass on a branch but not on main"
+    progressing: "The checks pass on main, but the report does not link the run"
+    proficient: "The security checks pass on main, and the report links to the passing run"
+  - weight: !!int "4"
+    description: "Scope and rules of engagement"
+    preemerging: "No scope or rules of engagement are stated"
+    beginning: "Scope is stated without rules of engagement, or covers systems you are not authorized to test"
+    progressing: "Scope and rules of engagement are stated before testing"
+    proficient: "Scope, authorization, and rules of engagement are stated first, and only authorized systems are tested"
+  - weight: !!int "4"
+    description: "Documented methodology"
+    preemerging: "No methodology is stated and testing cannot be repeated"
+    beginning: "Testing is described but not tied to a methodology"
+    progressing: "The OWASP Web Security Testing Guide or PTES is named and followed in part"
+    proficient: "The OWASP Web Security Testing Guide or PTES is followed, with the phases or test categories listed so a reader can repeat the test"
+  - weight: !!int "6"
+    description: "Findings with evidence and reproduction steps"
+    preemerging: "No findings are reported"
+    beginning: "Findings are listed without evidence or steps"
+    progressing: "Most findings have evidence (request and response, screenshot, or script) and reproduction steps"
+    proficient: "Every finding has evidence, reproduction steps, and its vulnerability class (OWASP and CWE), and a reader can reproduce each"
+  - weight: !!int "5"
+    description: "CVSS rating and CIA impact"
+    preemerging: "No severity rating is given"
+    beginning: "Severities are given without a CVSS vector"
+    progressing: "Most findings have a CVSS vector and score, with impact described in general terms"
+    proficient: "Every finding has a CVSS vector and score and an impact described in terms of confidentiality, integrity, and availability"
+  - weight: !!int "6"
+    description: "Remediation in severity order"
+    preemerging: "No findings are remediated"
+    beginning: "Some findings are remediated, but not the most severe first"
+    progressing: "The significant findings are remediated, mostly in severity order"
+    proficient: "Findings are remediated in severity order (highest CVSS first), and the remediation of each is described in the report"
+  - weight: !!int "5"
+    description: "Abuse-case regression tests that fail before and pass after"
+    preemerging: "No abuse-case tests are added"
+    beginning: "Abuse-case tests exist but do not cover the findings"
+    progressing: "Each significant finding has an abuse-case test, but the failing-before run is not shown"
+    proficient: "Each remediated finding has an abuse-case test of what must not be allowed, and the report shows it failing before the fix and passing after"
+  - weight: !!int "3"
+    description: "Abuse-case tests run in CI"
+    preemerging: "The tests do not run in CI"
+    beginning: "Some tests run in CI"
+    progressing: "Most tests run in CI and pass"
+    proficient: "All abuse-case tests run in CI on every push and pass, so a fixed vulnerability cannot silently return"
+  - weight: !!int "3"
+    description: "Executive summary"
+    preemerging: "No executive summary"
+    beginning: "A summary is present but is too technical or omits the headline risks"
+    progressing: "A non-technical summary names what was assessed and the main risks"
+    proficient: "A non-technical summary states what was assessed, the headline risks, and their business and user impact"
+  - weight: !!int "5"
+    description: "ASVS validation"
+    preemerging: "No ASVS mapping is given"
+    beginning: "ASVS is mentioned without a level or a mapping"
+    progressing: "An ASVS level is chosen and some requirements are marked pass or fail"
+    proficient: "An ASVS level is chosen and justified, and pass or fail is recorded for each of its requirements against your system"
+  - weight: !!int "3"
+    description: "Residual risk and next steps"
+    preemerging: "No residual risk is stated"
+    beginning: "Residual risk is mentioned without detail"
+    progressing: "Remaining risks are listed"
+    proficient: "Remaining risks are listed with their severity and the next steps to address them"
+  - weight: !!int "5"
+    description: "Submitted on time"
+    preemerging: "The submission arrived after the deliverable closed (10 days past the due date, or in finals week), or never arrived, so it earns no credit"
+    beginning: "The submission arrived 5 to 10 days after the due date, so the late penalty of 10% per day is at least 50%"
+    progressing: "The submission arrived 1 to 4 days after the due date, so the late penalty of 10% per day applies"
+    proficient: "The submission is time-stamped on or before the due date and time, with no late penalty"
+  - weight: !!int "4"
+    description: "Submission logistics"
+    preemerging: "Nothing is in your project repository, linked from your project website, or the grader cannot open what was submitted"
+    beginning: "Something was submitted, but it is in the wrong place or format, or several of these checks fail: the report, diagram, CI run, and test links all open for the grader, and testing used only authorized systems"
+    progressing: "Submitted in your project repository, linked from your project website with at most one small slip in these checks: the report, diagram, CI run, and test links all open for the grader, and testing used only authorized systems"
+    proficient: "Submitted once, in your project repository, linked from your project website, and every check passes: the report, diagram, CI run, and test links all open for the grader, and testing used only authorized systems"
+  - weight: !!int "5"
+    description: "Documentation"
+    preemerging: "There is no report, so a reader cannot tell how to read, build, or run the work"
+    beginning: "The report is present but thin, and parts are missing or hard to follow: it follows a professional structure (summary, scope, methodology, findings, remediation, ASVS, residual risk) and everything is reproducible from it"
+    progressing: "The report covers most of what a reader needs (it follows a professional structure (summary, scope, methodology, findings, remediation, ASVS, residual risk) and everything is reproducible from it), with one or two gaps or unclear steps"
+    proficient: "The report is complete and clear (it follows a professional structure (summary, scope, methodology, findings, remediation, ASVS, residual risk) and everything is reproducible from it), so a reader who has never seen the work can follow it without asking"
+  - weight: !!int "4"
+    description: "All required files included"
+    preemerging: "Most of the required items are missing: the report, the threat-model diagram, links to a passing CI run, and links to the abuse-case tests"
+    beginning: "Several required items are missing or will not open: the report, the threat-model diagram, links to a passing CI run, and links to the abuse-case tests"
+    progressing: "All but one of the required items are present and open: the report, the threat-model diagram, links to a passing CI run, and links to the abuse-case tests"
+    proficient: "Every required item is present and opens: the report, the threat-model diagram, links to a passing CI run, and links to the abuse-case tests"
+  - weight: !!int "3"
+    description: "Nothing extraneous"
+    preemerging: "The submission is cluttered with unrelated material (build output, exploit tools or captured data not needed to reproduce, real credentials, or personal data), or contains a secret or password"
+    beginning: "Several unneeded items are included (build output, exploit tools or captured data not needed to reproduce, real credentials, or personal data), or old and duplicate copies sit beside the final version"
+    progressing: "One or two unneeded items are included (build output, exploit tools or captured data not needed to reproduce, real credentials, or personal data), with no secrets"
+    proficient: "Only what the assignment asks for is included: no build output, exploit tools or captured data not needed to reproduce, real credentials, or personal data, no duplicates or old copies, and no secrets"
+  - weight: !!int "4"
+    description: "Organization"
+    preemerging: "The report and repository has no visible structure, so the grader must hunt for each part"
+    beginning: "The report and repository has some structure, but the order is illogical or formatting changes from section to section"
+    progressing: "The report and repository follows a sensible order with headings or folders, with a few inconsistencies"
+    proficient: "The report and repository follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
+  - weight: !!int "3"
+    description: "Naming"
+    preemerging: "Names of files and tests do not let the grader tell what each is (clear names (for example, threat-model.png and test names that say the abuse case) is ignored)"
+    beginning: "Some files and tests follow clear names (for example, threat-model.png and test names that say the abuse case), but many names are generic (for example final2, untitled, or doc1)"
+    progressing: "Most files and tests follow clear names (for example, threat-model.png and test names that say the abuse case), with one or two unclear names"
+    proficient: "All files and tests are named as clear names (for example, threat-model.png and test names that say the abuse case) asks, and each name says what the item is"
 
   readings:
     - rlink: "https://owasp.org/www-project-web-security-testing-guide/"

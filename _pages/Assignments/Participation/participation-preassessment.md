@@ -70,10 +70,10 @@ info:
     proficient: "The the reflection follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
   - weight: !!int "3"
     description: "Naming"
-    preemerging: "Names of the file or page do not let the grader tell what each is (a clear name such as lastname_preassessment is ignored)"
-    beginning: "Some the file or page follow a clear name such as lastname_preassessment, but many names are generic (for example final2, untitled, or doc1)"
-    progressing: "Most the file or page follow a clear name such as lastname_preassessment, with one or two unclear names"
-    proficient: "All the file or page are named as a clear name such as lastname_preassessment asks, and each name says what the item is"
+    preemerging: "Names follow neither the names the assignment specifies nor a consistent convention, so the grader cannot tell what each item is"
+    beginning: "Some names follow the names the assignment specifies or a consistent convention you chose, but many are generic (for example final2, untitled, or doc1)"
+    progressing: "Most names follow the names the assignment specifies or a consistent convention you chose, with one or two unclear names"
+    proficient: "Every name follows the names the assignment specifies or, where it specifies none, a reasonable convention you chose and applied consistently, and each name says what the item is"
   
 tags:
   - participation
@@ -89,3 +89,11 @@ At the pre-assessment stage, you should consider and discuss the ways in which y
 Please refer to the [Self-Assessment](./SelfAssessment) that you will complete later to get a better idea of the reflections you'll be doing.
 
 [^1]: This evaluation is adapted heavily from materials provided courtesy of Dr. Abby Kluchin
+
+## What to Turn In
+
+1. Submit one short document (about one page is fine) with your name on it. Submit it in Canvas, unless your instructor names the class notebook as the place in class.
+2. Include the ways you are most comfortable contributing, at least two areas where you plan to emphasize your contributions, and one area you plan to develop with me. Use a clear heading for each.
+3. Leave out a self-assigned grade (it is not asked for at this step), unrelated attachments, and duplicate copies.
+
+Name your file clearly. Keep a copy for yourself, because you will refer to these goals in your self-assessments.

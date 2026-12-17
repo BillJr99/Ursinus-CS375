@@ -158,10 +158,10 @@ info:
     proficient: "The document follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
   - weight: !!int "3"
     description: "Naming"
-    preemerging: "Names of classes, endpoints, tables, and files do not let the grader tell what each is (the project's conventions, with consistent requirement keys (R1, R2) and matching names across UML, endpoints, and schema is ignored)"
-    beginning: "Some classes, endpoints, tables, and files follow the project's conventions, with consistent requirement keys (R1, R2) and matching names across UML, endpoints, and schema, but many names are generic (for example final2, untitled, or doc1)"
-    progressing: "Most classes, endpoints, tables, and files follow the project's conventions, with consistent requirement keys (R1, R2) and matching names across UML, endpoints, and schema, with one or two unclear names"
-    proficient: "All classes, endpoints, tables, and files are named as the project's conventions, with consistent requirement keys (R1, R2) and matching names across UML, endpoints, and schema asks, and each name says what the item is"
+    preemerging: "Names follow neither the names the assignment specifies (requirement keys (R1, R2) that match across the UML, endpoints, and schema) nor a consistent convention, so the grader cannot tell what each item is"
+    beginning: "Some names follow the names the assignment specifies (requirement keys (R1, R2) that match across the UML, endpoints, and schema) or a consistent convention you chose, but many are generic (for example final2, untitled, or doc1)"
+    progressing: "Most names follow the names the assignment specifies (requirement keys (R1, R2) that match across the UML, endpoints, and schema) or a consistent convention you chose, with one or two unclear names"
+    proficient: "Every name follows the names the assignment specifies (requirement keys (R1, R2) that match across the UML, endpoints, and schema) or, where it specifies none, a reasonable convention you chose and applied consistently, and each name says what the item is"
   readings:
     - rlink: "../files/exampledocs/NLiVE_Design.pdf"
       rtitle: "Example design document"
@@ -210,3 +210,15 @@ Before submitting, review your design against this checklist (and note in the do
 ### Website
 
 Include your Objects/API Summary on the project website.
+
+## What to Turn In
+
+Submit in Canvas the link to your Objects/API Summary on your project website. The same list applies to the first draft, with the parts it covers.
+
+1. One design page that includes the summary of your goals and requirements, the classes, objects, or microservices with their pre- and post-conditions and requirement keys, the UML diagrams, the data schema, the API endpoint summary table, and the use case traces.
+2. A note on the page that you completed the Design Review Checklist.
+3. Any diagram image files, placed next to the page and named for what they show. Use requirement keys (R1, R2) that match your Requirements Report.
+4. Share the repository with every member of your group, and make sure the link opens for the grader.
+5. Leave out old versions beside the final, build output, and unrelated files. One person submits the link for the group.
+
+Name your pages and files clearly and use the same convention throughout.

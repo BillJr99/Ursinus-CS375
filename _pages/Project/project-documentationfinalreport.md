@@ -150,10 +150,10 @@ info:
     proficient: "The published site follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
   - weight: !!int "3"
     description: "Naming"
-    preemerging: "Names of pages and files do not let the grader tell what each is (clear names (for example, index.md, usermanual.md, requirements.md) that match the links is ignored)"
-    beginning: "Some pages and files follow clear names (for example, index.md, usermanual.md, requirements.md) that match the links, but many names are generic (for example final2, untitled, or doc1)"
-    progressing: "Most pages and files follow clear names (for example, index.md, usermanual.md, requirements.md) that match the links, with one or two unclear names"
-    proficient: "All pages and files are named as clear names (for example, index.md, usermanual.md, requirements.md) that match the links asks, and each name says what the item is"
+    preemerging: "Names follow neither the names the assignment specifies (page names that match the links on your landing page) nor a consistent convention, so the grader cannot tell what each item is"
+    beginning: "Some names follow the names the assignment specifies (page names that match the links on your landing page) or a consistent convention you chose, but many are generic (for example final2, untitled, or doc1)"
+    progressing: "Most names follow the names the assignment specifies (page names that match the links on your landing page) or a consistent convention you chose, with one or two unclear names"
+    proficient: "Every name follows the names the assignment specifies (page names that match the links on your landing page) or, where it specifies none, a reasonable convention you chose and applied consistently, and each name says what the item is"
 
   readings:
     - rlink: "https://docs.github.com/en/pages/quickstart"
@@ -193,3 +193,14 @@ Your user manual and documentation must be **published as a GitHub Pages website
 (Alternatively, teams who want full control can deploy with a GitHub Actions Pages workflow -- **Settings**, **Pages**, **Source: GitHub Actions** -- which is the same mechanism your CI already uses; the deploy-from-branch route is entirely sufficient for this course.)
 
 Your published site should include, at minimum: a landing page describing the project, the user manual, the technical documentation, and links to your other three project documents (Requirements, Objects/API Summary, and Test Plan) and to the repository itself.
+
+## What to Turn In
+
+Submit in Canvas the live URL of your GitHub Pages website, placed at the top of your submission.
+
+1. The published site, with a landing page, the user manual, the technical documentation, the code coverage report with your test results, and links to your Requirements Report, Objects/API Summary, and Test Plan and to the repository.
+2. Share the repository with every member of your group, and make sure the site opens for anyone without signing in.
+3. Leave out build output, `node_modules`, large data files, credentials, environment files, and old drafts of the manual. Use a `.gitignore` file to keep them out.
+4. One person submits the URL for the group.
+
+Name your pages clearly and use the same convention throughout, so the links on your landing page match the files.

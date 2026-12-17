@@ -92,10 +92,10 @@ info:
     proficient: "The the answers follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
   - weight: !!int "4"
     description: "Naming"
-    preemerging: "Names of the file or page do not let the grader tell what each is (a clear name such as lastname_securityquiz and answers labeled 1 to 7 is ignored)"
-    beginning: "Some the file or page follow a clear name such as lastname_securityquiz and answers labeled 1 to 7, but many names are generic (for example final2, untitled, or doc1)"
-    progressing: "Most the file or page follow a clear name such as lastname_securityquiz and answers labeled 1 to 7, with one or two unclear names"
-    proficient: "All the file or page are named as a clear name such as lastname_securityquiz and answers labeled 1 to 7 asks, and each name says what the item is"
+    preemerging: "Names follow neither the names the assignment specifies (answers labeled 1 to 7) nor a consistent convention, so the grader cannot tell what each item is"
+    beginning: "Some names follow the names the assignment specifies (answers labeled 1 to 7) or a consistent convention you chose, but many are generic (for example final2, untitled, or doc1)"
+    progressing: "Most names follow the names the assignment specifies (answers labeled 1 to 7) or a consistent convention you chose, with one or two unclear names"
+    proficient: "Every name follows the names the assignment specifies (answers labeled 1 to 7) or, where it specifies none, a reasonable convention you chose and applied consistently, and each name says what the item is"
 
 tags:
   - participation
@@ -121,6 +121,13 @@ This is a short, low-stakes knowledge check on the [Secure Software Engineering 
 
 7. **Threat modeling.** STRIDE stands for six threat categories. Pick any two letters, name the threat, and give an example of that threat against the note-taking service from the [MVC activity](../../Activities/MVC).
 
-### Submission
+## What to Turn In
 
 Submit your answers as directed for participation activities (in the class notebook or as instructed). Full credit is awarded for a good-faith, complete attempt.
+
+Your submission has these parts:
+
+1. One document with your name on it and your answers labeled 1 to 7.
+2. Leave out copied question text beyond a label, pasted web pages, and duplicate copies.
+
+Name your file clearly.

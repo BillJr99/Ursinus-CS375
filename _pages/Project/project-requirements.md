@@ -39,9 +39,9 @@ info:
         two: "Most items are present (one concept document with all nine required elements), with some clutter (drafts, duplicates, or unrelated files) or an unclear layout"
         three: "Every item is present (one concept document with all nine required elements), in a clear order, with nothing extraneous (drafts, duplicates, or unrelated files)"
       - description: "Naming"
-        one: "Names are generic or ignore a clear document name and the numbered element headings the page lists"
-        two: "Some names follow a clear document name and the numbered element headings the page lists, others are generic"
-        three: "Every file and heading is named as a clear document name and the numbered element headings the page lists asks"
+        one: "Names are generic (for example final2, untitled, or doc1), and follow neither the names the assignment specifies (numbered requirement keys (R1, R2) and the numbered element headings the page lists) nor a consistent convention"
+        two: "Some names follow the names the assignment specifies (numbered requirement keys (R1, R2) and the numbered element headings the page lists) or a consistent convention you chose, and others are generic"
+        three: "Every name follows the names the assignment specifies (numbered requirement keys (R1, R2) and the numbered element headings the page lists) or, where it specifies none, a reasonable convention you chose and applied consistently"
   rubric:
   - weight: !!int "4"
     description: "Project description and compelling need"
@@ -189,10 +189,10 @@ info:
     proficient: "The report follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
   - weight: !!int "3"
     description: "Naming"
-    preemerging: "Names of files, requirements, and headings do not let the grader tell what each is (the course convention: numbered requirement keys (R1, R2), and descriptive page and file names is ignored)"
-    beginning: "Some files, requirements, and headings follow the course convention: numbered requirement keys (R1, R2), and descriptive page and file names, but many names are generic (for example final2, untitled, or doc1)"
-    progressing: "Most files, requirements, and headings follow the course convention: numbered requirement keys (R1, R2), and descriptive page and file names, with one or two unclear names"
-    proficient: "All files, requirements, and headings are named as the course convention: numbered requirement keys (R1, R2), and descriptive page and file names asks, and each name says what the item is"
+    preemerging: "Names follow neither the names the assignment specifies (numbered requirement keys (R1, R2) and the numbered element headings the page lists) nor a consistent convention, so the grader cannot tell what each item is"
+    beginning: "Some names follow the names the assignment specifies (numbered requirement keys (R1, R2) and the numbered element headings the page lists) or a consistent convention you chose, but many are generic (for example final2, untitled, or doc1)"
+    progressing: "Most names follow the names the assignment specifies (numbered requirement keys (R1, R2) and the numbered element headings the page lists) or a consistent convention you chose, with one or two unclear names"
+    proficient: "Every name follows the names the assignment specifies (numbered requirement keys (R1, R2) and the numbered element headings the page lists) or, where it specifies none, a reasonable convention you chose and applied consistently, and each name says what the item is"
   readings:
     - rlink: "../files/exampledocs/NLiVE_Proposal.pdf"
       rtitle: "Example project concept (proposal) document"
@@ -294,3 +294,15 @@ Your shared repository is also where you will practice the collaboration workflo
 4. Track your tasks as **GitHub Issues**, assigned to owners and grouped into milestones that mirror the sprints in your [Gantt chart](../Activities/Gantt); reference the issue a pull request resolves with `Closes #<n>`.
 
 This is exactly the branch -> pull request -> review -> merge cycle from the git assignment, applied to your real project from day one.
+
+## What to Turn In
+
+Submit in Canvas the link to the pages on your project website for this report. The same list applies to the first draft, with the parts it covers.
+
+1. **Part 1 (Project Concept)**: one concept page on your project website with all nine required elements, in the order listed above, and a list of your team members and their roles.
+2. **Full report**: one requirements page with your stakeholder questions, responses, and reflections, the numbered functional requirements (R1, R2, and so on) with their use cases or user stories, the non-functional requirements, the Gantt chart with an owner for every task, and the press release with its frequently asked questions.
+3. Share the team repository with every member, and make sure every link opens for the grader.
+4. Leave out earlier drafts beside the final, unrelated files, and personal data from your stakeholders. Add a `.gitignore` file so build output and editor files stay out of the repository.
+5. One person submits the link for the group, and everyone is listed as a member.
+
+Name your pages and files clearly and use the same convention throughout.

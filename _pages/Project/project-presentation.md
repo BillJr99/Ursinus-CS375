@@ -144,10 +144,10 @@ info:
     proficient: "The repository and slides follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
   - weight: !!int "3"
     description: "Naming"
-    preemerging: "Names of files, classes, functions, and slides do not let the grader tell what each is (the project's style guide, with descriptive names and a title on each slide is ignored)"
-    beginning: "Some files, classes, functions, and slides follow the project's style guide, with descriptive names and a title on each slide, but many names are generic (for example final2, untitled, or doc1)"
-    progressing: "Most files, classes, functions, and slides follow the project's style guide, with descriptive names and a title on each slide, with one or two unclear names"
-    proficient: "All files, classes, functions, and slides are named as the project's style guide, with descriptive names and a title on each slide asks, and each name says what the item is"
+    preemerging: "Names follow neither the names the assignment specifies (a title on each slide) nor a consistent convention, so the grader cannot tell what each item is"
+    beginning: "Some names follow the names the assignment specifies (a title on each slide) or a consistent convention you chose, but many are generic (for example final2, untitled, or doc1)"
+    progressing: "Most names follow the names the assignment specifies (a title on each slide) or a consistent convention you chose, with one or two unclear names"
+    proficient: "Every name follows the names the assignment specifies (a title on each slide) or, where it specifies none, a reasonable convention you chose and applied consistently, and each name says what the item is"
 
 tags:
   - project
@@ -161,3 +161,15 @@ Your presentation should summarize your project concept, stakeholders, requireme
 ### Website
 
 Include your presentation and a link to your project github codebase on the project website.  Record a short demo of the major features of the software to a video, and upload the video to your website.  You can use Screencast-o-Matic ([https://screencast-o-matic.com/](https://screencast-o-matic.com/)) for this purpose, and can upload your work to youtube (or upload and link to the file on your webiste directly).
+
+## What to Turn In
+
+Submit in Canvas the link to your project website, which holds everything below. Give the presentation at the time you are scheduled.
+
+1. Your slides (a PDF or a link to the slides), with a title on each slide.
+2. The link to your project GitHub repository with your codebase, shared with every member and the instructor.
+3. A short demo video of the major features, uploaded to or linked from the website (for example, a YouTube link).
+4. Leave out build output, dependency folders (`node_modules`, virtual environments), large data, credentials, and old copies of the slides. Use a `.gitignore` file to keep them out.
+5. One person submits the link for the group. Every member takes a speaking role.
+
+Name your files clearly and use the same convention throughout.

@@ -94,10 +94,10 @@ info:
     proficient: "The report follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
   - weight: !!int "4"
     description: "Naming"
-    preemerging: "Names of findings and the file do not let the grader tell what each is (a numbered label that matches the code markers (for example, Finding 2 for marker 2) and a clear file name is ignored)"
-    beginning: "Some findings and the file follow a numbered label that matches the code markers (for example, Finding 2 for marker 2) and a clear file name, but many names are generic (for example final2, untitled, or doc1)"
-    progressing: "Most findings and the file follow a numbered label that matches the code markers (for example, Finding 2 for marker 2) and a clear file name, with one or two unclear names"
-    proficient: "All findings and the file are named as a numbered label that matches the code markers (for example, Finding 2 for marker 2) and a clear file name asks, and each name says what the item is"
+    preemerging: "Names follow neither the names the assignment specifies (Finding numbers that match the code markers (for example, Finding 2 for marker 2)) nor a consistent convention, so the grader cannot tell what each item is"
+    beginning: "Some names follow the names the assignment specifies (Finding numbers that match the code markers (for example, Finding 2 for marker 2)) or a consistent convention you chose, but many are generic (for example final2, untitled, or doc1)"
+    progressing: "Most names follow the names the assignment specifies (Finding numbers that match the code markers (for example, Finding 2 for marker 2)) or a consistent convention you chose, with one or two unclear names"
+    proficient: "Every name follows the names the assignment specifies (Finding numbers that match the code markers (for example, Finding 2 for marker 2)) or, where it specifies none, a reasonable convention you chose and applied consistently, and each name says what the item is"
 
   readings:
     - rlink: "https://owasp.org/www-project-top-ten/"
@@ -164,6 +164,13 @@ Write a **secure code-review report**. For **each** vulnerability you find, prov
 
 Prioritize your report by severity (most serious first). There are more than three issues here; aim for thorough coverage, and do not pad your report with false positives -- accuracy counts as much as coverage.
 
-### Submission
+## What to Turn In
 
 Submit your report (Markdown or PDF) as directed. This assessment is graded with the rubric above; note that identification, correct classification, and correct fixes are weighted separately, so a finding you cannot classify or fix is worth partial, not full, credit -- just as in a real review.
+
+Your submission has these parts:
+
+1. One report file in Markdown or PDF, with your name on it, with one entry per finding, labeled to match the numbered markers in the code (for example, Finding 2 for marker 2).
+2. Leave out a copy of the code without comments, unrelated notes, and duplicate drafts.
+
+Name your report clearly.

@@ -143,10 +143,10 @@ info:
     proficient: "The report and repository follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
   - weight: !!int "3"
     description: "Naming"
-    preemerging: "Names of files and tests do not let the grader tell what each is (clear names (for example, threat-model.png and test names that say the abuse case) is ignored)"
-    beginning: "Some files and tests follow clear names (for example, threat-model.png and test names that say the abuse case), but many names are generic (for example final2, untitled, or doc1)"
-    progressing: "Most files and tests follow clear names (for example, threat-model.png and test names that say the abuse case), with one or two unclear names"
-    proficient: "All files and tests are named as clear names (for example, threat-model.png and test names that say the abuse case) asks, and each name says what the item is"
+    preemerging: "Names follow neither the names the assignment specifies (test names that say the abuse case) nor a consistent convention, so the grader cannot tell what each item is"
+    beginning: "Some names follow the names the assignment specifies (test names that say the abuse case) or a consistent convention you chose, but many are generic (for example final2, untitled, or doc1)"
+    progressing: "Most names follow the names the assignment specifies (test names that say the abuse case) or a consistent convention you chose, with one or two unclear names"
+    proficient: "Every name follows the names the assignment specifies (test names that say the abuse case) or, where it specifies none, a reasonable convention you chose and applied consistently, and each name says what the item is"
 
   readings:
     - rlink: "https://owasp.org/www-project-web-security-testing-guide/"
@@ -212,6 +212,15 @@ Write a professional security report containing:
 * an **ASVS validation**: choose an appropriate level of the [OWASP Application Security Verification Standard](https://owasp.org/www-project-application-security-verification-standard/), justify the level, and record pass/fail against its requirements for your system;
 * **residual risk and next steps.**
 
-### Deliverable
+## What to Turn In
 
 Submit the report, the threat-model diagram, and links to your passing CI run and your abuse-case tests, all in your project repository and linked from your project website. As with all professional security work, ensure everything is reproducible from your documentation, and only ever test systems you are authorized to test.
+
+Your submission has these parts:
+
+1. The security report, with the executive summary, findings, ASVS validation, and residual risk.
+2. The threat model diagram, as an image or exported file.
+3. Links to your passing CI run and to your abuse-case tests.
+4. Leave out build output, exploit tools or captured data that the reader does not need to reproduce your results, real credentials, and personal data. Use a `.gitignore` file to keep them out.
+
+Name your files clearly and use the same convention throughout.

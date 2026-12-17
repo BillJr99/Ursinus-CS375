@@ -88,10 +88,10 @@ info:
     proficient: "The the self-assessment follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
   - weight: !!int "4"
     description: "Naming"
-    preemerging: "Names of the file or page do not let the grader tell what each is (a clear name such as lastname_selfassessment is ignored)"
-    beginning: "Some the file or page follow a clear name such as lastname_selfassessment, but many names are generic (for example final2, untitled, or doc1)"
-    progressing: "Most the file or page follow a clear name such as lastname_selfassessment, with one or two unclear names"
-    proficient: "All the file or page are named as a clear name such as lastname_selfassessment asks, and each name says what the item is"
+    preemerging: "Names follow neither the names the assignment specifies nor a consistent convention, so the grader cannot tell what each item is"
+    beginning: "Some names follow the names the assignment specifies or a consistent convention you chose, but many are generic (for example final2, untitled, or doc1)"
+    progressing: "Most names follow the names the assignment specifies or a consistent convention you chose, with one or two unclear names"
+    proficient: "Every name follows the names the assignment specifies or, where it specifies none, a reasonable convention you chose and applied consistently, and each name says what the item is"
   
 tags:
   - participation
@@ -115,3 +115,11 @@ During each self-assessment, you should evaluate and provide a grade on your per
 The grade you assign should be based on your ability to speak to the considerations above and in your pre-assessment.  The grade you assign will be the grade recorded for these activities unless there is a significant disparity between the assessment and your observed classroom performance.  To do this honestly, and not overly harshly, consider your evaluation from a third-person perspective: how might you evaluate yourself if you observed your activities and behaviors from another's perspective?  Have you contributed to the class in ways that has enhanced someone else's learning experience?  Have you engaged with others in ways that has enhanced your own learning experience?
 
 [^1]: This evaluation is adapted heavily from materials provided courtesy of Dr. Abby Kluchin
+
+## What to Turn In
+
+1. Submit one short document (about one page is fine) with your name on it. Submit it in Canvas, unless your instructor names the class notebook as the place in class.
+2. Start with the goals you set in your [Pre-Assessment](./PreAssessment). Then evaluate your performance against them and the considerations listed above, and end with the grade you assign yourself out of the points given here.
+3. Leave out unrelated attachments and duplicate copies. Submit it once for each self-assessment.
+
+Name your file clearly and use the same convention for each self-assessment.

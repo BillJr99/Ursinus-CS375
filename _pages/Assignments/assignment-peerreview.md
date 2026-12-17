@@ -103,10 +103,10 @@ info:
     proficient: "The the set of forms follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
   - weight: !!int "3"
     description: "Naming"
-    preemerging: "Names of forms do not let the grader tell what each is (a name that includes the person evaluated, such as review_ada is ignored)"
-    beginning: "Some forms follow a name that includes the person evaluated, such as review_ada, but many names are generic (for example final2, untitled, or doc1)"
-    progressing: "Most forms follow a name that includes the person evaluated, such as review_ada, with one or two unclear names"
-    proficient: "All forms are named as a name that includes the person evaluated, such as review_ada asks, and each name says what the item is"
+    preemerging: "Names follow neither the names the assignment specifies (each form tied to the person it evaluates) nor a consistent convention, so the grader cannot tell what each item is"
+    beginning: "Some names follow the names the assignment specifies (each form tied to the person it evaluates) or a consistent convention you chose, but many are generic (for example final2, untitled, or doc1)"
+    progressing: "Most names follow the names the assignment specifies (each form tied to the person it evaluates) or a consistent convention you chose, with one or two unclear names"
+    proficient: "Every name follows the names the assignment specifies (each form tied to the person it evaluates) or, where it specifies none, a reasonable convention you chose and applied consistently, and each name says what the item is"
 
 tags:
   - peerreview
@@ -129,3 +129,14 @@ Your grade for this assignment will be based in part upon the evaluation you rec
 6. List three things your partner did well this year.
 7. List three areas in which your partner could improve.
 8. Suppose there were `n` people in your group, and you could give out a total of `100*(n-1)` points as a final grade.  How many points would this partner receive?  Note that the total number of points you give across all these forms should add up to `100*(n-1)`, so it is impossible to give everyone 100 points!  For example, a group of 4 could allocate scores to a sum total of 300 points.
+
+## What to Turn In
+
+Submit all of your forms together, in one Canvas submission, at the same time. A missing form means a grade of 0 for the assignment.
+
+1. Complete one Peer Review Survey for each member of your group, and one for yourself.
+2. Put the name of the person you are evaluating at the top of each form, so every form is tied to the right person.
+3. Check that the points you give across all forms add up to `100*(n-1)`.
+4. Leave out drafts, duplicate copies of a form, and forms for people outside your group.
+
+Name your files clearly and use the same convention throughout, so the grader can tell which form belongs to whom.

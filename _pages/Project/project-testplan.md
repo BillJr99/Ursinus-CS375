@@ -158,10 +158,10 @@ info:
     proficient: "The test plan and test folders follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
   - weight: !!int "3"
     description: "Naming"
-    preemerging: "Names of tests and files do not let the grader tell what each is (the framework's convention (for example, test_*.py or *.test.js) with test names that say what they check, and numbered acceptance tests is ignored)"
-    beginning: "Some tests and files follow the framework's convention (for example, test_*.py or *.test.js) with test names that say what they check, and numbered acceptance tests, but many names are generic (for example final2, untitled, or doc1)"
-    progressing: "Most tests and files follow the framework's convention (for example, test_*.py or *.test.js) with test names that say what they check, and numbered acceptance tests, with one or two unclear names"
-    proficient: "All tests and files are named as the framework's convention (for example, test_*.py or *.test.js) with test names that say what they check, and numbered acceptance tests asks, and each name says what the item is"
+    preemerging: "Names follow neither the names the assignment specifies (your framework's test file convention (for example, test_*.py or *.test.js), test names that say what they check, and numbered acceptance tests) nor a consistent convention, so the grader cannot tell what each item is"
+    beginning: "Some names follow the names the assignment specifies (your framework's test file convention (for example, test_*.py or *.test.js), test names that say what they check, and numbered acceptance tests) or a consistent convention you chose, but many are generic (for example final2, untitled, or doc1)"
+    progressing: "Most names follow the names the assignment specifies (your framework's test file convention (for example, test_*.py or *.test.js), test names that say what they check, and numbered acceptance tests) or a consistent convention you chose, with one or two unclear names"
+    proficient: "Every name follows the names the assignment specifies (your framework's test file convention (for example, test_*.py or *.test.js), test names that say what they check, and numbered acceptance tests) or, where it specifies none, a reasonable convention you chose and applied consistently, and each name says what the item is"
   readings:
     - rlink: "../files/exampledocs/NLiVE_TestPlan.pdf"
       rtitle: "Example test plan document"
@@ -200,3 +200,13 @@ A **passing CI workflow is a requirement of this deliverable**: your repository 
 ### Website
 
 Include your report on the project website.
+
+## What to Turn In
+
+Submit in Canvas the link to your Test Plan on your project website. The same list applies to the first draft, with the parts it covers.
+
+1. One test plan page with the white box and black box tests organized by architectural layer, the numbered user acceptance test scripts, and the coverage matrix.
+2. Your test files, named by your framework's convention (for example, `test_*.py` or `*.test.js`), with test names that say what they check.
+3. Your GitHub Actions workflow file (under `.github/workflows/`) and a link to, or screenshot of, a passing run from the Actions tab of your repository.
+4. Share the repository with every member of your group, and make sure the links open for the grader.
+5. Leave out coverage output, build files, the virtual environment, `node_modules`, and old copies of the plan. Use a `.gitignore` file to keep them out. One person submits the link for the group.

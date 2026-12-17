@@ -38,9 +38,9 @@ info:
         two: "Most items are present (the draft report and any links), with some clutter (unrelated files or junk) or an unclear layout"
         three: "Every item is present (the draft report and any links), in a clear order, with nothing extraneous (unrelated files or junk)"
       - description: "Naming"
-        one: "Names are generic or ignore the course report names"
-        two: "Some names follow the course report names, others are generic"
-        three: "Every file and heading is named as the course report names asks"
+        one: "Names are generic (for example final2, untitled, or doc1), and follow neither the names the assignment specifies (a commit for each fix, named for the fix) nor a consistent convention"
+        two: "Some names follow the names the assignment specifies (a commit for each fix, named for the fix) or a consistent convention you chose, and others are generic"
+        three: "Every name follows the names the assignment specifies (a commit for each fix, named for the fix) or, where it specifies none, a reasonable convention you chose and applied consistently"
   rubric:
   - weight: !!int "12"
     description: "Dependency remediation (OWASP A06)"
@@ -128,10 +128,10 @@ info:
     proficient: "The report follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
   - weight: !!int "3"
     description: "Naming"
-    preemerging: "Names of files, branches, and commits do not let the grader tell what each is (the project's conventions, with a commit per fix named for the fix is ignored)"
-    beginning: "Some files, branches, and commits follow the project's conventions, with a commit per fix named for the fix, but many names are generic (for example final2, untitled, or doc1)"
-    progressing: "Most files, branches, and commits follow the project's conventions, with a commit per fix named for the fix, with one or two unclear names"
-    proficient: "All files, branches, and commits are named as the project's conventions, with a commit per fix named for the fix asks, and each name says what the item is"
+    preemerging: "Names follow neither the names the assignment specifies (a commit for each fix, named for the fix) nor a consistent convention, so the grader cannot tell what each item is"
+    beginning: "Some names follow the names the assignment specifies (a commit for each fix, named for the fix) or a consistent convention you chose, but many are generic (for example final2, untitled, or doc1)"
+    progressing: "Most names follow the names the assignment specifies (a commit for each fix, named for the fix) or a consistent convention you chose, with one or two unclear names"
+    proficient: "Every name follows the names the assignment specifies (a commit for each fix, named for the fix) or, where it specifies none, a reasonable convention you chose and applied consistently, and each name says what the item is"
   readings:
     - rlink: "https://owasp.org/www-project-top-ten/"
       rtitle: "OWASP Top 10"
@@ -163,9 +163,17 @@ For each of the four tasks below, capture a **before/after**: a short code snipp
 
 4. **Remove a hardcoded secret (OWASP A02/A05).** Find a secret in your source -- an API key, a database password, or a `JWT_SECRET` like the one in the MVC example -- and move it to an environment variable (a `.env` file, excluded via `.gitignore`) or to your CI's secrets store (GitHub Actions `secrets.*`, as used in the [CI/CD activity](../Activities/CICD)). Explain the risk of committing a secret to a repository ([CWE-798](https://cwe.mitre.org/data/definitions/798.html)) and what you would do if a secret were leaked.
 
-### Deliverable
+## What to Turn In
 
 Submit a short report (in your project repository, linked from your project website) with the four before/after entries. For each, name the OWASP category and, where you can, the CWE identifier, and connect the fix to a threat from the STRIDE threat model you built in the activity. Ensure your project still builds and its test suite (including any new test from task 3) passes.
+
+Your submission has these parts:
+
+1. The short report with the four before and after entries, in your project repository and linked from your project website.
+2. The new test from task 3, and a build that passes.
+3. Leave out build output, `node_modules`, environment files with real values, and secrets. Use a `.gitignore` file to keep them out.
+
+Name your report and files clearly and use the same convention throughout.
 
 ### Going Further
 

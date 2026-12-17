@@ -104,10 +104,10 @@ info:
     proficient: "The the repository follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
   - weight: !!int "3"
     description: "Naming"
-    preemerging: "Names of branches, files, and commits do not let the grader tell what each is (a short descriptive name (for example, standup.sh, fix-typo, and a Closes #n reference) is ignored)"
-    beginning: "Some branches, files, and commits follow a short descriptive name (for example, standup.sh, fix-typo, and a Closes #n reference), but many names are generic (for example final2, untitled, or doc1)"
-    progressing: "Most branches, files, and commits follow a short descriptive name (for example, standup.sh, fix-typo, and a Closes #n reference), with one or two unclear names"
-    proficient: "All branches, files, and commits are named as a short descriptive name (for example, standup.sh, fix-typo, and a Closes #n reference) asks, and each name says what the item is"
+    preemerging: "Names follow neither the names the assignment specifies (a Closes #<number> reference on the pull request) nor a consistent convention, so the grader cannot tell what each item is"
+    beginning: "Some names follow the names the assignment specifies (a Closes #<number> reference on the pull request) or a consistent convention you chose, but many are generic (for example final2, untitled, or doc1)"
+    progressing: "Most names follow the names the assignment specifies (a Closes #<number> reference on the pull request) or a consistent convention you chose, with one or two unclear names"
+    proficient: "Every name follows the names the assignment specifies (a Closes #<number> reference on the pull request) or, where it specifies none, a reasonable convention you chose and applied consistently, and each name says what the item is"
 
   readings:
     - rlink: https://git-scm.com/book/en/v2
@@ -455,3 +455,14 @@ To make review mandatory on your team's shared repository, an administrator can 
 7. On a teammate's repository (where you are a collaborator), open an ***Issue*** describing a small change.  Create a branch, make the change, and open a ***Pull Request*** whose description says ``Closes #<your issue number>``.  Have your teammate review, approve, and merge it, then confirm the issue closed automatically.
 8. Share the repository with the instructor, who can verify your work using your git commit history.  Submit the git ssh link.
 9. Create a branch in your repository called gh-pages, and add a file called index.md.  Put some text into that file, commit and push it.  In the settings for your repository, enable github pages, and go to `https://your-git-username.github.io/your-github-repository-name` (your GitHub Pages URL).  You should see your content!
+
+## What to Turn In
+
+Submit one thing in Canvas: the SSH link to your git repository (for example, `git@github.com:<username>/<repository>.git`).
+
+1. Your repository holds your `standup.sh` script, the files you committed during the exercises, the history of your branch, merge, and resolved conflict, and a `gh-pages` branch with an `index.md` file.
+2. Share the repository with the instructor and with your group before you submit, so the link opens for the grader.
+3. Leave out compiled files, editor and operating system files (such as `.DS_Store`), and private keys. Add a `.gitignore` file so they are not committed by mistake.
+4. Each person submits their own repository link. Your teammates' commits and pull requests in it show your collaboration.
+
+Give your repository, branches, and commits short names that say what they are for, and use the same convention throughout. Write `Closes #<number>` on the pull request, as the assignment asks.

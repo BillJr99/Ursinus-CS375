@@ -93,10 +93,10 @@ info:
     proficient: "The the answers follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
   - weight: !!int "4"
     description: "Naming"
-    preemerging: "Names of attached files do not let the grader tell what each is (a clear name such as lastname_headshot.jpg and the numbering used on this page is ignored)"
-    beginning: "Some attached files follow a clear name such as lastname_headshot.jpg and the numbering used on this page, but many names are generic (for example final2, untitled, or doc1)"
-    progressing: "Most attached files follow a clear name such as lastname_headshot.jpg and the numbering used on this page, with one or two unclear names"
-    proficient: "All attached files are named as a clear name such as lastname_headshot.jpg and the numbering used on this page asks, and each name says what the item is"
+    preemerging: "Names follow neither the names the assignment specifies (the numbering used on this page) nor a consistent convention, so the grader cannot tell what each item is"
+    beginning: "Some names follow the names the assignment specifies (the numbering used on this page) or a consistent convention you chose, but many are generic (for example final2, untitled, or doc1)"
+    progressing: "Most names follow the names the assignment specifies (the numbering used on this page) or a consistent convention you chose, with one or two unclear names"
+    proficient: "Every name follows the names the assignment specifies (the numbering used on this page) or, where it specifies none, a reasonable convention you chose and applied consistently, and each name says what the item is"
   
 tags:
   - introduction
@@ -174,3 +174,15 @@ Take the Syllabus Quiz in Canvas.  It is built from this course's syllabus, so r
     - b) No. Nothing is accepted then, even with a late penalty or an accommodation
     - c) Yes, if I email the instructor first
     - d) Only during final exams week, not after it
+
+## What to Turn In
+
+Everything for this assignment goes into one Canvas submission, plus the Canvas quiz.
+
+1. Type your survey answers (items 1 to 12 of the Personal Survey) into the Canvas submission, numbered to match this page.
+2. Attach your headshot as an image file.
+3. Type your answers to the ten syllabus questions into the same Canvas submission, numbered to match this page.
+4. Take the Syllabus Quiz in Canvas. There is nothing to upload.
+5. Post your short introduction to the Canvas Introductions discussion forum. You post it there and do not attach it to the submission.
+
+Name your attached files clearly and use the same convention throughout. Do not attach anything else, such as screenshots or duplicate copies of your answers. You do not submit the office hours poll or the class notebook.

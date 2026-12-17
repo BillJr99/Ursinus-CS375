@@ -37,9 +37,9 @@ info:
         two: "Most items are present (reflection, the minutes file, and the Kanban screenshot), with some clutter (unrelated files and old copies) or an unclear layout"
         three: "Every item is present (reflection, the minutes file, and the Kanban screenshot), in a clear order, with nothing extraneous (unrelated files and old copies)"
       - description: "Naming"
-        one: "Names are generic or ignore the minutes/ folder convention (one Markdown file per week, named by date)"
-        two: "Some names follow the minutes/ folder convention (one Markdown file per week, named by date), others are generic"
-        three: "Every file and heading is named as the minutes/ folder convention (one Markdown file per week, named by date) asks"
+        one: "Names are generic (for example final2, untitled, or doc1), and follow neither the names the assignment specifies (one Markdown file per week in the minutes/ folder, named by its date) nor a consistent convention"
+        two: "Some names follow the names the assignment specifies (one Markdown file per week in the minutes/ folder, named by its date) or a consistent convention you chose, and others are generic"
+        three: "Every name follows the names the assignment specifies (one Markdown file per week in the minutes/ folder, named by its date) or, where it specifies none, a reasonable convention you chose and applied consistently"
   rubric:
   - weight: !!int "10"
     description: "Contributions in the prior sprint (item 1)"
@@ -145,10 +145,10 @@ info:
     proficient: "The submission follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
   - weight: !!int "3"
     description: "Naming"
-    preemerging: "Names of minutes files do not let the grader tell what each is (the minutes/ convention, one Markdown file per week named with its date is ignored)"
-    beginning: "Some minutes files follow the minutes/ convention, one Markdown file per week named with its date, but many names are generic (for example final2, untitled, or doc1)"
-    progressing: "Most minutes files follow the minutes/ convention, one Markdown file per week named with its date, with one or two unclear names"
-    proficient: "All minutes files are named as the minutes/ convention, one Markdown file per week named with its date asks, and each name says what the item is"
+    preemerging: "Names follow neither the names the assignment specifies (one Markdown file per week in the minutes/ folder, named by its date) nor a consistent convention, so the grader cannot tell what each item is"
+    beginning: "Some names follow the names the assignment specifies (one Markdown file per week in the minutes/ folder, named by its date) or a consistent convention you chose, but many are generic (for example final2, untitled, or doc1)"
+    progressing: "Most names follow the names the assignment specifies (one Markdown file per week in the minutes/ folder, named by its date) or a consistent convention you chose, with one or two unclear names"
+    proficient: "Every name follows the names the assignment specifies (one Markdown file per week in the minutes/ folder, named by its date) or, where it specifies none, a reasonable convention you chose and applied consistently, and each name says what the item is"
 tags:
   - project
   - selfreflection
@@ -203,3 +203,14 @@ In the self-reflection, you are to periodically comment on these areas:
 6. Provide a screenshot of your Kanban that reflects your Gantt chart tasks and the current state of those tasks.  If the Gantt chart does not already assign a point person to each task, indicate that on your reflection report here.
 
 Your discussion of prior and planned individual contributions should align with the project plan and Gantt chart.  They should be generally on-schedule, or a group-led revision to the schedule should take place and be documented.  In addition, these contributions should not overlap with the claimed contributions of others.  In other words, you should comment on what, specifically, you accomplished during the past sprint (and what you plan to accomplish during the upcoming sprint).
+
+## What to Turn In
+
+Submit the following in Canvas each time a reflection is due. The scrum lead for that week submits the group minutes, and every member submits an individual reflection.
+
+1. Your individual reflection, answering the six prompts above in order, as one document (Markdown or PDF).
+2. The group standup minutes for that week, as one Markdown file in the `minutes/` folder of your project repository, named by date. Submit the link to the file. The scrum lead writes it, and every member submits the same link.
+3. The Kanban screenshot that shows your Gantt chart tasks and their state, placed in or linked from your reflection.
+4. Leave out minutes from other weeks, old drafts, and unrelated screenshots. The first draft contains a shorter version of the same items.
+
+Name your reflection clearly and use the same convention each week.

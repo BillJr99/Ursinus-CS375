@@ -94,10 +94,10 @@ info:
     proficient: "Your report follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
   - weight: !!int "4"
     description: "Naming"
-    preemerging: "Your names follow neither the names the assignment specifies (Finding numbers that match the code markers (for example, Finding 2 for marker 2)) nor a consistent convention, so the grader cannot tell what each item is"
-    beginning: "Some of your names follow the names the assignment specifies (Finding numbers that match the code markers (for example, Finding 2 for marker 2)) or a consistent convention you chose, but many are generic (for example final2, untitled, or doc1)"
-    progressing: "Most of your names follow the names the assignment specifies (Finding numbers that match the code markers (for example, Finding 2 for marker 2)) or a consistent convention you chose, with one or two unclear names"
-    proficient: "Every name follows the names the assignment specifies (Finding numbers that match the code markers (for example, Finding 2 for marker 2)) or, where the assignment specifies none, a reasonable convention you chose and applied consistently, and each name says what the item is"
+    preemerging: "Your names follow neither the names the assignment specifies (Finding numbers that match the code markers, such as Finding 2 for marker 2) nor a consistent convention, so the grader cannot tell what each item is"
+    beginning: "Some of your names follow the names the assignment specifies (Finding numbers that match the code markers, such as Finding 2 for marker 2) or a consistent convention you chose, but many are generic (for example final2, untitled, or doc1)"
+    progressing: "Most of your names follow the names the assignment specifies (Finding numbers that match the code markers, such as Finding 2 for marker 2) or a consistent convention you chose, with one or two unclear names"
+    proficient: "Every name follows the names the assignment specifies (Finding numbers that match the code markers, such as Finding 2 for marker 2) or, where the assignment specifies none, a reasonable convention you chose and applied consistently, and each name says what the item is"
 
   readings:
     - rlink: "https://owasp.org/www-project-top-ten/"

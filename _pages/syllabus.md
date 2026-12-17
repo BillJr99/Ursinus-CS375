@@ -196,7 +196,6 @@ schedule:
       - dtitle: "Homework Assignment: Warmup Handed Out"
         dlink: "./Assignments/Warmup"
         points: 10
-        submission_types: "noupload"
   - week: "0"
     date: "2"
     title: "Introduction"
@@ -225,7 +224,6 @@ schedule:
       - dtitle: "Homework Assignment: Warmup Due"
         dlink: "./Assignments/Warmup"
         points: 10
-        submission_types: "noupload"
   - week: "1"
     date: "2"
     title: "Version Control with git and the Command Line"

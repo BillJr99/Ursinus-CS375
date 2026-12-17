@@ -292,6 +292,8 @@ schedule:
     readings:
       - rtitle: "Re-Engineering a Reverse Engineering Portal to a Distributed SOA by William M. Mongan"
         rlink: "https://web.archive.org/web/20210927023306/https://www.cs.drexel.edu/~spiros/papers/ICPC08.pdf"
+      - rtitle: "AI in the Software Development Lifecycle"
+        rlink: "Tutorials/AISDLC"
   - week: "5"
     date: "0"
     title: "UML Class Diagrams"

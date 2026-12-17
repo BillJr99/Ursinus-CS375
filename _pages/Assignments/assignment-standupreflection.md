@@ -13,20 +13,40 @@ info:
     - "To ensure that work aligns with your Gantt chart and does not overlap the efforts of another."
     - "To document each weekly standup meeting with minutes that record attendance and each member's progress, plans, and blockers"
 
+  first_draft:
+    description: "A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft."
+    rubric:
+      - description: "Plan"
+        one: "No plan yet."
+        two: "A plan with gaps: some steps, but not how you will test them."
+        three: "A clear plan: the steps, the data you need, and how you will check it works."
+      - description: "Working start"
+        one: "Little or no code runs yet."
+        two: "Part of the program runs, or it runs only on the simplest case."
+        three: "The core of the program runs on a simple case, and you can show it."
+      - description: "Questions for feedback"
+        one: "No questions or notes."
+        two: "A question or a blocker is described, but not what you tried."
+        three: "Specific questions about what is hard, with what you already tried."
   rubric:
-    - weight: 70
+    - weight: 63
       description: Self Reflection
       preemerging: The contributions, plans, or reflections are unclear or missing
       beginning: The self reflection indicates a summary of individual progress in the prior sprint that overlaps with the contributions of another.  The self reflection indicates a summary of individual activities for the upcoming sprint that overlaps with the contributions of another.  The reflection does not thoughtfully comment on technical challenges and areas of personal development.
       progressing: The self reflection indicates a summary of individual progress in the prior sprint that does not overlap with the contributions of another.  The self reflection indicates a summary of individual activities for the upcoming sprint that overlaps in minor ways with the contributions of another that can be resolved in a stand up meeting.  The reflection includes a thoughtful discussion of technical challenges and areas for personal development. 
       proficient: The self reflection indicates a summary of individual progress in the prior sprint that does not overlap with the contributions of another.  The self reflection indicates a summary of individual activities for the upcoming sprint that does not overlap with the contributions of another.  The reflection includes a thoughtful discussion of technical challenges and areas for personal development.
-    - weight: 30
+    - weight: 27
       description: Standup Meeting Minutes and Attendance
       preemerging: Meeting minutes are missing
       beginning: Meeting minutes are submitted but are missing the attendance record, or do not record progress, plans, and blockers for the members present
       progressing: Meeting minutes are submitted with a complete attendance record and record progress, plans, and blockers for most members, with action items noted
       proficient: Meeting minutes are submitted with a complete attendance record, record progress, plans, and blockers for every member (including notes supplied asynchronously by any absent member), and list action items with owners
-
+    - weight: 10
+      description: "Use of first-draft feedback"
+      preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
+      beginning: "The feedback is mentioned, but the revision changes little."
+      progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
+      proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
 tags:
   - project
   - selfreflection

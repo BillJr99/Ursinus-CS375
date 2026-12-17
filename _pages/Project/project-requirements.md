@@ -11,38 +11,59 @@ info:
     - To identify a compelling software project, its stakeholders, and a capable team to build it
     - To prepare a software requirements document for a software project
 
+  first_draft:
+    description: "A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft."
+    rubric:
+      - description: "Main claim or purpose"
+        one: "The main point is not clear."
+        two: "A main point is present but needs to be sharper."
+        three: "A clear main point that the rest of the draft supports."
+      - description: "Evidence and sources"
+        one: "Little or no evidence or sources."
+        two: "Some evidence or sources, but gaps remain."
+        three: "Evidence and sources for each major point."
+      - description: "Complete draft"
+        one: "Large parts are missing."
+        two: "Most parts are present, in a rough order."
+        three: "Every part is present in a sensible order, ready for feedback."
   rubric:
-  - weight: 20
+  - weight: 18
     description: "Project Concept: Need, Stakeholders, and Team (Part 1)"
     preemerging: No project motivation, stakeholder identification, or group identification is given
     beginning: The concept motivates the project in some way, but the external need, the stakeholder groups, or the group member roles are missing or unclear
     progressing: The concept describes a functional need that can be satisfied within the scope of the course, identifies at least one stakeholder group and their role in shaping requirements, and proposes a group of adequate size in which each member has a specific role
     proficient: The concept describes a compelling functional need that can be satisfied within the scope of the course, identifies multiple stakeholder groups and their roles in shaping requirements, and proposes a group of adequate size with specific member roles and a role rotation schedule
-  - weight: 35
+  - weight: 31.5
     description: Functional Requirements
     preemerging: "Cross-referenced functional requirements are not provided for this project"
     beginning: "One or more functional requirements is missing or unclear, and/or not adequately cross-referenced"
     progressing: "A mostly comprehensive description of each functional requirement is given with a use case or user story and that is cross-referenced"
     proficient: "A comprehensive description of each functional requirement is given with a use case or user story and that is cross-referenced is provided"
-  - weight: 25
+  - weight: 22.5
     description: Stakeholder Feedback and Analysis
     preemerging: No stakeholder feedback is present
     beginning: "Evidence of stakeholder interviews is provided"
     progressing: "Stakeholder feedback is included, including questions and answers to each group"
     proficient: "Stakeholder feedback is included, including questions and answers to each group, as well as a thoughtful digest translating those inputs into functional requirements"
-  - weight: 10
+  - weight: 9
     description: Gantt Chart and Project Schedule
     preemerging: The Gantt chart is missing or incorrect
     beginning: The Gantt chart is incomplete or leaves tasks without an assigned owner
     progressing: The Gantt Chart assigns an owner to every task
     proficient: The Gantt Chart identifies project dependencies and assigns an owner to every task
-  - weight: 10
+  - weight: 9
     description: Non-Functional Requirements
     preemerging: Non-functional requirements are missing from the report
     beginning: Non-functional requirements are not appropriate to the project, but are provided
     progressing: Non-functional requirements are too strict or too minimal for the project scope
     proficient: Reasonable non-Functional requirements are offered for the project
     
+  - weight: 10
+    description: "Use of first-draft feedback"
+    preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
+    beginning: "The feedback is mentioned, but the revision changes little."
+    progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
+    proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
   readings:
     - rlink: "../files/exampledocs/NLiVE_Proposal.pdf"
       rtitle: "Example project concept (proposal) document"

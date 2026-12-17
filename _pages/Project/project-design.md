@@ -10,32 +10,52 @@ info:
   goals:
     - To prepare an Objects/API Summary that incorporates all collected software requirements in abstracted and independent software modules
 
+  first_draft:
+    description: "A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft."
+    rubric:
+      - description: "Main claim or purpose"
+        one: "The main point is not clear."
+        two: "A main point is present but needs to be sharper."
+        three: "A clear main point that the rest of the draft supports."
+      - description: "Evidence and sources"
+        one: "Little or no evidence or sources."
+        two: "Some evidence or sources, but gaps remain."
+        three: "Evidence and sources for each major point."
+      - description: "Complete draft"
+        one: "Large parts are missing."
+        two: "Most parts are present, in a rough order."
+        three: "Every part is present in a sensible order, ready for feedback."
   rubric:
-  - weight: 25
+  - weight: 22.5
     description: Requirements Cross-Reference
     preemerging: The Objects/API Summary is missing references to several requirements
     beginning: The Objects/API Summary incorporates most requirements
     progressing: The Objects/API Summary incorporates all requirements
     proficient: The Objects/API Summary incorporates all requirements in a cross-referenced manner
-  - weight: 25
+  - weight: 22.5
     description: Separation of Concerns
     preemerging: The proposed design does not isolate concerns into software components
     beginning: The proposed design separates requirements into a set of concerns which are mostly captured by a few loosely coupled components
     progressing: The proposed design separates requirements into a set of concerns which are captured by a few loosely coupled components
     proficient: The proposed design separates requirements into a minimal set of concerns which are captured by a few loosely coupled components
-  - weight: 25
+  - weight: 22.5
     description: Data Schema
     preemerging: The data model does not support the proposed software design
     beginning: The data model supports the proposed software design following a major revision
     progressing: The data model supports the proposed software design except for a few minor suggestions
     proficient: The data model is appropriate for the proposed software design   
-  - weight: 25
+  - weight: 22.5
     description: Use Case Traces
     preemerging: Use cases or user stories are not traced through the software components
     beginning: Some use cases or user stories are traced through the software components to ensure they are adequately designed and isolated
     progressing: Most use cases or user stories are traced through the software components to ensure they are adequately designed and isolated
     proficient: Each use case or user story is traced through the software components to ensure they are adequately designed and isolated      
-
+  - weight: 10
+    description: "Use of first-draft feedback"
+    preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
+    beginning: "The feedback is mentioned, but the revision changes little."
+    progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
+    proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
   readings:
     - rlink: "../files/exampledocs/NLiVE_Design.pdf"
       rtitle: "Example design document"

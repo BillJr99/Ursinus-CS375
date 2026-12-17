@@ -10,6 +10,5 @@
 - [ ] Consider proficiency-based grading standards (for example, standards- or specifications-based grading) that reward on-time submissions and consistent, sustained effort across the term. (added 2026-10-29)
 
 - [ ] Discuss AI in the software development lifecycle (AI SDLC): where AI can help with requirements, design, implementation, testing, and maintenance, and what people still need to review and verify.
-- [ ] Consider making the number of on-time submissions and attendance graded Gradebook elements (for example, Canvas assignment groups or columns that count toward the final grade), and update the syllabus grading section and the code/ scripts that build the Gradebook to match.
 
 - [ ] Assignments: add a first-draft due date before each final due date. Grade the first draft all-or-nothing on submission, with heavy written feedback. Grade the final draft partly on how well the student incorporated that feedback and reflected on it, including a short reflection on the changes.

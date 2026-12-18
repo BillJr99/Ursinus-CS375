@@ -3,7 +3,6 @@ layout: activity
 permalink: /Activities/TestingCodeCoverage
 title: "CS375: Software Engineering - Software Testing and Code Coverage"
 
-
 info:
   goals:
     - To differentiate between white box and black box testing
@@ -171,7 +170,6 @@ tags:
   - testing
 
 ---
-
 
 ## Example: Python Testing and Coverage Example
 

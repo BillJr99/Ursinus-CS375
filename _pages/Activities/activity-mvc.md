@@ -3,7 +3,6 @@ layout: activity
 permalink: /Activities/MVC
 title: "CS375: Software Engineering - Model-View-Controller (MVC) Architecture"
 
-
 info:
   goals:
     - To explain the responsibilities of the model, view, and controller layers and why separating them makes software easier to test, maintain, and divide among a team

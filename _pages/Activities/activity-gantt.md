@@ -3,7 +3,6 @@ layout: activity
 permalink: /Activities/Gantt
 title: "CS375: Software Engineering - Task Dependencies: Gantt Charts and the Critical Path"
 
-
 info:
   goals:
     - To explain the critical path in software projects

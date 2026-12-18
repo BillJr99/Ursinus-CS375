@@ -3,7 +3,6 @@ layout: activity
 permalink: /Activities/SoftwareSecurity
 title: "CS375: Software Engineering - Secure Software Engineering"
 
-
 info:
   goals:
     - To define the CIA triad (confidentiality, integrity, and availability) and use it to describe what a given attack violates

@@ -3,7 +3,6 @@ layout: activity
 permalink: /Activities/Deploy
 title: "CS375: Software Engineering - Publishing and Deployment"
 
-
 info:
   goals:
     - To choose an appropriate deployment target for a given software artifact

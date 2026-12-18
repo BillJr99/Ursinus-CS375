@@ -3,7 +3,6 @@ layout: activity
 permalink: /Activities/CICD
 title: "CS375: Software Engineering - Continuous Integration and Continuous Deployment (CI/CD)"
 
-
 info:
   goals:
     - To explain the purpose of Continuous Integration (CI) and Continuous Deployment (CD) in a software team workflow

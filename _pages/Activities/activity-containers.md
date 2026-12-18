@@ -3,7 +3,6 @@ layout: activity
 permalink: /Activities/Containers
 title: "CS375: Software Engineering - Reproducible Environments and Isolation with Docker"
 
-
 info:
   goals:
     - To explain how a container gives a team one reproducible development and testing environment

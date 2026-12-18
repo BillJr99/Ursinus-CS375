@@ -103,11 +103,13 @@ tags:
   
 ---
 
-The purpose of this assignment is to get us set up for the course, both by getting to know each other better, and by setting up the software environment.
+## What to Do
 
-## Personal Survey (5 Pts)
+There are four short parts: a personal survey, an office hours poll, the class notebook and a syllabus check. Put your survey and syllabus answers in one Canvas submission, numbered to match this page.
 
-I gave a couple of fun facts about myself in the class, but I want to get to know you all better. So please submit answers to the following questions in your Canvas submission for this assignment.  You may also send me a private message on {{ page.info.chatname }}, but that is optional.
+### Personal Survey (5 Pts)
+
+I want to get to know you better. Please answer these questions in your Canvas submission. You may also send me a private message on {{ page.info.chatname }}, but that is optional.
 
 1.  Your Name, Your Nickname (if applicable) / Preferred Pronouns
 2.  What is your reason for taking the course? (Blunt honesty is perfectly fine here, if applicable)
@@ -118,21 +120,21 @@ I gave a couple of fun facts about myself in the class, but I want to get to kno
 7.  What are you the most worried about in this course?
 8.  A fun fact about yourself
 9.  Anything else you think I should know?
-10.  Please attach **a headshot** picture to your Canvas submission. I will use this to help get to know your name, but we will also use this in class to arrange groups.
-11. Please post a short introduction and a hello to the class on the Canvas Introductions discussion forum.  There is also a Water Cooler discussion group that you can use for social discussions as well!
-12.  Finally, we will be sharing work with each other through electronic means.  To protect your privacy, you are welcome to use a pseudonym on your work in lieu of your name.  Let me know if you'd like to use a pseudonym on your assignments, and what name you'll use.
+10.  Please attach **a headshot** picture to your Canvas submission. I will use it to learn your name, and we will use it in class to form groups.
+11. Please post a short hello and introduction on the Canvas Introductions discussion forum. The Water Cooler discussion group is there for social chat.
+12.  We will share work with each other online. To protect your privacy, you may use a pseudonym on your work in place of your name. Tell me if you would like one, and which name you will use.
 
-## Web Poll for Office Hours
+### Web Poll for Office Hours
 
-You will not be graded on this, but I want to setup my office hours so that everyone can make at least one of them. Please [click here]({{ page.info.officehourspoll }}) and select every block in which you can attend at least 30 minutes in your schedule. You may use a pseudonym or post anonymously if you wish.
+This is not graded. I want to set my office hours so that everyone can make at least one. Please [click here]({{ page.info.officehourspoll }}) and select every block in which you could attend for at least 30 minutes. You may use a pseudonym or post anonymously.
 
-## Class Notebook
+### Class Notebook
 
-We will use an electronic shared notebook throughout the class.  You'll be able to take notes there, see the whiteboard notes that I create, and respond to some reflective journal prompts throughout the course.  We'll use [{{page.info.class_notebook_name}}]({{ page.info.class_notebook }}), which you can access through this link.
+We will use a shared electronic notebook all term. In it you can take notes, see my whiteboard notes and answer reflective journal prompts. Open [{{page.info.class_notebook_name}}]({{ page.info.class_notebook }}), to get there.
 
-## Syllabus (5pts)
+### Syllabus (5pts)
 
-Please take a moment to familiarize yourself with [the course syllabus]({{ site.baseurl }}). Then, **please include your answers to the following questions in your Canvas submission**
+Read [the course syllabus]({{ site.baseurl }}). Then **include your answers to these questions in your Canvas submission**
 
 1.  True/False: If you choose to work with a buddy, you are allowed to look at your buddy's code and show them your code during labs
 2.  True/False: If you choose to work with a buddy, you are allowed to look at your buddy's code and show them your code for regular assignments.
@@ -149,7 +151,7 @@ Please take a moment to familiarize yourself with [the course syllabus]({{ site.
 
 ### Syllabus Quiz
 
-Take the Syllabus Quiz in Canvas.  It is built from this course's syllabus, so read the parts about late work, when assignments close, the On-Time Submissions category, and final exams week first.  These are the questions it asks about those policies, and you will pick your answers in Canvas:
+Take the Syllabus Quiz in Canvas. It comes from the syllabus, so read the parts on late work, when assignments close, the On-Time Submissions category and final exams week first. Here are the questions it asks about those policies. You pick your answers in Canvas:
 
 1.  How much is taken off a late deliverable for each day it is late?
     - a) 5% per day
@@ -186,3 +188,9 @@ Everything for this assignment goes into one Canvas submission, plus the Canvas 
 5. Post your short introduction to the Canvas Introductions discussion forum. You post it there and do not attach it to the submission.
 
 Name your attached files clearly and use the same convention throughout. Do not attach anything else, such as screenshots or duplicate copies of your answers. You do not submit the office hours poll or the class notebook.
+
+## Self-Check
+
+- Are all 12 survey answers and all 10 syllabus answers in one submission, numbered to match this page?
+- Is your headshot attached?
+- Did you take the Canvas Syllabus Quiz and post your introduction?

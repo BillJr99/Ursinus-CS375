@@ -211,7 +211,7 @@ schedule:
     date: "0"
     title: "Software Project Brainstorm"
     deliverables:
-      - dtitle: "Software Requirements Report: Project Concept (Requirements Part 1) Handed Out"
+      - dtitle: "Software Requirements Report: Project Concept Handed Out"
         dlink: "./Project/Requirements"
         points: 100
         submission_types: "written"
@@ -227,7 +227,7 @@ schedule:
         dlink: "./Assignments/Warmup"
         points: 10
         rubricpath: "_pages/Assignments/asmt-warmup.md"
-      - dtitle: "Software Requirements Report: Project Concept (Requirements Part 1) First Draft Due"
+      - dtitle: "Software Requirements Report: Project Concept First Draft Due"
         dlink: "./Project/Requirements"
         points: 9
         rubricpath: "_pages/Project/project-requirements.md"
@@ -251,7 +251,7 @@ schedule:
     title: "From Waterfall to Agile"
     link: "./files/software-engineering/04-software-processes.pdf"
     deliverables:
-      - dtitle: "Software Requirements Report: Project Concept (Requirements Part 1) Due"
+      - dtitle: "Software Requirements Report: Project Concept Due"
         dlink: "./Project/Requirements"
         points: 100
         submission_types: "written"
@@ -259,9 +259,10 @@ schedule:
   - week: "3"
     date: "1"
     title: "Stakeholder-based Design"
-    link: "./Activities/StakeholderDesign"
+    link: "Activities/liascript-stakeholderdesign.md"
+    liapage: true
     deliverables:
-      - dtitle: "Software Requirements Report: Full Requirements Report Handed Out"
+      - dtitle: "Software Requirements Report: Full Report Handed Out"
         dlink: "./Project/Requirements"
         points: 100
         submission_types: "written"
@@ -275,7 +276,7 @@ schedule:
         dlink: "./Assignments/git"
         points: 100
         rubricpath: "_pages/Assignments/assignment-git.md"
-      - dtitle: "Homework Assignment: Weekly Standup Reflection Handed Out"
+      - dtitle: "Homework Assignment: Standup Reflection Handed Out"
         dlink: "./Assignments/StandupReflection"
         points: 10
         submission_types: "written"
@@ -283,7 +284,8 @@ schedule:
   - week: "4"
     date: "0"
     title: "Gantt Charts and the Critical Path"
-    link: "./Activities/Gantt"
+    link: "Activities/liascript-gantt.md"
+    liapage: true
     readings:
       - rtitle: "MMM Chapter 2"
         rlink: false
@@ -305,17 +307,17 @@ schedule:
     title: "UML Class Diagrams"
     link: "./files/software-engineering/03-uml-testing.pdf"
     deliverables:
-      - dtitle: "Software Requirements Report: Full Requirements Report Due"
+      - dtitle: "Software Requirements Report: Full Report Due"
         dlink: "./Project/Requirements"
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Project/project-requirements.md"
-      - dtitle: "Objects/API Summary: Objects/API Summary Report Handed Out"
+      - dtitle: "Objects/API Summary: Summary Report Handed Out"
         dlink: "./Project/Design"
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Project/project-design.md"    
-      - dtitle: "Homework Assignment: Weekly Standup Reflection Due"
+      - dtitle: "Homework Assignment: Standup Reflection Due"
         dlink: "./Assignments/StandupReflection"
         points: 10
         submission_types: "written"
@@ -333,7 +335,7 @@ schedule:
         points: 10
         submission_types: "written"    
         rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
-      - dtitle: "Objects/API Summary: Objects/API Summary Report First Draft Due"
+      - dtitle: "Objects/API Summary: Summary Report First Draft Due"
         dlink: "./Project/Design"
         points: 9
         rubricpath: "_pages/Project/project-design.md"
@@ -352,9 +354,10 @@ schedule:
   - week: "6"
     date: "1"
     title: "Unit and Output Testing"
-    link: "./Activities/TestingCodeCoverage"
+    link: "Activities/liascript-testingcodecoverage.md"
+    liapage: true
     deliverables:
-      - dtitle: "Objects/API Summary: Objects/API Summary Report Due"
+      - dtitle: "Objects/API Summary: Summary Report Due"
         dlink: "./Project/Design"
         points: 100
         submission_types: "written"
@@ -370,10 +373,12 @@ schedule:
   - week: "6"
     date: "2"
     title: "CI/CD with GitHub Actions and Docker"
-    link: "./Activities/CICD"
+    link: "Activities/liascript-cicd.md"
+    liapage: true
     readings:
       - rtitle: "Activity: Reproducible Environments with Docker"
-        rlink: "./Activities/Containers"
+        rlink: "Activities/liascript-containers.md"
+        liapage: true
       - rtitle: "Continuous Integration by Martin Fowler"
         rlink: "https://martinfowler.com/articles/continuousIntegration.html"
   - week: "8"
@@ -383,12 +388,12 @@ schedule:
     date: "1"
     title: "Control Flow Coverage"
     deliverables:
-      - dtitle: "Homework Assignment: Weekly Standup Reflection Due"
+      - dtitle: "Homework Assignment: Standup Reflection Due"
         dlink: "./Assignments/StandupReflection"
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-standupreflection.md"
-      - dtitle: "Homework Assignment: Weekly Standup Reflection First Draft Due"
+      - dtitle: "Homework Assignment: Standup Reflection First Draft Due"
         dlink: "./Assignments/StandupReflection"
         points: 9
         rubricpath: "_pages/Assignments/assignment-standupreflection.md"
@@ -414,9 +419,10 @@ schedule:
   - week: "10"
     date: "0"
     title: "GUI"
-    link: "./Activities/GUI"
+    link: "Activities/liascript-gui.md"
+    liapage: true
     deliverables:
-      - dtitle: "Homework Assignment: Weekly Standup Reflection Due"
+      - dtitle: "Homework Assignment: Standup Reflection Due"
         dlink: "./Assignments/StandupReflection"
         points: 10
         submission_types: "written"
@@ -427,14 +433,16 @@ schedule:
   - week: "10"
     date: "1"
     title: "Model-View-Controller (MVC)"
-    link: "./Activities/MVC"
+    link: "Activities/liascript-mvc.md"
+    liapage: true
     readings:
       - rtitle: "MVC from MDN Web Docs"
         rlink: "https://developer.mozilla.org/en-US/docs/Glossary/MVC"
   - week: "10"
     date: "2"
     title: "Cloud Architectures"
-    link: "./Activities/Cloud"
+    link: "Activities/liascript-cloud.md"
+    liapage: true
     deliverables:
       - dtitle: "Software Test Plan: Test Plan Due"
         dlink: "./Project/TestPlan"
@@ -448,27 +456,29 @@ schedule:
     date: "0"
     title: "Cloud Architectures"
     deliverables:
-      - dtitle: "Homework Assignment: Weekly Standup Reflection Due"
+      - dtitle: "Homework Assignment: Standup Reflection Due"
         dlink: "./Assignments/StandupReflection"
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-standupreflection.md"
     readings:
       - rtitle: "Activity: Publishing and Deployment"
-        rlink: "./Activities/Deploy"
+        rlink: "Activities/liascript-deploy.md"
+        liapage: true
       - rtitle: "Nguyen et al., An Agent Systems Reference Architecture"
         rlink: "https://apps.dtic.mil/dtic/tr/fulltext/u2/a549190.pdf"
   - week: "11"
     date: "1"
     title: "Secure Software Engineering"
-    link: "./Activities/SoftwareSecurity"
+    link: "Activities/liascript-softwaresecurity.md"
+    liapage: true
     deliverables:
       - dtitle: "Homework Assignment: Securing Your Software Handed Out"
         dlink: "./Assignments/Security"
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-security.md"
-      - dtitle: "Participation: Software Security Knowledge Check Handed Out"
+      - dtitle: "Participation: Security Knowledge Check Handed Out"
         dlink: "./Assignments/Participation/SecurityQuiz"
         points: 10
         submission_types: "written"
@@ -491,7 +501,8 @@ schedule:
   - week: "11"
     date: "2"
     title: "Ethical Case: The Therac-25"
-    link: "./Activities/EthicalCaseTherac25"
+    link: "Activities/liascript-ethicalcasetherac25.md"
+    liapage: true
     readings:
       - rtitle: "Medical Devices: The Therac-25 by Nancy Levinson"
         rlink: "https://web.archive.org/web/20230315023228/https://www.cs.ucf.edu/~dcm/Teaching/COP4600-Fall2010/Literature/Therac25-Leveson.pdf"
@@ -503,12 +514,12 @@ schedule:
     date: "0"
     title: "Project Workshop"
     deliverables:
-      - dtitle: "Homework Assignment: Weekly Standup Reflection Due"
+      - dtitle: "Homework Assignment: Standup Reflection Due"
         dlink: "./Assignments/StandupReflection"
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-standupreflection.md"
-      - dtitle: "Participation: Software Security Knowledge Check Due"
+      - dtitle: "Participation: Security Knowledge Check Due"
         dlink: "./Assignments/Participation/SecurityQuiz"
         points: 10
         submission_types: "written"
@@ -522,7 +533,7 @@ schedule:
     date: "1"
     title: "Project Workshop"
     deliverables:
-      - dtitle: "User Manual: User Manual and Technical Documentation Handed Out"
+      - dtitle: "User Manual: Manual and Documentation Handed Out"
         dlink: "./Project/DocumentationFinalReport"
         points: 100
         submission_types: "written"
@@ -534,7 +545,7 @@ schedule:
     date: "0"
     title: "Project Workshop"
     deliverables:
-      - dtitle: "Homework Assignment: Weekly Standup Reflection Due"
+      - dtitle: "Homework Assignment: Standup Reflection Due"
         dlink: "./Assignments/StandupReflection"
         points: 10
         submission_types: "written"
@@ -578,7 +589,7 @@ schedule:
     date: "2"
     title: "Project Workshop"
     deliverables:
-      - dtitle: "User Manual: User Manual and Technical Documentation Due"
+      - dtitle: "User Manual: Manual and Documentation Due"
         dlink: "./Project/DocumentationFinalReport"
         points: 100
         submission_types: "written"

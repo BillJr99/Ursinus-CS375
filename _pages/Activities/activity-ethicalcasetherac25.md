@@ -4,6 +4,7 @@ title: "CS375: Software Engineering - Ethical Software Engineering Case Study: T
 permalink: /Activities/EthicalCaseTherac25
 tags:
   - ethics
+  - therac25
 ---
 
 This activity is now a slide deck. [Open the deck](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-ethicalcasetherac25.md).

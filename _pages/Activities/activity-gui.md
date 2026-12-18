@@ -4,6 +4,10 @@ title: "CS375: Software Engineering - GUI"
 permalink: /Activities/GUI
 tags:
   - gui
+  - pwa
+  - html5
+  - javascript
+  - css  
 ---
 
 This activity is now a slide deck. [Open the deck](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-gui.md).

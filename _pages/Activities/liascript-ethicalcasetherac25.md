@@ -27,7 +27,9 @@ Read the [case study](https://onlineethics.org/cases/therac-25/history-introduct
 
 ## What Happened
 
-![Therac-25 Malfunction 54 (Ajzh2074, CC BY-SA 4.0, via Wikimedia Commons)](https://commons.wikimedia.org/w/index.php?title=Special:Redirect/file/Therac_25_Malfunction_54_8_sec.gif)
+![Therac-25 Malfunction 54](https://commons.wikimedia.org/w/index.php?title=Special:Redirect/file/Therac_25_Malfunction_54_8_sec.gif)
+
+Image by Ajzh2074, CC BY-SA 4.0, [via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Therac_25_Malfunction_54_8_sec.gif).
 
 **Discuss:** What was Malfunction 54? What steps reproduced it?
 

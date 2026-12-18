@@ -35,7 +35,7 @@ Students wrote a Dockerfile in the [CI/CD deck](liascript-cicd.md). Today we use
 | Registry | A shared library of images | A package repository, such as npm | `docker push` and `docker pull` (ghcr.io, Docker Hub) |
 
 ```
-docker build -t myapp .        # build the image from the Dockerfile
+docker build -t myapp .        # build the image from the Dockerfile (see the CI/CD activity)
 docker run -p 3000:3000 myapp  # run it, publishing container port 3000 to your machine
 ```
 

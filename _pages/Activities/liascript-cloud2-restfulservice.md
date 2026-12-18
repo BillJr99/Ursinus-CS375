@@ -94,6 +94,21 @@ Launch the [RESTful Service Example](https://www.billmongan.com/Ursinus-CS375/as
 2. Call the service from a Node.js program or a browser client.
 3. Call it again with a REST client (Postman, the Advanced REST Client or `curl`) and compare the results.
 
+
+The screenshots below show a post with form parameters, a post with an `application/json` Content-Type, a GET, the data store after posting, and the same calls from `curl`.
+
+![Posting with form parameters](https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/images/examples/restfulserviceexample/postman-restserviceexample.png)
+
+![Posting with application/json Content-Type](https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/images/examples/restfulserviceexample/postman-restserviceexample-contenttype-applicationjson.png)
+
+![A GET request](https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/images/examples/restfulserviceexample/postman-restserviceexample-get.png)
+
+![The data store after posting data](https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/images/examples/restfulserviceexample/mongodb-restserviceexample.png)
+
+![Posting with cURL from the console](https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/images/examples/restfulserviceexample/curl-restserviceexample.png)
+
+![Performing an update with cURL](https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/images/examples/restfulserviceexample/curl-restserviceexample-postputget.png)
+
 **Discuss:** Which HTTP verb creates an item? Retrieves one? Updates one? Deletes one?
 
 <details><summary>Speaker notes</summary>

@@ -1,6 +1,6 @@
 ---
 layout: default-standard
-title: "CS375: Software Engineering - Stakeholder-based Design""
+title: "CS375: Software Engineering - Stakeholder-based Design"
 permalink: /Activities/StakeholderDesign
 tags:
   - ux

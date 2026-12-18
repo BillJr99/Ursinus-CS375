@@ -41,7 +41,9 @@ The expected time for a task weights three guesses: optimistic (O), normal (M) a
 | f | d | 3 | 4 | 8 | 4.50 |
 | g | e | 3 | 5 | 8 | 5.17 |
 
-Times are in days. Data from [Wikipedia: Gantt chart](https://en.wikipedia.org/wiki/Gantt_chart), CC BY-SA. See also [Beta distributions and task scheduling](https://en.wikipedia.org/wiki/Beta_distribution#Project_management:_task_cost_and_schedule_modeling).
+Times are in days. Data from [Wikipedia: Gantt chart](https://en.wikipedia.org/wiki/Gantt_chart), [CC BY-SA](https://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License). The chart below is by Dbsheajr at the English-language Wikipedia, CC BY-SA 3.0, [via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pert_example_gantt_chart.gif).
+
+![Pert example Gantt chart](https://commons.wikimedia.org/w/index.php?title=Special:Redirect/file/Pert_example_gantt_chart.gif) See also [Beta distributions and task scheduling](https://en.wikipedia.org/wiki/Beta_distribution#Project_management:_task_cost_and_schedule_modeling).
 
 **Do:** Check three rows of the TE column with the formula.
 

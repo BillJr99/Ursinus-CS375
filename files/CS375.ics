@@ -79,7 +79,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc05
 DTSTAMP:20250127T000000Z
 DTSTART;VALUE=DATE:20250127
-SUMMARY:CS375 Software Engineering: Software Requirements Report: Project Concept (Requirements Part 1) Handed Out
+SUMMARY:CS375 Software Engineering: Software Requirements Report: Project Concept Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -97,7 +97,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc07
 DTSTAMP:20250129T000000Z
 DTSTART;VALUE=DATE:20250129
-SUMMARY:CS375 Software Engineering: Software Requirements Report: Project Concept (Requirements Part 1) First Draft Due
+SUMMARY:CS375 Software Engineering: Software Requirements Report: Project Concept First Draft Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -124,7 +124,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc0a
 DTSTAMP:20250210T000000Z
 DTSTART;VALUE=DATE:20250210
-SUMMARY:CS375 Software Engineering: Software Requirements Report: Project Concept (Requirements Part 1) Due
+SUMMARY:CS375 Software Engineering: Software Requirements Report: Project Concept Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -133,7 +133,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc0b
 DTSTAMP:20250212T000000Z
 DTSTART;VALUE=DATE:20250212
-SUMMARY:CS375 Software Engineering: Software Requirements Report: Full Requirements Report Handed Out
+SUMMARY:CS375 Software Engineering: Software Requirements Report: Full Report Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -151,7 +151,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc0d
 DTSTAMP:20250214T000000Z
 DTSTART;VALUE=DATE:20250214
-SUMMARY:CS375 Software Engineering: Homework Assignment: Weekly Standup Reflection Handed Out
+SUMMARY:CS375 Software Engineering: Homework Assignment: Standup Reflection Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -160,7 +160,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc0e
 DTSTAMP:20250224T000000Z
 DTSTART;VALUE=DATE:20250224
-SUMMARY:CS375 Software Engineering: Software Requirements Report: Full Requirements Report Due
+SUMMARY:CS375 Software Engineering: Software Requirements Report: Full Report Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -169,7 +169,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc0f
 DTSTAMP:20250224T000000Z
 DTSTART;VALUE=DATE:20250224
-SUMMARY:CS375 Software Engineering: Objects/API Summary: Objects/API Summary Report Handed Out
+SUMMARY:CS375 Software Engineering: Objects/API Summary: Summary Report Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -178,7 +178,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc10
 DTSTAMP:20250224T000000Z
 DTSTART;VALUE=DATE:20250224
-SUMMARY:CS375 Software Engineering: Homework Assignment: Weekly Standup Reflection Due
+SUMMARY:CS375 Software Engineering: Homework Assignment: Standup Reflection Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -196,7 +196,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc12
 DTSTAMP:20250226T000000Z
 DTSTART;VALUE=DATE:20250226
-SUMMARY:CS375 Software Engineering: Objects/API Summary: Objects/API Summary Report First Draft Due
+SUMMARY:CS375 Software Engineering: Objects/API Summary: Summary Report First Draft Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -205,7 +205,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc13
 DTSTAMP:20250305T000000Z
 DTSTART;VALUE=DATE:20250305
-SUMMARY:CS375 Software Engineering: Objects/API Summary: Objects/API Summary Report Due
+SUMMARY:CS375 Software Engineering: Objects/API Summary: Summary Report Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -223,7 +223,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc15
 DTSTAMP:20250319T000000Z
 DTSTART;VALUE=DATE:20250319
-SUMMARY:CS375 Software Engineering: Homework Assignment: Weekly Standup Reflection Due
+SUMMARY:CS375 Software Engineering: Homework Assignment: Standup Reflection Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -232,7 +232,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc16
 DTSTAMP:20250319T000000Z
 DTSTART;VALUE=DATE:20250319
-SUMMARY:CS375 Software Engineering: Homework Assignment: Weekly Standup Reflection First Draft Due
+SUMMARY:CS375 Software Engineering: Homework Assignment: Standup Reflection First Draft Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -259,7 +259,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc19
 DTSTAMP:20250331T000000Z
 DTSTART;VALUE=DATE:20250331
-SUMMARY:CS375 Software Engineering: Homework Assignment: Weekly Standup Reflection Due
+SUMMARY:CS375 Software Engineering: Homework Assignment: Standup Reflection Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -277,7 +277,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc1b
 DTSTAMP:20250407T000000Z
 DTSTART;VALUE=DATE:20250407
-SUMMARY:CS375 Software Engineering: Homework Assignment: Weekly Standup Reflection Due
+SUMMARY:CS375 Software Engineering: Homework Assignment: Standup Reflection Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -295,7 +295,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc1d
 DTSTAMP:20250409T000000Z
 DTSTART;VALUE=DATE:20250409
-SUMMARY:CS375 Software Engineering: Participation: Software Security Knowledge Check Handed Out
+SUMMARY:CS375 Software Engineering: Participation: Security Knowledge Check Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -322,7 +322,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc20
 DTSTAMP:20250414T000000Z
 DTSTART;VALUE=DATE:20250414
-SUMMARY:CS375 Software Engineering: Homework Assignment: Weekly Standup Reflection Due
+SUMMARY:CS375 Software Engineering: Homework Assignment: Standup Reflection Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -331,7 +331,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc21
 DTSTAMP:20250414T000000Z
 DTSTART;VALUE=DATE:20250414
-SUMMARY:CS375 Software Engineering: Participation: Software Security Knowledge Check Due
+SUMMARY:CS375 Software Engineering: Participation: Security Knowledge Check Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -349,7 +349,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc23
 DTSTAMP:20250416T000000Z
 DTSTART;VALUE=DATE:20250416
-SUMMARY:CS375 Software Engineering: User Manual: User Manual and Technical Documentation Handed Out
+SUMMARY:CS375 Software Engineering: User Manual: Manual and Documentation Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -358,7 +358,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc24
 DTSTAMP:20250421T000000Z
 DTSTART;VALUE=DATE:20250421
-SUMMARY:CS375 Software Engineering: Homework Assignment: Weekly Standup Reflection Due
+SUMMARY:CS375 Software Engineering: Homework Assignment: Standup Reflection Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -412,7 +412,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc2a
 DTSTAMP:20250502T000000Z
 DTSTART;VALUE=DATE:20250502
-SUMMARY:CS375 Software Engineering: User Manual: User Manual and Technical Documentation Due
+SUMMARY:CS375 Software Engineering: User Manual: Manual and Documentation Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3

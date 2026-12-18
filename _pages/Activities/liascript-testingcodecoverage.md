@@ -46,7 +46,7 @@ public class Main {
 
 **Discuss:** How many calls would you make to `triangleArea` before you call it passing? Which inputs would you use?
 
-**Do:** Design a unit test for `triangleArea` with the [JUnit guide](../NetBeans/JUnit). Write the code in your notes. You do not need to run it, because we do that in lab.
+**Do:** Design a unit test for `triangleArea` with the JUnit guide. Write the code in your notes. You do not need to run it, because we do that in lab.
 
 **Do:** Floating point values cannot always be compared for equality. Change the program to use `double`, and write the tests again. Where does a tolerance go in `assertEquals`?
 

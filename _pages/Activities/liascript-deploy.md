@@ -38,7 +38,7 @@ Two rules apply to every target: version everything, and never put secrets in yo
 **Discuss:**
 
 - For your project, which target fits the piece you want to ship: a utility, an API endpoint, the whole app, or a documentation site?
-- Which have you used already? (ghcr in the [CI/CD deck](liascript-cicd.md), GitHub Pages in the [git assignment](../Assignments/git) and the [User Manual deliverable](../Project/DocumentationFinalReport).)
+- Which have you used already? (ghcr in the [CI/CD deck](liascript-cicd.md), GitHub Pages in the [git assignment](https://www.billmongan.com/Ursinus-CS375/Assignments/git) and the [User Manual deliverable](https://www.billmongan.com/Ursinus-CS375/Project/DocumentationFinalReport).)
 - Why might one project use two targets at once, such as a package on npm and a docs site on Pages?
 
 <details><summary>Speaker notes</summary>
@@ -168,7 +168,7 @@ In CI, store the npm automation token as a secret such as `NPM_TOKEN`. The workf
 
 <details><summary>Speaker notes</summary>
 
-Attackers scan public repositories for committed tokens, and finding one is trivial. This repeats the point of the [Secure Software Engineering deck](liascript-softwaresecurity.md) and the [security assignment](../Assignments/Security).
+Attackers scan public repositories for committed tokens, and finding one is trivial. This repeats the point of the [Secure Software Engineering deck](liascript-softwaresecurity.md) and the [security assignment](https://www.billmongan.com/Ursinus-CS375/Assignments/Security).
 
 </details>
 
@@ -188,5 +188,5 @@ In GitHub Actions, use `docker/login-action` with `DOCKERHUB_USERNAME` and `DOCK
 
 **Do:**
 
-1. In your [technical documentation](../Project/DocumentationFinalReport), state which deployment targets your team will use for the final demo, and justify them with the table in "Choosing a Target".
+1. In your [technical documentation](https://www.billmongan.com/Ursinus-CS375/Project/DocumentationFinalReport), state which deployment targets your team will use for the final demo, and justify them with the table in "Choosing a Target".
 2. Put one deploy credential in your repository's Actions secrets and use it in a workflow step. Check that it works and that the token appears nowhere in your source.

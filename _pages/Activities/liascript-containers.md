@@ -67,7 +67,7 @@ docker rm <name>        # remove a stopped container
 
 <details><summary>Speaker notes</summary>
 
-The exec shell is the most useful of these. It uses the command-line skills from the [git assignment](../Assignments/git).
+The exec shell is the most useful of these. It uses the command-line skills from the [git assignment](https://www.billmongan.com/Ursinus-CS375/Assignments/git).
 
 </details>
 

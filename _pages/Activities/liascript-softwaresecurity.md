@@ -107,7 +107,7 @@ The signature stops the edit, since only the server can compute a new one. The o
 
 ## Secrets, Hashing and Signatures (OWASP A02)
 
-From the [git assignment](../Assignments/git): you generated a key pair. Data encrypted with your public key can be decrypted only with your private key. A digital signature made with your private key can be checked by anyone with your public key, which shows you made it.
+From the [git assignment](https://www.billmongan.com/Ursinus-CS375/Assignments/git): you generated a key pair. Data encrypted with your public key can be decrypted only with your private key. A digital signature made with your private key can be checked by anyone with your public key, which shows you made it.
 
 - Hashing is one-way. For passwords, store `hash(password + salt)` and hash again on login to compare. You never un-hash.
 - Encryption is two-way. You encrypt so an authorized party can decrypt later.
@@ -172,7 +172,7 @@ Threat modeling mostly organizes defenses students already know. It is cheapest 
 
 ## Your Turn
 
-These tie to your [Test Plan](../Project/TestPlan) and [Design](../Project/Design) deliverables, and set up the [Security assignment](../Assignments/Security) and the [Security Capstone](../Assignments/SecurityCapstone).
+These tie to your [Test Plan](https://www.billmongan.com/Ursinus-CS375/Project/TestPlan) and [Design](https://www.billmongan.com/Ursinus-CS375/Project/Design) deliverables, and set up the [Security assignment](https://www.billmongan.com/Ursinus-CS375/Assignments/Security) and the [Security Capstone](https://www.billmongan.com/Ursinus-CS375/Assignments/SecurityCapstone).
 
 **Do:**
 

@@ -7,6 +7,7 @@ title: "CS375: Software Engineering - Weekly Standup Reflection"
 info:
   coursenum: CS375
   points: 10
+  purpose: "Keep the team in sync each week and make your own work and plans visible, so problems show up early while they are cheap to fix."
   goals:
     - "To self-reflect upon your individual contributions to the group"
     - "To plan individual and group activities for the upcoming sprint"
@@ -155,13 +156,15 @@ tags:
 
 ---
 
-### Weekly Cadence
+## What to Do
 
-Your group will hold a standup meeting **every week** for the duration of the project, and one member (the scrum lead, per your role rotation) will submit the group's standup minutes **each week** along with your individual reflections.  A "standup" is deliberately short -- 15 minutes or less (traditionally, short enough to hold while standing) -- because it is a synchronization meeting, not a working meeting: each member answers three questions, blockers are *identified* (not solved), and anything that needs discussion is scheduled separately with just the people involved.
+Your group holds a standup meeting every week for the whole project. Each week, the scrum lead (from your role rotation) submits the group's minutes, and every member submits an individual reflection.
 
-### Standup Minutes: What to Submit Each Week
+A standup is short, 15 minutes or less, because it keeps the team in sync and is not a working meeting. Each member answers three questions: what you finished, what you will do next and what is blocking you. The group names blockers but does not solve them in the meeting. Anything that needs discussion is scheduled separately with only the people involved.
 
-Each week, your group's scrum lead submits one set of minutes using the following template.  **Attendance is required content**: list every group member and mark them present or absent.  An absent member should supply their three answers asynchronously (by message to the scrum lead) so the team's plan stays complete; note these as "(submitted asynchronously)."
+### Standup Minutes
+
+The scrum lead fills in this template each week. List every group member and mark each present or absent. An absent member sends their three answers to the scrum lead, who notes them as "(submitted asynchronously)," so the plan stays complete.
 
 ```
 Standup Minutes -- <Project Name>
@@ -189,20 +192,20 @@ Action Items:
   - <action> -- owner: <name> -- due: <date>
 ```
 
-Keep all of your minutes in your project repository (for example, in a `minutes/` folder, one Markdown file per week) so that they are version-controlled and the whole team can see them; submit each week's file (or a link to it) with your reflection.
+Keep the minutes in your project repository, for example in a `minutes/` folder with one Markdown file per week. Everyone can then see them, and they are under version control.
 
-### What to Do (Individual Reflection)
+### Individual Reflection
 
-In the self-reflection, you are to periodically comment on these areas:
+In your reflection, answer these six prompts in order:
 
-1. Your individual contributions during the prior sprint
-2. Your planned individual contributions during the upcoming sprint
-3. Any technical challenges that you face that are preventing you from achieving your planned contributions to the group
-4. Any areas for personal and professional development that would better enable you to meet your planned contributions on-schedule
-5. Was your group able to produce a prototype for this sprint, or to synthesize existing prototype(s) into a polished design?  If so, describe this here.
-6. Provide a screenshot of your Kanban that reflects your Gantt chart tasks and the current state of those tasks.  If the Gantt chart does not already assign a point person to each task, indicate that on your reflection report here.
+1. What did you contribute during the last sprint?
+2. What will you contribute during the next sprint?
+3. What technical challenges keep you from meeting your plan?
+4. What would you like to learn or practice to meet your plan on schedule?
+5. Did your group produce a prototype this sprint, or combine existing prototypes into a polished design? If so, describe it.
+6. Add a screenshot of your Kanban board showing your Gantt chart tasks and their current state. If the Gantt chart does not name a point person for each task, say so here.
 
-Your discussion of prior and planned individual contributions should align with the project plan and Gantt chart.  They should be generally on-schedule, or a group-led revision to the schedule should take place and be documented.  In addition, these contributions should not overlap with the claimed contributions of others.  In other words, you should comment on what, specifically, you accomplished during the past sprint (and what you plan to accomplish during the upcoming sprint).
+Your contributions should match the project plan and the Gantt chart and be on schedule. If they are not, the group should revise the schedule and write that down. Your tasks should not overlap with tasks others claimed. Say what you did, specifically, and what you will do next.
 
 ## What to Turn In
 
@@ -214,3 +217,10 @@ Submit the following in Canvas each time a reflection is due. The scrum lead for
 4. Leave out minutes from other weeks, old drafts, and unrelated screenshots. The first draft contains a shorter version of the same items.
 
 Name your reflection clearly and use the same convention each week.
+
+## Self-Check
+
+- Does the minutes file list every member, with present or absent?
+- Does every task in your reflection match a task in the Gantt chart?
+- Is the Kanban screenshot current?
+- Did you answer all six prompts, in order?

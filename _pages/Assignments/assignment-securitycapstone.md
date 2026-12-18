@@ -7,6 +7,7 @@ title: "CS375: Software Engineering - Cybersecurity Capstone: Secure Your System
 info:
   coursenum: CS375
   points: 100
+  purpose: "Carry out a complete, professional security assessment of a real system: model the threats, automate scanning, test it the way an attacker would, fix what you find and report it so others can reproduce it."
   goals:
     - To produce a complete STRIDE threat model of a software system, supported by a data-flow diagram
     - To integrate automated static analysis and dependency scanning into a continuous integration pipeline that must pass on the main branch
@@ -170,15 +171,17 @@ tags:
 
 ---
 
-This capstone is for students who want to specialize in cybersecurity. It takes the four-fix [Securing Your Software](./Security) assignment and turns it into a complete, professional security engagement against your team project (or, with the instructor's approval, against a designated target such as [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/)). You will threat-model the whole system, automate security scanning in your pipeline, run a methodical penetration test, remediate what you find, and report it the way a professional security team would.
+## What to Do
 
-Treat this as if you were hired to assess the system. Everything you claim should be **reproducible** by the reader from your report.
+This capstone is for students who want to specialize in cybersecurity. It extends the four fixes of [Securing Your Software](./Security) into a full security engagement against your team project. With the instructor's approval, you may use a target such as [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/) instead. You will threat-model the system, automate scanning in your pipeline, run a methodical penetration test, fix what you find, and report it as a professional team would.
 
-### 1. Threat Model (Design)
+Act as if you were hired to assess the system. A reader should be able to reproduce every claim from your report. Work through the five parts in order.
+
+### Part 1: Threat Model (Design)
 
 Produce a **data-flow diagram** of your system that marks every **trust boundary** (where data crosses from less-trusted to more-trusted, e.g. browser → server, server → database). Then apply [STRIDE](../Activities/SoftwareSecurity) systematically to each element and data flow. For every plausible threat, record the property it violates (CIA), a mapped mitigation with its OWASP category and/or CWE, and where in the system it is addressed. A free tool such as [OWASP Threat Dragon](https://owasp.org/www-project-threat-dragon/) is ideal for the diagram.
 
-### 2. Automate Security in CI (Deployment)
+### Part 2: Automate Security in CI (Deployment)
 
 Extend the continuous integration workflow you built in the [CI/CD activity](../Activities/CICD) and required for your [Test Plan](../Project/TestPlan) so that, on every push, it runs:
 
@@ -187,7 +190,7 @@ Extend the continuous integration workflow you built in the [CI/CD activity](../
 
 These checks must **pass (green) on your main branch**, and your report must link to a passing run. Triage every finding: fix it, or justify it as accepted risk with a reason.
 
-### 3. Penetration Test (Verification)
+### Part 3: Penetration Test (Verification)
 
 Conduct a penetration test following a **documented methodology** -- the [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/) or the [PTES](https://web.archive.org/web/20261001065739/http://www.pentest-standard.org/index.php/Main_Page). Define and state your **scope** and **rules of engagement** first (only test systems you are authorized to test). For each finding, record:
 
@@ -198,11 +201,11 @@ Conduct a penetration test following a **documented methodology** -- the [OWASP 
 
 Practicing against a deliberately vulnerable app first -- [WebGoat](https://owasp.org/www-project-webgoat/) or [Juice Shop](https://owasp.org/www-project-juice-shop/) -- is a good way to build technique before testing your own system.
 
-### 4. Remediate and Add Abuse-Case Tests
+### Part 4: Remediate and Add Abuse-Case Tests
 
 Remediate findings in **severity order** (highest CVSS first). For each remediated finding, add an **abuse-case regression test** -- a test of what must *not* be allowed (e.g., "an unauthenticated request receives `401`", "user Bob cannot read user Alice's note", "a 10 MB note is rejected"). Each test should **fail before** your fix and **pass after**, and it should run in CI so the vulnerability cannot silently return. These extend the layered test matrix from the [testing activity](../Activities/TestingCodeCoverage) with a security lens.
 
-### 5. Security Report (with ASVS Validation)
+### Part 5: Security Report (with ASVS Validation)
 
 Write a professional security report containing:
 
@@ -224,3 +227,11 @@ Your submission has these parts:
 4. Leave out build output, exploit tools or captured data that the reader does not need to reproduce your results, real credentials, and personal data. Use a `.gitignore` file to keep them out.
 
 Name your files clearly and use the same convention throughout.
+
+## Self-Check
+
+- Does your data-flow diagram mark every trust boundary?
+- Is your CI run green on the main branch, and is every finding fixed or justified?
+- Does each penetration-test finding have steps, evidence, a CWE and a CVSS score?
+- Does each abuse-case test fail before its fix and pass after?
+- Did you test only systems you are authorized to test?

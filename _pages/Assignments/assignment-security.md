@@ -86,7 +86,7 @@ info:
     progressing: "Your project builds and the existing tests pass, but you add no new test"
     proficient: "Your project builds and its test suite passes, including the new access-control test from task 3"
   - weight: !!int "10"
-    description: "Use of first-draft feedback"
+    description: "Revision from the first draft"
     preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
     beginning: "The feedback is mentioned, but the revision changes little."
     progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."

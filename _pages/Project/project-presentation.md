@@ -6,6 +6,7 @@ title: "CS375: Software Engineering - Code and Presentation"
 
 info:
   coursenum: CS375
+  purpose: "Present what your team built, show it working, and show that you can explain and defend the code."
   points: 100
   goals:
     - To prepare and present a medium-sized software project from a technical and user perspective
@@ -153,6 +154,7 @@ tags:
   - project
   
 ---
+## What to Do
 
 Submit your final presentation and codebase.  Each member of your group should have a speaking role in the presentation, which should last approximately 20 minutes (15 minutes speaking and demonstration, with 5 minutes of questions and answers).  You should rehearse your presentation as a group at least once before presenting!  Dress appropriately for the presentation, if you are able.
 
@@ -173,3 +175,9 @@ Submit in Canvas the link to your project website, which holds everything below.
 5. One person submits the link for the group. Every member takes a speaking role.
 
 Name your files clearly and use the same convention throughout.
+
+## Self-Check
+
+- Does every member have a speaking role?
+- Did you record the demo, and is it linked from the website?
+- Is the repository shared with every member and the instructor?

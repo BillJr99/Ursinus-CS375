@@ -12,6 +12,9 @@ info:
   chatname: "Microsoft Teams"
   submission: "Submit this assignment in Canvas: your survey answers, your answers to the syllabus questions, and the Syllabus Quiz. There is no need to write up any documentation. You may also message me on Microsoft Teams if you have a question or want to say hello, but that is optional."
   purpose: "Get set up for the course: tell me about yourself, learn how the course works, and confirm you can find the syllabus, the notebook and the help room."
+  goals:
+    - To introduce yourself and get to know the class
+    - To find the syllabus, the class notebook and the help room
   points: 10
   rubric:
   - weight: !!int "12"

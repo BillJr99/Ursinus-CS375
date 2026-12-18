@@ -7,6 +7,8 @@ title: "CS375: Software Engineering - Participation Pre Assessment"
 info:
   coursenum: CS375
   purpose: "Set your own participation goals for the term, so that you and I can both see what you are working toward."
+  goals:
+    - To set personal participation goals for the course
   points: 10
   rubric:
   - weight: !!int "20"

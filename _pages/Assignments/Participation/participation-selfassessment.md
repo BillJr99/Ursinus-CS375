@@ -7,6 +7,8 @@ title: "CS375: Software Engineering - Participation Self Assessment"
 info:
   coursenum: CS375
   purpose: "Look honestly at your own participation, measure it against the goals you set, and say what you will do next."
+  goals:
+    - To evaluate your own participation against your goals
   points: 10
   rubric:
   - weight: !!int "12"

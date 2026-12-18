@@ -6,6 +6,7 @@ title: "CS375: Software Engineering - Project Concept (Requirements Report, Part
 
 info:
   coursenum: CS375
+  purpose: "Find the early-semester proposal milestone, which now lives in the Requirements Report."
   points: 100
   goals:
     - To identify a compelling software project, its stakeholders, and a capable team to build it

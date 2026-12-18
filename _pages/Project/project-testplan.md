@@ -6,6 +6,7 @@ title: "CS375: Software Engineering - Test Plan"
 
 info:
   coursenum: CS375
+  purpose: "Plan how you will show that your software works: unit tests, output tests and acceptance scripts that together cover every requirement."
   points: 100
   goals:
     - To produce a test plan including unit tests, output tests, and user acceptance tests
@@ -115,7 +116,7 @@ info:
     progressing: "You post the test plan on your website, with a broken link or two"
     proficient: "You post the test plan on your project website, and every link opens"
   - weight: !!int "10"
-    description: "Use of first-draft feedback"
+    description: "Revision from the first draft"
     preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
     beginning: "The feedback is mentioned, but the revision changes little."
     progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
@@ -172,6 +173,7 @@ tags:
   - project
   
 ---
+## What to Do
 
 For the test plan, you will create a document that lists and describes all the tests that you will perform to validate your software project.  These will become unit tests, integration or output tests, and user acceptance test scripts (that a non-technical user could follow to validate the functionality of your project).
 
@@ -210,3 +212,9 @@ Submit in Canvas the link to your Test Plan on your project website. The same li
 3. Your GitHub Actions workflow file (under `.github/workflows/`) and a link to, or screenshot of, a passing run from the Actions tab of your repository.
 4. Share the repository with every member of your group, and make sure the links open for the grader.
 5. Leave out coverage output, build files, the virtual environment, `node_modules`, and old copies of the plan. Use a `.gitignore` file to keep them out. One person submits the link for the group.
+
+## Self-Check
+
+- Is every requirement covered by at least one acceptance script?
+- Is your CI workflow passing on main?
+- Are white box and black box tests organized by layer?

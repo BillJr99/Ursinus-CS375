@@ -103,7 +103,7 @@ info:
     progressing: "You list a schedule check and action items, but some action items have no owner or date"
     proficient: "You record a schedule check against the Gantt chart and action items, each with an owner and due date"
   - weight: !!int "10"
-    description: "Use of first-draft feedback"
+    description: "Revision from the first draft"
     preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
     beginning: "The feedback is mentioned, but the revision changes little."
     progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."

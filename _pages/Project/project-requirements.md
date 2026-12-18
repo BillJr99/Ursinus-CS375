@@ -6,6 +6,7 @@ title: "CS375: Software Engineering - Requirements Report"
 
 info:
   coursenum: CS375
+  purpose: "Define a software project worth building, find out what its users really need, and turn that into numbered, testable requirements and a schedule."
   points: 100
   goals:
     - To identify a compelling software project, its stakeholders, and a capable team to build it
@@ -146,7 +147,7 @@ info:
     progressing: "Your shared repository holds the reports, and you protect main or track work with issues, but not both"
     proficient: "Your repository is shared with every teammate and holds the reports as pages, main is protected with required pull request reviews, and you track work as issues tied to sprint milestones"
   - weight: !!int "10"
-    description: "Use of first-draft feedback"
+    description: "Revision from the first draft"
     preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
     beginning: "The feedback is mentioned, but the revision changes little."
     progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
@@ -205,6 +206,7 @@ tags:
   - project
 
 ---
+## What to Do
 
 The Requirements Report is the first of the four graded project documents (Requirements, Objects/API Summary, Test Plan, and User Manual).  It is submitted in **two installments**: **Part 1 (Project Concept)** early in the semester, in which you propose what you will build, for whom, and with what team; and the **full report** a few weeks later, which incorporates a (possibly revised) Part 1 along with your stakeholder-informed functional and non-functional requirements and project schedule.  Each installment is submitted and graded on the schedule; the full report is graded using the complete rubric on this page, and Part 1 using its Project Concept criteria.
 
@@ -232,10 +234,10 @@ Your concept should contain the following, likely as document sections:
 
 1. A description of your project
 2. A compelling need for the project 
-* Be clear about the problem you are solving, and for whom you plan to solve those problems
+- Be clear about the problem you are solving, and for whom you plan to solve those problems
 3. A description of your stakeholder groups
 4. The technical expertise of your project group, as well as each member's roles and responsibilities
-* A discussion of technical aspects your group may need to learn in order to be successful
+- A discussion of technical aspects your group may need to learn in order to be successful
 5. The minimum viable project scope: what functionality would you absolutely need to complete to be successful?
 6. Aspirant scope: what additional features do you want to incorporate if time permits?
 7. A rough timeline of the project scope, estimating on an hourly basis (assuming 8 hours per week per group member) the duration of each feature you identified as minimally viable and aspirant.
@@ -306,3 +308,9 @@ Submit in Canvas the link to the pages on your project website for this report. 
 5. One person submits the link for the group, and everyone is listed as a member.
 
 Name your pages and files clearly and use the same convention throughout.
+
+## Self-Check
+
+- Does the concept have all nine required elements?
+- Does each functional requirement have a use case or user story, and does each Gantt task have one owner?
+- Did you talk to real stakeholders, and do your requirements come from what they said?

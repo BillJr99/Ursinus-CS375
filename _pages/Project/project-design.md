@@ -6,6 +6,7 @@ title: "CS375: Software Engineering - Objects/API Summary Report"
 
 info:
   coursenum: CS375
+  purpose: "Describe the objects and APIs of your system precisely enough that a teammate could build and test each part from your description alone."
   points: 100
   goals:
     - To prepare an Objects/API Summary that incorporates all collected software requirements in abstracted and independent software modules
@@ -115,7 +116,7 @@ info:
     progressing: "You give a palette with hex codes under the 60-30-10 rule, but you do not compute the contrast ratio"
     proficient: "You give a palette with hex codes under the 60-30-10 rule, compute a body text contrast of at least 4.5:1 (WCAG AA), and convey no meaning by color alone"
   - weight: !!int "10"
-    description: "Use of first-draft feedback"
+    description: "Revision from the first draft"
     preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
     beginning: "The feedback is mentioned, but the revision changes little."
     progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
@@ -172,6 +173,7 @@ tags:
   - project
   
 ---
+## What to Do
 
 The Objects/API Summary (formerly called the Design Report) is the second of the four graded project documents (Requirements, Objects/API Summary, Test Plan, and User Manual).  It is a catalog of the *things* your system is made of -- the classes/objects, the API endpoints or microservices, and the data schema -- and how your requirements map onto them.  Think of it as the document a new developer would read to learn what exists in your system and where each responsibility lives.
 
@@ -201,11 +203,11 @@ Finally, for each requirement, show a flowchart that describes the trace through
 
 Before submitting, review your design against this checklist (and note in the document that you have); these are the mistakes most often caught in review:
 
-* **Default values live in the model or controller, never the view.**  For every field the user does not consciously choose (creation timestamps such as `createDate`, record IDs, owning user, initial status), your schema or controller supplies the value -- for example `createDate TIMESTAMP DEFAULT CURRENT_TIMESTAMP` in the schema, rather than a value posted from a form.  See the [MVC activity's design guideline](../Activities/MVC) for the bad-vs-good example.  Identify each such field in your schema and state which layer supplies it.
-* **Every requirement key appears** next to at least one class, method, or endpoint (and vice versa: no orphan components with no requirement).
-* **Each component has one job**: no class or service accomplishes an unrelated cluster of requirements.
-* **Sensitive routes name their guard**: any endpoint marked "Auth Required" identifies the middleware or check that enforces it.
-* **UI color palette is specified and accessible**: your design names the palette (hex codes) allocated by the 60-30-10 rule, your body text/background pair meets the WCAG AA contrast ratio of at least 4.5:1 (record the computed ratio), and no meaning in the UI is conveyed by color alone.  See the [GUI activity's color section](../Activities/GUI) for the tools and the math.
+- **Default values live in the model or controller, never the view.**  For every field the user does not consciously choose (creation timestamps such as `createDate`, record IDs, owning user, initial status), your schema or controller supplies the value -- for example `createDate TIMESTAMP DEFAULT CURRENT_TIMESTAMP` in the schema, rather than a value posted from a form.  See the [MVC activity's design guideline](../Activities/MVC) for the bad-vs-good example.  Identify each such field in your schema and state which layer supplies it.
+- **Every requirement key appears** next to at least one class, method, or endpoint (and vice versa: no orphan components with no requirement).
+- **Each component has one job**: no class or service accomplishes an unrelated cluster of requirements.
+- **Sensitive routes name their guard**: any endpoint marked "Auth Required" identifies the middleware or check that enforces it.
+- **UI color palette is specified and accessible**: your design names the palette (hex codes) allocated by the 60-30-10 rule, your body text/background pair meets the WCAG AA contrast ratio of at least 4.5:1 (record the computed ratio), and no meaning in the UI is conveyed by color alone.  See the [GUI activity's color section](../Activities/GUI) for the tools and the math.
 
 ### Website
 
@@ -222,3 +224,9 @@ Submit in Canvas the link to your Objects/API Summary on your project website. T
 5. Leave out old versions beside the final, build output, and unrelated files. One person submits the link for the group.
 
 Name your pages and files clearly and use the same convention throughout.
+
+## Self-Check
+
+- Does every requirement key appear next to at least one component, and every component next to a key?
+- Does each component have pre- and post-conditions, and one job?
+- Did you complete the Design Review Checklist and note it on the page?

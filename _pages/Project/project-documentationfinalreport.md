@@ -6,6 +6,7 @@ title: "CS375: Software Engineering - User Manual and Technical Documentation"
 
 info:
   coursenum: CS375
+  purpose: "Document your software so that a non-technical user can use it and the next developer can build, deploy and test it."
   points: 100
   goals:
     - To prepare a final user manual and technical manual for a medium-sized software project
@@ -163,6 +164,7 @@ tags:
   - project
   
 ---
+## What to Do
 
 The User Manual (formerly called the Final Report) is the last of the four graded project documents (Requirements, Objects/API Summary, Test Plan, and User Manual).  It documents the work that you've done so that a) non-technical audiences can use your software, and b) technical users can deploy, maintain, and enhance your project.
 
@@ -204,3 +206,9 @@ Submit in Canvas the live URL of your GitHub Pages website, placed at the top of
 4. One person submits the URL for the group.
 
 Name your pages clearly and use the same convention throughout, so the links on your landing page match the files.
+
+## Self-Check
+
+- Can someone from your stakeholder group follow the manual with no help?
+- Is the site live for anyone, with every report linked from the landing page?
+- Does it include the test results and the coverage report?

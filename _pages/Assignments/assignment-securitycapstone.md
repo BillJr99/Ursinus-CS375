@@ -185,8 +185,8 @@ Produce a **data-flow diagram** of your system that marks every **trust boundary
 
 Extend the continuous integration workflow you built in the [CI/CD activity](../Activities/CICD) and required for your [Test Plan](../Project/TestPlan) so that, on every push, it runs:
 
-* **Static application security testing (SAST)** -- [CodeQL](https://codeql.github.com/) or [Semgrep](https://semgrep.dev/docs/) -- to find vulnerable code patterns.
-* **Dependency / supply-chain scanning** -- Dependabot, `npm audit`, or GitHub dependency review -- to catch components with known CVEs (recall the real `polyfill.io` supply-chain incident in this course's own history).
+- **Static application security testing (SAST)** -- [CodeQL](https://codeql.github.com/) or [Semgrep](https://semgrep.dev/docs/) -- to find vulnerable code patterns.
+- **Dependency / supply-chain scanning** -- Dependabot, `npm audit`, or GitHub dependency review -- to catch components with known CVEs (recall the real `polyfill.io` supply-chain incident in this course's own history).
 
 These checks must **pass (green) on your main branch**, and your report must link to a passing run. Triage every finding: fix it, or justify it as accepted risk with a reason.
 
@@ -194,10 +194,10 @@ These checks must **pass (green) on your main branch**, and your report must lin
 
 Conduct a penetration test following a **documented methodology** -- the [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/) or the [PTES](https://web.archive.org/web/20261001065739/http://www.pentest-standard.org/index.php/Main_Page). Define and state your **scope** and **rules of engagement** first (only test systems you are authorized to test). For each finding, record:
 
-* reproduction steps and evidence (request/response, screenshot, or script);
-* the vulnerability class (OWASP/CWE);
-* a [CVSS](https://www.first.org/cvss/) vector and score;
-* the impact, expressed in terms of the CIA triad.
+- reproduction steps and evidence (request/response, screenshot, or script);
+- the vulnerability class (OWASP/CWE);
+- a [CVSS](https://www.first.org/cvss/) vector and score;
+- the impact, expressed in terms of the CIA triad.
 
 Practicing against a deliberately vulnerable app first -- [WebGoat](https://owasp.org/www-project-webgoat/) or [Juice Shop](https://owasp.org/www-project-juice-shop/) -- is a good way to build technique before testing your own system.
 
@@ -209,11 +209,11 @@ Remediate findings in **severity order** (highest CVSS first). For each remediat
 
 Write a professional security report containing:
 
-* an **executive summary** (non-technical: what you assessed, the headline risks, and their business/user impact);
-* **scope, methodology, and rules of engagement**;
-* **findings**, each with evidence, CWE, CVSS, and remediation status;
-* an **ASVS validation**: choose an appropriate level of the [OWASP Application Security Verification Standard](https://owasp.org/www-project-application-security-verification-standard/), justify the level, and record pass/fail against its requirements for your system;
-* **residual risk and next steps.**
+- an **executive summary** (non-technical: what you assessed, the headline risks, and their business/user impact);
+- **scope, methodology, and rules of engagement**;
+- **findings**, each with evidence, CWE, CVSS, and remediation status;
+- an **ASVS validation**: choose an appropriate level of the [OWASP Application Security Verification Standard](https://owasp.org/www-project-application-security-verification-standard/), justify the level, and record pass/fail against its requirements for your system;
+- **residual risk and next steps.**
 
 ## What to Turn In
 

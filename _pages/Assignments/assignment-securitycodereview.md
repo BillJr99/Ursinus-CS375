@@ -7,6 +7,7 @@ title: "CS375: Software Engineering - Secure Code Review Assessment"
 info:
   coursenum: CS375
   points: 100
+  purpose: "Practice reviewing code the way a security engineer does: find each flaw, name it with a shared vocabulary, rate it, and say exactly how to fix it."
   goals:
     - To audit a piece of code for security vulnerabilities and identify each concrete flaw
     - To classify each finding with its OWASP Top 10 category, CWE identifier, and a severity rating
@@ -113,9 +114,21 @@ tags:
 
 ---
 
-In this assessment you play the role of a security reviewer. Below is a small Node/Express login-and-notes handler, in the same style as the [JWT/MVC example](../Activities/MVC) and the [databases activity](../Activities/Cloud5) you studied. It contains **several deliberately planted vulnerabilities**. Your job is to find them, classify them, and propose fixes -- exactly the skill you would apply reviewing a teammate's pull request.
+## What to Do
 
-### The Code Under Review
+You are a security reviewer. Below is a small Node and Express login and notes handler, in the style of the [JWT and MVC example](../Activities/MVC) and the [databases activity](../Activities/Cloud5). It has several planted vulnerabilities. Find them, classify them and propose fixes, as you would when you review a teammate's pull request.
+
+1. Read the code once for what it does, and a second time looking for flaws. Each numbered marker points at one suspect line, but some flaws are not marked.
+2. Write a report with one entry for each vulnerability, in order of severity (most serious first).
+3. In each entry, give these five things:
+   - Location: the line or marker, and a one-line description of the flaw.
+   - Classification: the [OWASP Top 10](https://owasp.org/www-project-top-ten/) category and the [CWE](https://cwe.mitre.org/) identifier.
+   - Severity: low, medium, high or critical, with one sentence of reasoning. A [CVSS](https://www.first.org/cvss/calculator/3.1) rationale is welcome.
+   - Impact: what an attacker could do, in terms of the CIA triad.
+   - Fix: a specific fix for the root cause, with corrected code where it helps, and any test or extra defense that should go with it.
+4. Cover the code thoroughly. There are more than three issues. Do not pad the report with false alarms: accuracy counts as much as coverage.
+
+## The Code Under Review
 
 ```javascript
 const express = require('express');
@@ -152,21 +165,9 @@ app.get('/notes/:id', (req, res) => {
 app.listen(3000);
 ```
 
-### What to Do
-
-Write a **secure code-review report**. For **each** vulnerability you find, provide an entry with:
-
-1. **Location** -- the line or numbered marker, and a one-line description of the flaw.
-2. **Classification** -- the [OWASP Top 10](https://owasp.org/www-project-top-ten/) category and the [CWE](https://cwe.mitre.org/) identifier.
-3. **Severity** -- low / medium / high / critical, with a one-sentence justification (a [CVSS](https://www.first.org/cvss/calculator/3.1)-style rationale is welcome).
-4. **Impact** -- what an attacker could actually do, in terms of the CIA triad.
-5. **Fix** -- a specific, root-cause remediation (show corrected code where helpful), and note any test or defense-in-depth measure that should accompany it.
-
-Prioritize your report by severity (most serious first). There are more than three issues here; aim for thorough coverage, and do not pad your report with false positives -- accuracy counts as much as coverage.
-
 ## What to Turn In
 
-Submit your report (Markdown or PDF) as directed. This assessment is graded with the rubric above; note that identification, correct classification, and correct fixes are weighted separately, so a finding you cannot classify or fix is worth partial, not full, credit -- just as in a real review.
+Submit your report (Markdown or PDF) as directed. The rubric scores finding, classifying and fixing separately, so a finding you cannot classify or fix still earns partial credit, as in a real review.
 
 Your submission has these parts:
 
@@ -174,3 +175,10 @@ Your submission has these parts:
 2. Leave out a copy of the code without comments, unrelated notes, and duplicate drafts.
 
 Name your report clearly.
+
+## Self-Check
+
+- Does every numbered marker in the code have an entry, or a sentence saying why it is not a flaw?
+- Does each entry have all five parts: location, classification, severity, impact and fix?
+- Could a teammate apply each fix from your description alone?
+- Are the entries ordered from most to least serious?

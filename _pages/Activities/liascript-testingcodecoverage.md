@@ -162,15 +162,15 @@ def get_grade(numgrade):
     """
 
     if numgrade >= 90:
-    return "A"
+        return "A"
     elif numgrade >= 80:
-    return "B"
+        return "B"
     elif numgrade >= 70:
-    return "C"
+        return "C"
     elif numgrade >= 60:
-    return "D"
+        return "D"
     else:
-    return "F"
+        return "F"
 ```
 
 ```python
@@ -196,7 +196,7 @@ if __name__ == '__main__':
 
 <details><summary>Speaker notes</summary>
 
-The listing above is the original text and its indentation is broken (the returns are not indented). Students should use the indented version in the example project. The two tests cover two of five branches.
+The two tests cover two of the five branches.
 
 </details>
 

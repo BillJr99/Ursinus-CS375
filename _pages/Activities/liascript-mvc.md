@@ -41,12 +41,6 @@ Layers can be built in parallel, tested alone, and replaced one at a time. That 
 - With three developers, how does this split let you work on one feature at once? Which layer does each person own?
 - Which layers can you unit test without a web server or a browser? Why does that matter for your test plan?
 
-<details><summary>Speaker notes</summary>
-
-A new view changes nothing in the kitchen, and a mobile app adds a second view over the same model. Testing the model alone is why the separation pays off in the test plan.
-
-</details>
-
 ## Tracing One Request
 
 Open the [Node JWT MVC example](https://www.billmongan.com/Ursinus-CS375/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS375%2Fgh-pages%2Ffiles%2Freplit%2FNodeJWTMVCExample.zip&title=Node%20JWT%20MVC%20Example). It has two resources (`/auth` and `/notes`), a JSON-file model, and JWT login. Run it with `npm install && node server.js`.
@@ -64,12 +58,6 @@ Open the [Node JWT MVC example](https://www.billmongan.com/Ursinus-CS375/assets/
 
 **Do:** Open the files side by side with the table and find each step in the code.
 
-<details><summary>Speaker notes</summary>
-
-Steps 3 and 4 matter most. A rejected request never reaches the controller or the model, so a bug there cannot expose data.
-
-</details>
-
 ## How the JWT Handshake Works
 
 1. Login once. The client sends a username and password to `/auth/login`. On success the controller signs a token: `jwt.sign({ sub: user.id }, SECRET, { expiresIn: '1h' })`. The client keeps the string.
@@ -81,12 +69,6 @@ Steps 3 and 4 matter most. A rejected request never reaches the controller or th
 **Discuss:** Why does the controller take the note's owner from `req.user` and not from the request body?
 
 **Do:** Follow the README's `curl` transcript: register, log in, create a note, then try again with a corrupted token. Then trace `POST /auth/login` the same way and list the files visited. See [Introduction to JSON Web Tokens](https://jwt.io/introduction) and [Using Express Middleware](https://expressjs.com/en/guide/using-middleware.html).
-
-<details><summary>Speaker notes</summary>
-
-If the payload changes, the signature no longer matches, and only the server can make a new one. The owner comes from the verified token because anything in the body can be forged.
-
-</details>
 
 ## Defaults Belong in the Model
 
@@ -124,12 +106,6 @@ const note = noteModel.createNote(req.user.sub, text); // model stamps createdAt
 
 Any value the user did not choose belongs to the model or the controller: creation dates, record IDs, the owning user and starting status fields.
 
-<details><summary>Speaker notes</summary>
-
-The timestamp depends on the client clock, must be rewritten in every view, and is NULL in any view that forgets it. When was this row created is a fact about the data, so the data layer owns it.
-
-</details>
-
 ## Your Turn
 
 **Do:**
@@ -140,6 +116,6 @@ The timestamp depends on the client clock, must be rewritten in every view, and 
 
 <details><summary>Speaker notes</summary>
 
-Further reading: [MVC on MDN](https://developer.mozilla.org/en-US/docs/Glossary/MVC). The ownership check belongs in the controller or model, since only the server can know who owns what.
+Further reading: [MVC on MDN](https://developer.mozilla.org/en-US/docs/Glossary/MVC).
 
 </details>

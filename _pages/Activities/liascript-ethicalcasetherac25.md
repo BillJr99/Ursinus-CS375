@@ -33,12 +33,6 @@ Image by Ajzh2074, CC BY-SA 4.0, [via Wikimedia Commons](https://commons.wikimed
 
 **Discuss:** What was Malfunction 54? What steps reproduced it?
 
-<details><summary>Speaker notes</summary>
-
-Malfunction 54 was the error message the operators saw, and it did not explain the danger. Have students find the keystroke sequence in the case study.
-
-</details>
-
 ## Risk and Regulation
 
 **Discuss:**
@@ -46,20 +40,9 @@ Malfunction 54 was the error message the operators saw, and it did not explain t
 - What incremental steps did the FDA take across the malfunctions? Why were they incremental, and why could the FDA not take stronger action?
 - Where did analysts give a software failure a risk probability that was far too low?
 
-<details><summary>Speaker notes</summary>
-
-The key points: the earlier hardware interlocks were removed on the assumption that software was safe, and the failure probabilities were never measured.
-
-</details>
-
 ## What Could We Do?
 
 **Discuss:** What technical actions could have reduced these failures? What policy changes could have raised the issues in time?
 
 **Do:** In two minutes, write one practice you will use in your own project to catch a failure like this.
 
-<details><summary>Speaker notes</summary>
-
-Technical: independent review, hardware interlocks, testing the full system and logging errors. Policy: mandatory reporting and faster recall powers.
-
-</details>

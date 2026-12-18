@@ -49,12 +49,6 @@ Times are in days. Data from [Wikipedia: Gantt chart](https://en.wikipedia.org/w
 
 **Discuss:** What decides whether a task is on the critical path?
 
-<details><summary>Speaker notes</summary>
-
-The critical path is the longest chain of dependent tasks. A delay on it delays the whole project, and a delay off it may not. Have teams find the chain a, c, e, g in this table and add its times.
-
-</details>
-
 ## From Issues to a Board
 
 Every row of a Gantt chart starts as a GitHub issue. For each task:
@@ -114,13 +108,7 @@ gantt
     Sprint 2 demo (#8)                :milestone, t8, after t6 t7, 1d
 ```
 
-**Discuss:** Match each line of the chart to a row of the table. What does `after t3 t5` mean for task `t6`?
-
-<details><summary>Speaker notes</summary>
-
-Point out four things. Each section is a person, so the chart is also a work plan. Dependencies use `after`, copying the Depends on column, so the critical path is the longest chain of `after` links. Issue numbers tie each row to its card. The words done, active and milestone mark status. See the [Mermaid Gantt syntax](https://mermaid.js.org/syntax/gantt.html).
-
-</details>
+**Discuss:** Match each line of the chart to a row of the table (see the [Mermaid Gantt syntax](https://mermaid.js.org/syntax/gantt.html)). What does `after t3 t5` mean for task `t6`?
 
 ## Keep Them in Sync
 

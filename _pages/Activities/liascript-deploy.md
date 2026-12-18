@@ -74,7 +74,7 @@ npm is where `npm install` gets its code. Publishing lets a teammate install you
 
 <details><summary>Speaker notes</summary>
 
-A scope avoids collisions with the millions of existing names. Shipping tests and node_modules adds weight and may leak things. Immutability means that 1.0.0 means the same thing to everyone, forever. See [Creating and Publishing Packages](https://docs.npmjs.com/creating-and-publishing-scoped-public-packages).
+See [Creating and Publishing Packages](https://docs.npmjs.com/creating-and-publishing-scoped-public-packages).
 
 </details>
 
@@ -101,12 +101,6 @@ npm publish
 ```
 
 **Do:** Take one small reusable module from your project and publish it with a proper `version`. Have a teammate install it into a scratch folder and use it.
-
-<details><summary>Speaker notes</summary>
-
-Users can accept patches and minors safely. A major version warns them that something changed under them.
-
-</details>
 
 ## Deploy to the Edge with Cloudflare Workers
 
@@ -165,12 +159,6 @@ Every target authenticates with a token, and the same rules apply to all of them
 In CI, store the npm automation token as a secret such as `NPM_TOKEN`. The workflow gives it to npm through the `NODE_AUTH_TOKEN` environment variable, with the `.npmrc` line `//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}`. For Cloudflare, store a scoped `CLOUDFLARE_API_TOKEN` the same way.
 
 **Discuss:** Why should a secret never appear in `src/worker.js` or `wrangler.toml`?
-
-<details><summary>Speaker notes</summary>
-
-Attackers scan public repositories for committed tokens, and finding one is trivial. This repeats the point of the [Secure Software Engineering deck](liascript-softwaresecurity.md) and the [security assignment](https://www.billmongan.com/Ursinus-CS375/Assignments/Security).
-
-</details>
 
 ## Container Registries
 

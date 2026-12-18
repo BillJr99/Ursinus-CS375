@@ -62,12 +62,6 @@ jobs:
 - What happens to a pull request if `pytest` fails? Why is it good to know before merging?
 - The workflow runs on a fresh `ubuntu-latest` machine each time. Why is it a feature that nothing is left over? Which "works on my machine" bugs does this catch?
 
-<details><summary>Speaker notes</summary>
-
-The trigger is every push, so a four-person team triggers it many times a day. Checkout comes first because every later step needs the code. A fresh machine catches missing dependencies and hidden files.
-
-</details>
-
 ## Try It
 
 **Do:**
@@ -117,7 +111,7 @@ CMD ["node", "server.js"]
 
 <details><summary>Speaker notes</summary>
 
-Each line makes a layer. Copying the source last means a code change does not repeat the install. EXPOSE only documents the port, and -p actually opens it. An image is the same everywhere, but a README depends on whoever follows it. The [Containers activity](liascript-containers.md) goes deeper.
+Docker docs: the [Containers deck](liascript-containers.md) goes deeper.
 
 </details>
 
@@ -170,12 +164,6 @@ jobs:
 
 Where the container then runs (a cloud provider, a department server, Kubernetes) varies by team. It pulls the newest image and restarts. Deployment is a pull of a tested artifact, never a rebuild on the production machine. See [Publishing Images to the GitHub Container Registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry) and the [Publishing and Deployment deck](liascript-deploy.md).
 
-<details><summary>Speaker notes</summary>
-
-The three stages form a chain of gates: a change cannot deploy unless it merged, it should not merge unless CI is green, and CI is green only if the tests pass. Your test plan gives those gates their meaning, which is why the project test plan requires a passing CI workflow.
-
-</details>
-
 ## The Pipeline
 
 | Stage | Trigger | What happens | Who notices a failure |
@@ -192,8 +180,3 @@ The three stages form a chain of gates: a change cannot deploy unless it merged,
 
 **Do (challenge):** Add the deployment workflow and confirm your image appears under **Packages** on your repository page.
 
-<details><summary>Speaker notes</summary>
-
-Rollback means redeploying the previous tagged image, which is fast because it was already built and tested.
-
-</details>

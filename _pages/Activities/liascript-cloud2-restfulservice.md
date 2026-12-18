@@ -39,12 +39,6 @@ jsonobj.forEach(function(obj) {
 
 **Do:** Modify the [Weather Client Example](https://www.billmongan.com/Ursinus-CS375/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS375%2Fgh-pages%2Ffiles%2Freplit%2FWeatherClientExample.zip&title=Weather%20Client%20Example) to call this endpoint and, in a loop, print each day's date (`validt`) and temperature.
 
-<details><summary>Speaker notes</summary>
-
-Braces are an object (names with values). Brackets are an array (an ordered list). Let teams struggle with the loop for a few minutes before showing the pattern above.
-
-</details>
-
 ## Paths into JSON
 
 ```json
@@ -78,12 +72,6 @@ Arrays add an index to the path:
 
 **Discuss:** What is the path to the first `title` element?
 
-<details><summary>Speaker notes</summary>
-
-Answers: current_observation.display_location.longitude, current_observation.temp_f, and forecast.txt_forecast.forecastday[0].title. The point is the habit of reading one level at a time.
-
-</details>
-
 ## A RESTful Service
 
 Launch the [RESTful Service Example](https://www.billmongan.com/Ursinus-CS375/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS375%2Fgh-pages%2Ffiles%2Freplit%2FRESTfulServiceExample.zip&title=RESTful%20Service%20Example). It stores items in a [MongoDB](http://mongodb.com) database.
@@ -93,7 +81,6 @@ Launch the [RESTful Service Example](https://www.billmongan.com/Ursinus-CS375/as
 1. Set up a MongoDB database, add a test user with a password, and allow access from any IP address. MongoDB gives you a connection string for the service.
 2. Call the service from a Node.js program or a browser client.
 3. Call it again with a REST client (Postman, the Advanced REST Client or `curl`) and compare the results.
-
 
 The screenshots below show a post with form parameters, a post with an `application/json` Content-Type, a GET, the data store after posting, and the same calls from `curl`.
 
@@ -111,12 +98,6 @@ The screenshots below show a post with form parameters, a post with an `applicat
 
 **Discuss:** Which HTTP verb creates an item? Retrieves one? Updates one? Deletes one?
 
-<details><summary>Speaker notes</summary>
-
-Expect setup problems with the database user and the allowed IP address. Walk the room. Verbs: POST creates, GET retrieves, PUT updates, DELETE deletes.
-
-</details>
-
 ## Verbs, Nouns and Design
 
 **Discuss:**
@@ -126,12 +107,6 @@ Expect setup problems with the database user and the allowed IP address. Walk th
 - What is the advantage of separating the code into a model and a controller?
 
 **Do:** Define a schema with an [array of sub-objects](https://mongoosejs.com/docs/2.7.x/docs/embedded-documents.html), then a schema with an [embedded sub-object](https://alexanderzeitler.com/articles/mongoose-referencing-schema-in-properties-and-arrays/).
-
-<details><summary>Speaker notes</summary>
-
-Endpoints name things, and the verb says what to do to them, so a sale becomes a change to an item (for example, a field on it). The model-controller split lets us change storage without changing the routes.
-
-</details>
 
 ## Wrap-Up
 

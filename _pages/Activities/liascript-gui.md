@@ -39,12 +39,6 @@ Open the [static PWA example](https://www.billmongan.com/Ursinus-CS375/assets/co
 
 **Do:** Load the page in Chrome on your phone, if you have one. From the Chrome menu, add the app to your home screen. Change the navigation color and the home screen icon.
 
-<details><summary>Speaker notes</summary>
-
-Walk the files in order: the HTML with its element IDs, the script that sets the content, the CSS grid, then the service worker. The service worker is the new idea, so give it time.
-
-</details>
-
 ## A Dynamic PWA
 
 The [dynamic example](https://www.billmongan.com/Ursinus-CS375/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS375%2Fgh-pages%2Ffiles%2Freplit%2Fpwa-example-dynamic.zip&title=pwa%20example%20dynamic) gets its data from a backend web service.
@@ -55,12 +49,6 @@ The [dynamic example](https://www.billmongan.com/Ursinus-CS375/assets/code-viewe
 - How did the service worker change so that remote data calls go to the web server?
 - What happens if the server's data changes? What could we do about it?
 
-<details><summary>Speaker notes</summary>
-
-The array moved to the server and the script now fetches it. The service worker must not serve old data forever, so students should propose a refresh rule, such as network first or a version number on the cache.
-
-</details>
-
 ## A Python GUI
 
 Watch the [video](https://www.youtube.com/watch?v=wuzV9P8geDg) and open the [GUI example](https://www.billmongan.com/Ursinus-CS375/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS375%2Fgh-pages%2Ffiles%2Freplit%2FGUIExample.zip&title=GUIExample).
@@ -70,12 +58,6 @@ Watch the [video](https://www.youtube.com/watch?v=wuzV9P8geDg) and open the [GUI
 **Do:** Design a GUI with `pygubu-designer` that has an input and a display, and connect them with a callback.
 
 **Do:** Choose one basic UI design principle (see [User Interface Design Basics](https://www.usability.gov/what-and-why/user-interface-design.html)) and explain it with an example. A sketch is fine.
-
-<details><summary>Speaker notes</summary>
-
-A callback is a function we hand to the GUI, and the GUI calls it when something happens, such as a button press.
-
-</details>
 
 ## Choose a Palette
 
@@ -144,8 +126,3 @@ About 8% of men and 0.5% of women have some color-vision deficiency, most often 
 
 **Do:** Find a real website that fails one of these rules. Take a screenshot and propose the smallest fix that makes it pass.
 
-<details><summary>Speaker notes</summary>
-
-Exit check: ask three students to name the second cue in their own design.
-
-</details>

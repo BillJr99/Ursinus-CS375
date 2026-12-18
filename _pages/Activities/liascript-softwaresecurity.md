@@ -42,12 +42,6 @@ This is a tour, not an encyclopedia. Most of the defenses are things students al
 - Why is "100% secure" unrealistic? How is this like the point in the [testing deck](liascript-testingcodecoverage.md) that you cannot test every input?
 - Which leg of the triad did the [Therac-25](liascript-ethicalcasetherac25.md) failures violate most? How does that connect security to safety and ethics?
 
-<details><summary>Speaker notes</summary>
-
-Security means reducing the attacker's options. The no-login app still has availability and integrity requirements, for example. For the Therac-25, integrity and the safety of patients are the main concern.
-
-</details>
-
 ## Injection (OWASP A03)
 
 The classic broken way to build a query is to paste user input into a SQL string:
@@ -75,12 +69,6 @@ db.query("SELECT * FROM Users WHERE name = ?", [username]);
 - Injection is not only SQL. Name another place where user input becomes executable. (Hint: a note that contains `<script>` in the view test.) What is the matching defense?
 - "Validate input" and "parameterize the query" are different defenses. Which one stops this attack? Why is rejecting apostrophes alone a weak defense?
 
-<details><summary>Speaker notes</summary>
-
-Students saw this comic in the [databases deck](liascript-cloud5-databases.md). The cause is mixing data and code. Output encoding is the matching defense for HTML. This category is [OWASP A03](https://owasp.org/Top10/A03_2021-Injection/) and [CWE-89](https://cwe.mitre.org/data/definitions/89.html). A shared catalog lets a team name a bug the same way.
-
-</details>
-
 ## Broken Access Control and Authentication (OWASP A01, A07)
 
 A JSON Web Token has three parts. The payload is readable by anyone, because it is only Base64-encoded:
@@ -98,12 +86,6 @@ The `requireAuth` middleware calls `jwt.verify(token, SECRET)`, which recomputes
 - Authentication asks who you are. Authorization asks what you may do. In the MVC deck's "delete only your own notes" task, which check stops a logged-in user from deleting someone else's note? Which layer should enforce it?
 - Broken access control is [OWASP A01](https://owasp.org/Top10/A01_2021-Broken_Access_Control/), the most common category in 2021. Why is "forgot to check ownership" easy to do as a team adds routes?
 - Why is it good that an unauthenticated request stops at the middleware? Connect this to least privilege and failing closed.
-
-<details><summary>Speaker notes</summary>
-
-The signature stops the edit, since only the server can compute a new one. The ownership check belongs in the controller or model. Rejecting early means the controller and model never run for a stranger. See the [MVC deck](liascript-mvc.md).
-
-</details>
 
 ## Secrets, Hashing and Signatures (OWASP A02)
 
@@ -139,12 +121,6 @@ Three acronyms you will see:
 
 **Discuss:** Dependabot opens a pull request: "bump library X, fixes CVE-2023-1234 (CWE-79, CVSS 7.5)." What does each part tell you?
 
-<details><summary>Speaker notes</summary>
-
-A specific flaw, of a known weakness class, rated high severity. CVSS is maintained by [FIRST](https://www.first.org/cvss/).
-
-</details>
-
 ## STRIDE Threat Modeling
 
 Finding bugs one at a time is reactive. Threat modeling asks, before you build, how a design could be abused. STRIDE turns that into a checklist you run against each part of your system.
@@ -163,12 +139,6 @@ Finding bugs one at a time is reactive. Threat modeling asks, before you build, 
 **Do:** Propose one mitigation for each threat. Label it with the OWASP category or CWE, and with the defense from this course it matches.
 
 **Discuss:** Why is a threat found on a whiteboard cheaper to fix than the same threat found by an attacker in production?
-
-<details><summary>Speaker notes</summary>
-
-Threat modeling mostly organizes defenses students already know. It is cheapest at design time, like a requirements bug. Tools: [OWASP Threat Dragon](https://owasp.org/www-project-threat-dragon/) and [Microsoft's STRIDE categories](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats).
-
-</details>
 
 ## Your Turn
 

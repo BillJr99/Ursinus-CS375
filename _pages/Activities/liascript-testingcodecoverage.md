@@ -50,12 +50,6 @@ public class Main {
 
 **Do:** Floating point values cannot always be compared for equality. Change the program to use `double`, and write the tests again. Where does a tolerance go in `assertEquals`?
 
-<details><summary>Speaker notes</summary>
-
-The first bug is integer division: 1 / 2 is 0. The second is that a negative height has no meaning. Good inputs include zero, a negative value and large values. The tolerance is the third argument to assertEquals.
-
-</details>
-
 ## Thinking Critically about Code
 
 ```java
@@ -101,12 +95,6 @@ public class Main {
 
 **Do:** List the smallest set of tests that exercises this function well.
 
-<details><summary>Speaker notes</summary>
-
-Look for a test in each bracket and tests on each boundary, such as 9950 itself. Also look for negative income. A function that returns a number for a negative income should reject it.
-
-</details>
-
 ## Making Code Easy to Test
 
 ```java
@@ -136,12 +124,6 @@ public class Main {
 ```
 
 **Discuss:** What makes this function hard to test? What could we change to make it easier? How would running the program and reading the output help? Can black box testing be automated?
-
-<details><summary>Speaker notes</summary>
-
-The result changes on every run. Pass the random value in as a parameter, or pass in a generator we control, so a test can choose the value. Black box tests can be automated by running the program and comparing its output.
-
-</details>
 
 ## Unit Tests and Coverage in Python
 
@@ -194,12 +176,6 @@ if __name__ == '__main__':
 
 **Do:** Open the [Python Testing and Coverage example](https://www.billmongan.com/Ursinus-CS375/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS375%2Fgh-pages%2Ffiles%2Freplit%2FPyTestingAndCoverage.zip&title=Python%20Testing%20and%20Coverage%20Example). Run the tests and generate a coverage report. Then add tests until every branch is covered.
 
-<details><summary>Speaker notes</summary>
-
-The two tests cover two of the five branches.
-
-</details>
-
 ## Beyond 100% Coverage
 
 **Discuss:**
@@ -207,12 +183,6 @@ The two tests cover two of the five branches.
 - Should you keep writing tests after you reach 100% coverage? Give an example of why you might need to.
 - Would you write the code first or the tests first? How might tests first help?
 - How can a GitHub workflow run unit tests and coverage for you? When would the tests run? See the [GitHub workflow example](https://www.billmongan.com/Ursinus-CS375/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS375%2Fgh-pages%2Ffiles%2Freplit%2FGithubWorkflowPythonTestExample.zip&title=Github%20Automated%20Testing%20Workflow%20Example).
-
-<details><summary>Speaker notes</summary>
-
-Coverage says every line ran, not that every line was checked. One input can reach a branch and still hide a bug that another input exposes. Writing the tests first forces us to say what the code should do. A workflow runs the tests on every push.
-
-</details>
 
 ## Testing at Every Layer
 
@@ -230,12 +200,6 @@ White box, black box and acceptance testing are three lenses, and each applies t
 
 **Discuss:** Coverage means something different in each column. What does it mean for white box, black box and acceptance tests?
 
-<details><summary>Speaker notes</summary>
-
-Failures localize to a layer. Mocks are possible because the controller receives its model as a dependency. White box coverage is statements and branches, aim for 100%. Black box coverage means every input class and boundary: valid, empty, missing, malicious. Acceptance coverage means every functional requirement has at least one script, which is a traceability matrix and not a coverage report.
-
-</details>
-
 ## Your Turn
 
 **Do:**
@@ -244,8 +208,3 @@ Failures localize to a layer. Mocks are possible because the controller receives
 2. Which cells can run in your [GitHub Actions workflow](liascript-cicd.md) on every push, and which need a person? How often should each run?
 3. Your model tests reach 100% coverage, but the controller passes `req.body.ownerId` to the model and not `req.user.sub`. Which cell catches this bug? What does that say about relying on one row or column?
 
-<details><summary>Speaker notes</summary>
-
-The black box controller cell, or the white box controller test with a mock, catches it. No single row or column is enough.
-
-</details>

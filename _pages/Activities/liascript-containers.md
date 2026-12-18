@@ -45,12 +45,6 @@ docker run -p 3000:3000 myapp  # run it, publishing container port 3000 to your 
 - Where does an image live before anyone runs it? How does a teammate on another laptop get your exact image?
 - Why is pulling a tested image more reproducible than asking a teammate to "install Node 22 and run npm install"?
 
-<details><summary>Speaker notes</summary>
-
-A new teammate goes from a cloned repository to a running app in one command, with no local installs.
-
-</details>
-
 ## See and Manage Containers
 
 ```
@@ -81,12 +75,6 @@ An image is a frozen snapshot, but you edit code every few seconds. Share a fold
 | Named volume | `docker run -v appdata:/data myapp` | Storage that Docker manages and that survives after the container is deleted. Use it for data you must keep, such as a database file |
 
 Two notes. Add a `.dockerignore` file, like `.gitignore`, so `node_modules`, `.git` and secrets are not copied into your image. To copy one file in or out of a running container, use `docker cp myfile.txt <name>:/app/`.
-
-<details><summary>Speaker notes</summary>
-
-Ask which mechanism a database should use. A named volume, because a bind mount ties the data to one laptop's folder layout.
-
-</details>
 
 ## Start a Stack with docker-compose
 
@@ -150,12 +138,6 @@ docker run --rm \
 - What can a compromised program inside this container not reach?
 - Why is `--rm` a safety feature as well as a tidiness feature?
 - Why is a locked-down container a safer place to try a dependency you do not trust, or a classmate's grader, than your bare laptop?
-
-<details><summary>Speaker notes</summary>
-
-Containers are the standard way to run untrusted code: a dependency under review, an autograder, or a CI job from a stranger. For your own app you keep networking and publish a port. Also add a non-root `USER` line to your Dockerfile and pin the base image to a specific tag.
-
-</details>
 
 ## Publish and Pull
 

@@ -36,12 +36,6 @@ Read [The Formula for Phone Addiction Might Double As a Cure](https://www.wired.
 
 **Do:** Make a 5-frame storyboard for one task in your project using this [template](https://miro.medium.com/max/2000/0*kMXLsXYKRAvbbpm7). See [Storyboarding and User Interface Design](https://uxplanet.org/storyboarding-and-user-interface-design-1786723aa605).
 
-<details><summary>Speaker notes</summary>
-
-Notifications are the trigger. Remove the trigger and the habit stalls. Students often draw the screens before the person, so ask them to draw the person first.
-
-</details>
-
 ## Measuring Usability
 
 **Discuss:** What would you measure, both qualitative and quantitative, if you watched people use a design?
@@ -49,12 +43,6 @@ Notifications are the trigger. Remove the trigger and the habit stalls. Students
 **Discuss:** How might a mockup let you write tests before you build the system?
 
 Read [Intro to UX: the Norman door](https://uxdesign.cc/intro-to-ux-the-norman-door-61f8120b6086) for an example of a design that tells the user the wrong thing.
-
-<details><summary>Speaker notes</summary>
-
-Quantitative: time to finish, error count, clicks. Qualitative: what people say, where they hesitate. A mockup names each screen and button, and each name can become a test step.
-
-</details>
 
 ## Design Thinking
 
@@ -66,6 +54,6 @@ Quantitative: time to finish, error count, clicks. Qualitative: what people say,
 
 <details><summary>Speaker notes</summary>
 
-The stages are empathize, define, ideate, prototype and test. Further reading: [5 Stages in the Design Thinking Process](https://www.interaction-design.org/literature/article/5-stages-in-the-design-thinking-process), [Principles of Design Thinking](https://uxplanet.org/principles-of-design-thinking-stages-of-design-thinking-b2cc219063ac) and [the Everyday Innovator podcast, episode 135](https://productmasterynow.com/blog/tei-135-a-product-innovation-process-based-on-design-thinking-with-gordon-stannis/).
+Further reading: [5 Stages in the Design Thinking Process](https://www.interaction-design.org/literature/article/5-stages-in-the-design-thinking-process), [Principles of Design Thinking](https://uxplanet.org/principles-of-design-thinking-stages-of-design-thinking-b2cc219063ac) and [the Everyday Innovator podcast, episode 135](https://productmasterynow.com/blog/tei-135-a-product-innovation-process-based-on-design-thinking-with-gordon-stannis/).
 
 </details>

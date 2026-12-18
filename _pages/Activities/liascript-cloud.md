@@ -33,12 +33,6 @@ Read the two listings of the sensor framework: [the first](https://gist.github.c
 
 **Do:** List the lines of code that touch the database file. These are the lines a migration would have to change.
 
-<details><summary>Speaker notes</summary>
-
-Let teams find the answers: one writer at a time, no network access, the file lives on one disk. Then ask what a service in front of the data would give us.
-
-</details>
-
 ## Migrating the System
 
 **Discuss:** How might you move this to a scalable in-memory database? What code would need to be rewritten?
@@ -46,12 +40,6 @@ Let teams find the answers: one writer at a time, no network access, the file li
 **Discuss:** How might you move the whole system to a cloud solution?
 
 **Do:** Draw a box-and-arrow sketch of the sensors, the service and the data store. Label what travels along each arrow.
-
-<details><summary>Speaker notes</summary>
-
-There is no single right answer. Look for teams that put a service between the sensors and the data, because that is the idea the next activities build on.
-
-</details>
 
 ## Wrap-Up
 

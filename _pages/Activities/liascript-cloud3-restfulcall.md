@@ -36,23 +36,11 @@ Look at this address: <https://twitter.com/NSF/status/1299367852374450185>
 - Which CRUD verb and which HTTP verb does this URL carry? What is the noun?
 - What changes in the URL to get a different tweet from the same user?
 
-<details><summary>Speaker notes</summary>
-
-The ID is the last number and the user is the second segment. Reading the page is a Read, which is GET. The tweet is the noun. A different tweet changes only the ID.
-
-</details>
-
 ## A RESTful Exchange
 
 ![A RESTful exchange diagram](https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/images/restfulexchange.png)
 
 **Do:** Open the [Weather Client Example](https://www.billmongan.com/Ursinus-CS375/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS375%2Fgh-pages%2Ffiles%2Freplit%2FWeatherClientExample.zip&title=Weather%20Client%20Example) and change it to print the length of daylight (between sunrise and sunset) in hours, minutes and seconds. The times are Unix epoch time: the number of seconds since January 1, 1970.
-
-<details><summary>Speaker notes</summary>
-
-Subtract sunrise from sunset, then divide by 3600 for hours and by 60 for minutes. Epoch time is just a count of seconds, so the arithmetic is ordinary.
-
-</details>
 
 ## Capture a Request
 
@@ -91,12 +79,6 @@ Click the packet whose Info column says `GET /get HTTP/1.1`. The middle pane sho
 The HTTP text rides inside TCP, which rides inside IP, which rides inside Ethernet. Each layer is addressed to a different reader.
 
 **Discuss:** In your capture, what are the source and destination ports? Which one identifies the web server, and what is the other for?
-
-<details><summary>Speaker notes</summary>
-
-This is the protocol stack from the networking course, live. The destination is port 80, and the source is a random port that lets the reply find the right program.
-
-</details>
 
 ## Follow the Conversation
 

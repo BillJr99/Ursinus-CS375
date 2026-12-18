@@ -45,12 +45,6 @@ The common mistake is a callback URL that does not match exactly. Check that fir
 - How could we tie a user to a token, and make sure later tokens for the same person map to the same user?
 - How do we make sure that not just any valid GitHub user can pass as a user on our service?
 
-<details><summary>Speaker notes</summary>
-
-Look for the idea that our service stores its own user record, keyed by the stable GitHub user ID, and issues its own session. The GitHub token proves who signed in. It does not say what that person may do on our service.
-
-</details>
-
 ## Wrap-Up
 
 **After class:** Continue with [Databases](liascript-cloud5-databases.md).

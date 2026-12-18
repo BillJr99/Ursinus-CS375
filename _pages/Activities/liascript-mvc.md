@@ -110,7 +110,7 @@ Any value the user did not choose belongs to the model or the controller: creati
 
 **Do:**
 
-1. Open the [Database MVC example](https://www.billmongan.com/Ursinus-CS375/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS375%2Fgh-pages%2Ffiles%2Freplit%2FDatabaseMVCExample.zip&title=Database%20MVC%20Example). It uses the schema from the [databases activity](liascript-cloud5-databases.md). Pick one requirement, such as a student enrolling in a course, and write its six-step trace.
+1. Open the [Database MVC example](https://www.billmongan.com/Ursinus-CS375/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS375%2Fgh-pages%2Ffiles%2Freplit%2FDatabaseMVCExample.zip&title=Database%20MVC%20Example). It uses the schema from the [databases activity](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-cloud5-databases.md). Pick one requirement, such as a student enrolling in a course, and write its six-step trace.
 2. In the JWT example, add `DELETE /notes/:id`. Which three files change, and why? Which layer makes sure a user deletes only their own notes?
 3. List every field in your project schema that the user does not choose. Say which layer fills each one, in your Objects/API Summary.
 

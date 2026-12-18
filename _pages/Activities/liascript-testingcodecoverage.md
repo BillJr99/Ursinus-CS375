@@ -186,7 +186,7 @@ if __name__ == '__main__':
 
 ## Testing at Every Layer
 
-White box, black box and acceptance testing are three lenses, and each applies to each layer of your [MVC application](liascript-mvc.md). If you test only the models, the controllers will crash on bad input. If you only click through the UI, you will not know which layer broke. This table uses the note-taking JWT example, `POST /notes`.
+White box, black box and acceptance testing are three lenses, and each applies to each layer of your [MVC application](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-mvc.md). If you test only the models, the controllers will crash on bad input. If you only click through the UI, you will not know which layer broke. This table uses the note-taking JWT example, `POST /notes`.
 
 | | White box (see the code) | Black box (inputs and outputs only) | Acceptance (the requirement, in the stakeholder's terms) |
 |---|---|---|---|
@@ -205,6 +205,6 @@ White box, black box and acceptance testing are three lenses, and each applies t
 **Do:**
 
 1. Fill in the same 3 by 3 table for one requirement of your project, with one concrete test in each cell.
-2. Which cells can run in your [GitHub Actions workflow](liascript-cicd.md) on every push, and which need a person? How often should each run?
+2. Which cells can run in your [GitHub Actions workflow](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-cicd.md) on every push, and which need a person? How often should each run?
 3. Your model tests reach 100% coverage, but the controller passes `req.body.ownerId` to the model and not `req.user.sub`. Which cell catches this bug? What does that say about relying on one row or column?
 

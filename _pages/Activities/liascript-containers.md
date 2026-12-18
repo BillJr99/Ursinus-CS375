@@ -22,7 +22,7 @@ link:   https://cdn.jsdelivr.net/gh/BillJr99/Ursinus-Boilerplate-Assets@main/css
 
 <details><summary>Speaker notes</summary>
 
-Students wrote a Dockerfile in the [CI/CD deck](liascript-cicd.md). Today we use that image as the shared environment. Read the [Docker Getting Started Guide](https://docs.docker.com/get-started/) if you want more.
+Students wrote a Dockerfile in the [CI/CD deck](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-cicd.md). Today we use that image as the shared environment. Read the [Docker Getting Started Guide](https://docs.docker.com/get-started/) if you want more.
 
 </details>
 
@@ -154,7 +154,7 @@ docker pull ghcr.io/OWNER/REPO:latest                 # download the exact teste
 docker run -p 3000:3000 ghcr.io/OWNER/REPO:latest     # run it
 ```
 
-Docker Hub (`docker.io`) works the same way with a different host name. See the [Publishing and Deployment deck](liascript-deploy.md) for more.
+Docker Hub (`docker.io`) works the same way with a different host name. See the [Publishing and Deployment deck](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-deploy.md) for more.
 
 <details><summary>Speaker notes</summary>
 

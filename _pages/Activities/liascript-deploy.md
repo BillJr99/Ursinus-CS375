@@ -38,7 +38,7 @@ Two rules apply to every target: version everything, and never put secrets in yo
 **Discuss:**
 
 - For your project, which target fits the piece you want to ship: a utility, an API endpoint, the whole app, or a documentation site?
-- Which have you used already? (ghcr in the [CI/CD deck](liascript-cicd.md), GitHub Pages in the [git assignment](https://www.billmongan.com/Ursinus-CS375/Assignments/git) and the [User Manual deliverable](https://www.billmongan.com/Ursinus-CS375/Project/DocumentationFinalReport).)
+- Which have you used already? (ghcr in the [CI/CD deck](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-cicd.md), GitHub Pages in the [git assignment](https://www.billmongan.com/Ursinus-CS375/Assignments/git) and the [User Manual deliverable](https://www.billmongan.com/Ursinus-CS375/Project/DocumentationFinalReport).)
 - Why might one project use two targets at once, such as a package on npm and a docs site on Pages?
 
 <details><summary>Speaker notes</summary>
@@ -162,7 +162,7 @@ In CI, store the npm automation token as a secret such as `NPM_TOKEN`. The workf
 
 ## Container Registries
 
-You already used ghcr in the [CI/CD deck](liascript-cicd.md) and pulled an image in the [Containers deck](liascript-containers.md). Docker Hub (`docker.io`) is the other common registry, with the same three moves and a different host:
+You already used ghcr in the [CI/CD deck](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-cicd.md) and pulled an image in the [Containers deck](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-containers.md). Docker Hub (`docker.io`) is the other common registry, with the same three moves and a different host:
 
 ```
 docker login                                  # log in to Docker Hub

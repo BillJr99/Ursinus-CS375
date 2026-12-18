@@ -111,7 +111,7 @@ CMD ["node", "server.js"]
 
 <details><summary>Speaker notes</summary>
 
-Docker docs: the [Containers deck](liascript-containers.md) goes deeper.
+Docker docs: the [Containers deck](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-containers.md) goes deeper.
 
 </details>
 
@@ -122,7 +122,7 @@ docker build -t myapp .        # build the image from the Dockerfile
 docker run -p 3000:3000 myapp  # run it, publishing container port 3000 to your machine
 ```
 
-Then open `http://localhost:3000`. The app runs in an isolated container, whatever Node version your laptop has. The `DatabaseMVCExample` from the [MVC deck](liascript-mvc.md) ships with a `Dockerfile` and a `docker-compose.yml` to try. See the [Docker Getting Started Guide](https://docs.docker.com/get-started/).
+Then open `http://localhost:3000`. The app runs in an isolated container, whatever Node version your laptop has. The `DatabaseMVCExample` from the [MVC deck](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-mvc.md) ships with a `Dockerfile` and a `docker-compose.yml` to try. See the [Docker Getting Started Guide](https://docs.docker.com/get-started/).
 
 **Do:** Write a `Dockerfile` for your project, build the image, and run it locally.
 
@@ -162,7 +162,7 @@ jobs:
           docker push ghcr.io/$&#123;&#123; github.repository &#125;&#125;:latest
 </code></pre>
 
-Where the container then runs (a cloud provider, a department server, Kubernetes) varies by team. It pulls the newest image and restarts. Deployment is a pull of a tested artifact, never a rebuild on the production machine. See [Publishing Images to the GitHub Container Registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry) and the [Publishing and Deployment deck](liascript-deploy.md).
+Where the container then runs (a cloud provider, a department server, Kubernetes) varies by team. It pulls the newest image and restarts. Deployment is a pull of a tested artifact, never a rebuild on the production machine. See [Publishing Images to the GitHub Container Registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry) and the [Publishing and Deployment deck](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-deploy.md).
 
 ## The Pipeline
 

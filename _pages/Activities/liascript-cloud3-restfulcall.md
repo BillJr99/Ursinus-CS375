@@ -112,4 +112,4 @@ To debug your own HTTPS service, use the browser's Network tab or a proxy such a
 
 ## Wrap-Up
 
-**After class:** Continue with [RESTful Service Clients](liascript-cloud4-restclient.md).
+**After class:** Continue with [RESTful Service Clients](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-cloud4-restclient.md).

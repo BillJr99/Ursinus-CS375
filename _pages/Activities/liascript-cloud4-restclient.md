@@ -47,4 +47,4 @@ The common mistake is a callback URL that does not match exactly. Check that fir
 
 ## Wrap-Up
 
-**After class:** Continue with [Databases](liascript-cloud5-databases.md).
+**After class:** Continue with [Databases](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-cloud5-databases.md).

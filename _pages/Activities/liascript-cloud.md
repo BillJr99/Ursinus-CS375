@@ -43,4 +43,4 @@ Read the two listings of the sensor framework: [the first](https://gist.github.c
 
 ## Wrap-Up
 
-**After class:** Continue with [RESTful Services](liascript-cloud2-restfulservice.md).
+**After class:** Continue with [RESTful Services](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-cloud2-restfulservice.md).

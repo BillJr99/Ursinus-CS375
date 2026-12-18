@@ -39,8 +39,8 @@ This is a tour, not an encyclopedia. Most of the defenses are things students al
 
 - For each row, name a feature in a system you built that depends on it. What would go wrong for a user if it failed?
 - A developer says, "our app has no login, so it has no security requirements." Give a counterexample.
-- Why is "100% secure" unrealistic? How is this like the point in the [testing deck](liascript-testingcodecoverage.md) that you cannot test every input?
-- Which leg of the triad did the [Therac-25](liascript-ethicalcasetherac25.md) failures violate most? How does that connect security to safety and ethics?
+- Why is "100% secure" unrealistic? How is this like the point in the [testing deck](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-testingcodecoverage.md) that you cannot test every input?
+- Which leg of the triad did the [Therac-25](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-ethicalcasetherac25.md) failures violate most? How does that connect security to safety and ethics?
 
 ## Injection (OWASP A03)
 
@@ -111,7 +111,7 @@ A committed secret is [CWE-798, hardcoded credentials](https://cwe.mitre.org/dat
 
 OWASP A06 is vulnerable and outdated components. It happened to this course website. Look in the repository history for the commit "replace compromised polyfill.io with Cloudflare cdnjs mirror." In 2024 the polyfill.io script service was taken over and served malicious code to every site that embedded it. The fix was to stop trusting that source.
 
-That is a supply-chain attack: you wrote no flawed code, but you included someone else's. Modern pipelines run dependency review, such as [GitHub Dependabot](https://docs.github.com/en/code-security/dependabot) and `npm audit`, which check your dependencies against the [National Vulnerability Database](https://nvd.nist.gov/vuln) on every push. This is a gate like the ones in the [CI/CD deck](liascript-cicd.md).
+That is a supply-chain attack: you wrote no flawed code, but you included someone else's. Modern pipelines run dependency review, such as [GitHub Dependabot](https://docs.github.com/en/code-security/dependabot) and `npm audit`, which check your dependencies against the [National Vulnerability Database](https://nvd.nist.gov/vuln) on every push. This is a gate like the ones in the [CI/CD deck](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-cicd.md).
 
 Three acronyms you will see:
 
@@ -149,7 +149,7 @@ These tie to your [Test Plan](https://www.billmongan.com/Ursinus-CS375/Project/T
 1. Finish the STRIDE model for your requirement.
 2. Run `npm audit` (or your platform's equivalent) on your project, or turn on Dependabot. Pick one flagged dependency. What are its CVE, its CWE and its severity?
 3. Write one abuse-case test, for what should not be allowed: "a request without a valid token gets `401`," or "Bob cannot read Alice's note." It belongs in your test plan.
-4. Reflect: how does treating security as a lifecycle concern, and not a last checkbox, serve the professional and ethical obligations of an engineer? Use one question from the [Therac-25 deck](liascript-ethicalcasetherac25.md).
+4. Reflect: how does treating security as a lifecycle concern, and not a last checkbox, serve the professional and ethical obligations of an engineer? Use one question from the [Therac-25 deck](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-ethicalcasetherac25.md).
 
 <details><summary>Speaker notes</summary>
 

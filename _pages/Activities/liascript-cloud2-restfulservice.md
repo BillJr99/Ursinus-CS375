@@ -110,4 +110,4 @@ The screenshots below show a post with form parameters, a post with an `applicat
 
 ## Wrap-Up
 
-**After class:** Continue with [RESTful Calls](liascript-cloud3-restfulcall.md).
+**After class:** Continue with [RESTful Calls](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS375/gh-pages/_pages/Activities/liascript-cloud3-restfulcall.md).

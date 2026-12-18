@@ -6,6 +6,7 @@ title: "CS375: Software Engineering - Participation Self Assessment"
 
 info:
   coursenum: CS375
+  purpose: "Look honestly at your own participation, measure it against the goals you set, and say what you will do next."
   points: 10
   rubric:
   - weight: !!int "12"
@@ -98,21 +99,22 @@ tags:
   
 ---
 
-At various times during the course, you will be asked to write a brief self-assessment \[[^1]\] (one page is fine, though there is no limit) that includes a grade on your performance to date (out of the number of points given here).
+## What to Do
 
-## Self-Assessment
+Several times this term you will write a short self-assessment \[[^1]\] of about one page, with a grade for your performance so far, out of the points given here.
 
-During each self-assessment, you should evaluate and provide a grade on your performance in light of the areas you highlighted in the [Pre-Assessment](./PreAssessment) stage.  Areas to consider in your self-evaluation might include some or all of the following items (and beyond) \[[^1]\]:
+1. Start from the goals you set in your [Pre-Assessment](./PreAssessment).
+2. Evaluate how you did against those goals. These points may help, and you can add your own:
+   - Completing your work on time
+   - Showing up regularly
+   - The quality of your participation: in Zoom, on Canvas, and in small and large group discussion, including listening and note-taking as well as speaking, and the quality of your reflections and answers to activity questions
+   - How happy you are with your performance and the effort you put in
+   - How deeply you engaged with the readings and class discussions
+   - How you helped your classmates learn, by asking questions and listening
+   - What this class has led you to question, realize or understand
+3. Give yourself a grade and explain it using the points above and your pre-assessment goals.
 
-* Completing your work on-time
-* Showing up regularly
-* Participation, including the quality of your contributions in Zoom, on Canvas, in both small group and big group discussions, listening and note-taking as well as speaking; the quality of your written work, including reflections and activity question prompts
-* How happy you are with your performance and the effort you put in
-* The extent to which you engaged deeply with the readings and class discussions
-* Your role in contributing to your classmates’ learning, including asking questions and active listening
-* What this class has led you to question, realize, and/or understand
-
-The grade you assign should be based on your ability to speak to the considerations above and in your pre-assessment.  The grade you assign will be the grade recorded for these activities unless there is a significant disparity between the assessment and your observed classroom performance.  To do this honestly, and not overly harshly, consider your evaluation from a third-person perspective: how might you evaluate yourself if you observed your activities and behaviors from another's perspective?  Have you contributed to the class in ways that has enhanced someone else's learning experience?  Have you engaged with others in ways that has enhanced your own learning experience?
+Your grade is the one recorded, unless it differs a lot from how you took part in class. To be honest without being harsh, picture watching yourself from the outside. Did you add to someone else's learning? Did others add to yours?
 
 [^1]: This evaluation is adapted heavily from materials provided courtesy of Dr. Abby Kluchin
 
@@ -123,3 +125,9 @@ The grade you assign should be based on your ability to speak to the considerati
 3. Leave out unrelated attachments and duplicate copies. Submit it once for each self-assessment.
 
 Name your file clearly and use the same convention for each self-assessment.
+
+## Self-Check
+
+- Did you start from your pre-assessment goals?
+- Does your grade follow from the evidence you gave?
+- Did you submit it once for this self-assessment?

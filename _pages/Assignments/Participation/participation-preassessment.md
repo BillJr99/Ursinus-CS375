@@ -6,6 +6,7 @@ title: "CS375: Software Engineering - Participation Pre Assessment"
 
 info:
   coursenum: CS375
+  purpose: "Set your own participation goals for the term, so that you and I can both see what you are working toward."
   points: 10
   rubric:
   - weight: !!int "20"
@@ -80,13 +81,14 @@ tags:
   
 ---
 
-At various times during the course, you will be asked to write a brief self-assessment \[[^1]\] (one page is fine, though there is no limit) that includes a grade on your performance to date (out of the number of points given here).
+## What to Do
 
-## Pre-Assessment
+Several times this term you will write a short self-assessment \[[^1]\] of about one page, with a grade for your own participation. This first step is the pre-assessment. It has no grade. It sets the goals you will measure yourself against later.
 
-At the pre-assessment stage, you should consider and discuss the ways in which you feel most comfortable contributing to the class, and the ways in which you would like to develop new skills in collaborating with your peers.  For example, you may feel comfortable providing written feedback on message boards or on our chat forum, or answering questions in class, but less comfortable contributing directly to classroom discussions.  You should identify at least two areas in which you plan to emphasize your contributions to the classroom environment through participation, and one area that you plan to develop with me.  I'd like to know your thoughts about this so that I can better emphasize your strengths in classroom activities while also providing opportunities for you to grow outside of your comfort zone.  No self-assigned grade or assessment is required at the pre-assessment step.
-
-Please refer to the [Self-Assessment](./SelfAssessment) that you will complete later to get a better idea of the reflections you'll be doing.
+1. Think about how you like to contribute to class. You may be comfortable writing on message boards or our chat forum, or answering questions in class, but less comfortable speaking in whole-class discussion.
+2. Pick at least two ways you plan to contribute more to the class through participation.
+3. Pick one area you want to develop with me. I will use your answers to build on your strengths and to give you chances to grow beyond your comfort zone.
+4. Write them up with a clear heading for each, and keep a copy. You will use these goals in your self-assessments. See the [Self-Assessment](./SelfAssessment) to preview those reflections.
 
 [^1]: This evaluation is adapted heavily from materials provided courtesy of Dr. Abby Kluchin
 
@@ -97,3 +99,9 @@ Please refer to the [Self-Assessment](./SelfAssessment) that you will complete l
 3. Leave out a self-assigned grade (it is not asked for at this step), unrelated attachments, and duplicate copies.
 
 Name your file clearly. Keep a copy for yourself, because you will refer to these goals in your self-assessments.
+
+## Self-Check
+
+- Did you give at least two ways you will contribute and one area to develop with me?
+- Is each one under its own heading?
+- Did you leave out a self-assigned grade?

@@ -6,6 +6,7 @@ title: "CS375: Software Engineering - Software Security Knowledge Check"
 
 info:
   coursenum: CS375
+  purpose: "Check that you can use the shared vocabulary of software security: the CIA triad, injection, access control, secrets and threat modeling."
   points: 10
   goals:
     - To recall the CIA triad and classify what a given attack violates
@@ -103,9 +104,9 @@ tags:
 
 ---
 
-This is a short, low-stakes knowledge check on the [Secure Software Engineering activity](../../Activities/SoftwareSecurity), graded on a participation basis. Answer in a few sentences each; the goal is to confirm the shared vocabulary, not to trick you. You may use your notes and the linked references.
+## What to Do
 
-### Software Security Knowledge Check
+This is a short, low-stakes knowledge check on the [Secure Software Engineering deck](../../Activities/SoftwareSecurity). It is graded on participation. Answer each question in a few sentences. The goal is to check that we share the vocabulary. You may use your notes and the linked references.
 
 1. **The CIA triad.** Name the three properties of the CIA triad. For each, give one concrete example of an attack that violates it.
 
@@ -131,3 +132,8 @@ Your submission has these parts:
 2. Leave out copied question text beyond a label, pasted web pages, and duplicate copies.
 
 Name your file clearly.
+
+## Self-Check
+
+- Are your answers labeled 1 to 7?
+- Did you answer every part of each question (for example, 4a and 4b)?

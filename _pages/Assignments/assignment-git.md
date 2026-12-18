@@ -7,6 +7,7 @@ title: "CS375: Software Engineering - git"
 info:
   coursenum: CS375
   points: 100
+  purpose: "Learn the command line and git well enough to work with a team: commit, branch, merge, resolve conflicts, and review each other's work through issues and pull requests."
   goals:
     - To use git to set up a shared software repository
     - To work at the command line and write a simple shell script
@@ -128,15 +129,25 @@ tags:
 
 ---
 
-In this assignment, you will get comfortable at the command line, set up a git repository, share it with others, and practice commit, push, and pull operations from the repository.
+## What to Do
 
-You will also create and add an ssh key to your git repository for password-less access.
+You will get comfortable at the command line, set up a git repository, share it with others, and practice commit, push and pull. You will create an ssh key for password-less access, cause and resolve a merge conflict with your partners, and use the workflow real teams use every day: Issues to track work and Pull Requests to review changes.
 
-You will induce and resolve a merge conflict with your partners, and practice the collaboration workflow that real teams use every day: tracking work with Issues and reviewing changes through Pull Requests.
+Read the steps below first. The Reference section after them explains each command, so look things up there as you go.
 
-### Background
+1. Practice at the command line: navigate your filesystem with ``cd``, ``ls``, and ``pwd``; create a directory; and use a pipe (for example, ``ls | wc -l``) to answer a question about your files.
+2. Write and run the ``standup.sh`` script from the **Writing a Shell Script** section in the Reference below, and run it against a teammate's commits.
+3. Create a git repository and share it with the members of your group.  Everyone should do this individually!
+4. Commit files to everyone's repositories, including your own.  Before each commit, run ``git status`` and ``git diff`` to review what you are about to save.
+5. Create a branch, make some edits, and merge the branch.
+6. Create a conflict, resolve it, and check in the resolved file.
+7. On a teammate's repository (where you are a collaborator), open an ***Issue*** describing a small change.  Create a branch, make the change, and open a ***Pull Request*** whose description says ``Closes #<your issue number>``.  Have your teammate review, approve, and merge it, then confirm the issue closed automatically.
+8. Share the repository with the instructor, who can verify your work using your git commit history.  Submit the git ssh link.
+9. Create a branch in your repository called gh-pages, and add a file called index.md.  Put some text into that file, commit and push it.  In the settings for your repository, enable github pages, and go to `https://your-git-username.github.io/your-github-repository-name` (your GitHub Pages URL).  You should see your content!
 
-#### The Command Line
+## Reference
+
+### The Command Line
 
 Before we use git, we need to be comfortable at the ***command line*** (also called the ***shell*** or ***terminal***): the text interface where you type a command, the computer runs it, and prints the result.  Every professional software toolchain -- git, Docker, continuous integration, cloud deployment -- is driven from the shell, because text commands are precise, scriptable, and reproducible in a way that clicking through a graphical interface is not.  On macOS and Linux you already have a shell (the `Terminal` app); on Windows, install [Git for Windows](https://git-scm.com/), which includes "Git Bash," or enable the Windows Subsystem for Linux (WSL).
 
@@ -205,7 +216,7 @@ chmod +x deploy.sh   # mark deploy.sh as executable
 
 The first line of a script, the ***shebang*** (`#!/usr/bin/env bash`), tells the system which interpreter should run it.  Your ***`PATH`*** is the list of directories the shell searches for commands; that is why you can type `git` from anywhere (it lives in a directory on your `PATH`), but must type `./deploy.sh` for a script in the current directory that is not on your `PATH`.
 
-#### Writing a Shell Script
+### Writing a Shell Script
 
 A ***shell script*** is just a file containing the same commands you would type by hand, saved so you can re-run them reliably.  Let us build one that does something you will actually need: for the weekly [Standup Reflection](./StandupReflection), each teammate summarizes what they did in the past week.  We will write `standup.sh`, which prints a teammate's git activity over the last week -- turning several commands and pipes into a single reusable tool.
 
@@ -280,11 +291,11 @@ chmod +x standup.sh
 
 You have just automated a weekly chore with the shell.  The same pattern -- arguments, variables, a pipeline of small tools, and a clear exit status -- is exactly how teams script their builds, tests, and deployments, and it is why the same `run these checks` script can run on your laptop, as a [continuous integration](../Activities/CICD) step, and inside a Docker image.
 
-#### Installing git
+### Installing git
 
 If you do not already have git installed (for example, if you open a terminal and type git, but the command does not execute), you can install it from [https://git-scm.com/](https://git-scm.com/).
 
-#### Adding your ssh key to github
+### Adding your ssh key to github
 
 SSH Keys allow you to present a certificate to the GitHub server that authenticates your user account from your computer.  It is an alternative to password-based authentication.  You can create an SSH key, which will create two files on your "home directory" called ``.ssh/id_rsa`` and ``.ssh/id_rsa.pub``.  The ``.ssh/id_rsa.pub`` file contains your ***public key*** and is the file you will share with GitHub.  The ***private key*** in the other file corresponds to your public key, and, as the name implies, should not be shared with anyone (as it will enable authentication against the public key).
 
@@ -315,7 +326,7 @@ Interestingly, you can encrypt data with your private key, which will prove to t
 
 Treat your private key like a password!  If you lose it, you should generate a new one and remove the old public key from any services you use.
 
-#### Configuring your git Client
+### Configuring your git Client
 
 You can add your name and email address to your git client by running these commands, which will associate your commits to the repository with you.
 
@@ -324,13 +335,13 @@ git config --global user.name "Your Name"
 git config --global user.email "your.name@email.server"
 ```
 
-#### Creating and Sharing a git Repository
+### Creating and Sharing a git Repository
 
 Follow the steps below to create a github repository.  Your project will present you an ssh link (do not use the https link) under the "Code" button once you create the project.
 
 ![Creating a GitHub Repository](../images/github/create-repo-github.gif)
 
-#### Checking out your Repository
+### Checking out your Repository
 
 Cloning the repository downloads it to your local computer.  You can do this as many times as you wish, and synchronize across them.  
 
@@ -338,7 +349,7 @@ Cloning the repository downloads it to your local computer.  You can do this as 
 
 You can even share the repository with other users, and they can operate on the repository locally as well.  To do this, click the menu button from your repository page, and select `Settings`.  Go to the `Collaborators` menu from here, and add the username or email address of the user you want to share your repository with.  You can share with multiple collaborators, and give each varying degrees of access to your repository.
 
-#### Pushing and Pulling to your Repository
+### Pushing and Pulling to your Repository
 
 Sometimes, you'll have private files in your repository directory that are important, but too sensitive (or just custom to each local computer) to save to the remote repository in the cloud.  For this reason, you'll explicitly ***add*** each file that you want to upload to the cloud.  Note that you also add files that you've modified even if they already exist.  
 
@@ -358,7 +369,7 @@ One final note: it's a good practice to ***pull*** the repository from the remot
 
 ![Removing Files, and Pulling to Update Remote Changes](../images/github/git-rm-and-pull.gif)
 
-#### Inspecting Your Work: status, diff, and log
+### Inspecting Your Work: status, diff, and log
 
 Before you add and commit, you should always look at what you are about to save.  Three commands answer "what changed?" at increasing levels of detail.
 
@@ -385,7 +396,7 @@ git log --oneline --graph    # ...with an ASCII graph of branches and merges
 git log --since="1 week ago"  # only recent commits (this is what standup.sh uses above)
 ```
 
-#### Creating a Branch
+### Creating a Branch
 
 Things can get messy if there are many people working on many different parts of a repository with different objectives in mind.  It is nice to have a "sandbox" to work in that is separate from the rest of the team, and then to merge that sandbox back into the ***main*** repository when you are finished.  These "sandboxes" are called ***branches***.  You can create a branch using the ``git branch <branch name>`` command, and switch between branches using the ``git checkout <branch name>`` command.  Git provides a shortcut when creating a new branch that executes both operations: ``git checkout -b <branch name>``.
 
@@ -397,7 +408,7 @@ You can commit and push to your branch like before.  When pushing to (or pulling
 
 With GitHub, it's possible that a single user or subset of users are in charge of the ***main*** branch, into which these branches would often be merged.  To request a code review and merge of a branch, you can create a ***Pull Request*** that seeks a review, comments, and ultimately a merge of the branch.
 
-#### Merging a Branch
+### Merging a Branch
 
 You can merge a branch into your existing branch using the ``git merge <branch name>`` operation.  You can ***checkout*** the target branch first, and then merge the other branch in.
 
@@ -405,7 +416,7 @@ You can merge a branch into your existing branch using the ``git merge <branch n
 
 Notice that you do not need to commit after performing a merge: the merge *is* a commit on your current branch.  If you perform a ``git commit``, it will provide you a helpful reminder about this.  Instead, you can go ahead and push to the remote GitHub server when you are ready.
 
-#### Resolving a Conflict
+### Resolving a Conflict
 
 Sometimes, team members make changes to the same parts of the same files in different branches (or from different local checkouts).  A ***conflict*** occurs when this happens.  Git offers you some guidance in how to resolve these, and allows you to specify the details as a new commit.  You can find more details on how to do this [here](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-using-the-command-line).
 
@@ -421,7 +432,7 @@ Data from your local commit
 
 Alternatively, you can type `git checkout --theirs` to use the server copy and overwrite your changes, or `git checkout --ours` to use your version.  Add, commit and push the repository like you would for any other modified file.
 
-#### Tracking Work with Issues
+### Tracking Work with Issues
 
 Real teams do not keep their to-do list in their heads; they track it where the code lives.  A GitHub ***Issue*** is a unit of work -- a bug, a feature, or a question -- with its own discussion thread.  From your repository's **Issues** tab, click **New issue**, give it a clear title and description, and then organize it with:
 
@@ -431,7 +442,7 @@ Real teams do not keep their to-do list in their heads; they track it where the 
 
 The payoff comes when you connect issues to code.  If you write `Closes #12` (or `Fixes #12`) in a commit message or pull request description, GitHub will **automatically close issue #12** when that work merges into the main branch -- linking the conversation about *what* to do to the commit that actually *did* it.
 
-#### Pull Requests
+### Pull Requests
 
 Earlier you created branches and merged them locally.  On a team, you rarely merge your own work straight into ``main``; instead you open a ***Pull Request*** (PR) so a teammate can review it first.  A PR is a request to merge one branch into another, with a built-in place for discussion, review, and automated checks.  The full loop looks like this:
 
@@ -444,18 +455,6 @@ Earlier you created branches and merged them locally.  On a team, you rarely mer
 
 To make review mandatory on your team's shared repository, an administrator can turn on ***branch protection*** for ``main`` (**Settings**, then **Branches**): require a pull request and at least one approving review before merging, and require the CI check to pass.  You can also add a ``CODEOWNERS`` file so the right teammate is automatically requested for review.  This branch -> pull request -> review -> merge cycle is the everyday workflow of professional software teams, and it is exactly how you should collaborate on your course project.
 
-### What to Do
-
-1. Practice at the command line: navigate your filesystem with ``cd``, ``ls``, and ``pwd``; create a directory; and use a pipe (for example, ``ls | wc -l``) to answer a question about your files.
-2. Write and run the ``standup.sh`` script from the **Writing a Shell Script** section above, and run it against a teammate's commits.
-3. Create a git repository and share it with the members of your group.  Everyone should do this individually!
-4. Commit files to everyone's repositories, including your own.  Before each commit, run ``git status`` and ``git diff`` to review what you are about to save.
-5. Create a branch, make some edits, and merge the branch.
-6. Create a conflict, resolve it, and check in the resolved file.
-7. On a teammate's repository (where you are a collaborator), open an ***Issue*** describing a small change.  Create a branch, make the change, and open a ***Pull Request*** whose description says ``Closes #<your issue number>``.  Have your teammate review, approve, and merge it, then confirm the issue closed automatically.
-8. Share the repository with the instructor, who can verify your work using your git commit history.  Submit the git ssh link.
-9. Create a branch in your repository called gh-pages, and add a file called index.md.  Put some text into that file, commit and push it.  In the settings for your repository, enable github pages, and go to `https://your-git-username.github.io/your-github-repository-name` (your GitHub Pages URL).  You should see your content!
-
 ## What to Turn In
 
 Submit one thing in Canvas: the SSH link to your git repository (for example, `git@github.com:<username>/<repository>.git`).
@@ -466,3 +465,10 @@ Submit one thing in Canvas: the SSH link to your git repository (for example, `g
 4. Each person submits their own repository link. Your teammates' commits and pull requests in it show your collaboration.
 
 Give your repository, branches, and commits short names that say what they are for, and use the same convention throughout. Write `Closes #<number>` on the pull request, as the assignment asks.
+
+## Self-Check
+
+- Does your repository have `standup.sh`, your exercise commits, the branch, merge and resolved conflict in its history, and a `gh-pages` branch with `index.md`?
+- Is the repository shared with your group and the instructor, so the link opens for the grader?
+- Does your pull request say `Closes #<number>`, and did the issue close on its own?
+- Did you leave out compiled files, `.DS_Store` and private keys?

@@ -1,6 +1,7 @@
 ---
 layout: default-standard
-title: "CS375: Software Engineering - Cloud Architectures""
+title: "CS375: Software Engineering - Cloud Architectures"
+"
 permalink: /Activities/Cloud
 tags:
   - cloud

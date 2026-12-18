@@ -41,7 +41,7 @@ Open the [static PWA example](https://www.billmongan.com/Ursinus-CS375/assets/co
 
 ## A Dynamic PWA
 
-The [dynamic example](https://www.billmongan.com/Ursinus-CS375/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS375%2Fgh-pages%2Ffiles%2Freplit%2Fpwa-example-dynamic.zip&title=pwa%20example%20dynamic) gets its data from a backend web service.
+The [dynamic example](https://www.billmongan.com/Ursinus-CS375/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS375%2Fgh-pages%2Ffiles%2Freplit%2Fpwa-example-dynamic.zip&title=pwa%20example%20dynamic) gets its data from a backend web service Its [server](https://www.billmongan.com/Ursinus-CS375/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS375%2Fgh-pages%2Ffiles%2Freplit%2Fpwa-example-server.zip&title=pwa%20example%20server) is in a separate project.
 
 **Discuss:**
 

@@ -14,6 +14,7 @@ info:
   contract:
     a: 
     - "Each item required for a grade of B is included"
+    - "You present your part of the project in person."
     - "The proposed group consisted of the specified number of group members"
     - "The project website includes links to the software repository and all relevant documents from the course"
     - "A software demo was included with the project"
@@ -23,9 +24,9 @@ info:
     - "Each item required for a grade of C is included"
     - "The presentation includes a summary of the project concept, stakeholders, requirements, Objects/API summary, and test plan"
     - "The project submitted was substantially consistent with the project proposed to and approved by the Professor"
+    - "Each member of the group has a speaking role during the presentation"
     c:
     - "Each item required for a grade of D is included"
-    - "Each member of the group has a speaking role during the presentation"
     d:
     - "Each member of the group makes meaningful contributions to the implementation of the project, demonstrated through version control commits or comments in the code"
   rubric:
@@ -60,7 +61,7 @@ info:
     progressing: "Your presentation is within about 5 minutes of 15 minutes of speaking and demo"
     proficient: "You speak and demo for about 15 minutes, leave about 5 minutes for questions, and answer them"
   - weight: !!int "6"
-    description: "Every member has a speaking role"
+    description: "Every member has a speaking role. If you present virtually, your overall project grade cannot exceed a B. If you do not present, it cannot exceed a C."
     preemerging: "Only one member speaks"
     beginning: "Fewer than half the members speak"
     progressing: "Most members speak"

@@ -305,7 +305,7 @@ Once the key is created, you can copy the public key text and paste it on the Gi
 
 ![Uploading an SSH Public Key to GitHub for Authentication](../images/github/add-ssh-key-github.gif)
 
-If you are using [TortoiseGit](https://tortoisegit.org/), you can use a tool to manage your SSH keys from Windows.  See [this article](https://help.cloudforge.com/hc/en-us/articles/215243143-Configure-TortoiseGIT-client-to-work-with-SSH-keys-on-Windows) for details.
+If you are using [TortoiseGit](https://tortoisegit.org/), you can use a tool to manage your SSH keys from Windows.  See [this article](https://tortoisegit.org/docs/tortoisegit/tgit-ssh-howto.html) for details.
 
 The video below demonstrates how to create and add your ssh key to your github account.
 

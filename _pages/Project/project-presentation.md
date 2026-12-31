@@ -155,6 +155,16 @@ tags:
   - project
   
 ---
+## Cybersecurity project rubric
+
+If you are doing a cybersecurity project, use these criteria in place of the standard final rubric below. See [project choice, repository access and scoring](./Requirements#cybersecurity-projects) for the three program outcomes and how to earn partial credit. All other projects use the standard rubric. A private documentation index shared with the instructor counts as your project website.
+
+| Criterion | Points | What to show |
+| --- | ---: | --- |
+| Safeguards and evidence | 40 | Demonstrate the implemented safeguard with synthetic data. Compare results with the original acceptance condition and explain a limitation. |
+| Policies and response | 30 | Demonstrate how the team follows its response procedure and verifies recovery. Identify any remaining compliance gap. |
+| People and rights | 30 | Show how a user experiences the decision. Defend a tradeoff involving privacy or rights and explain what evidence would change your choice. |
+
 ## What to Do
 
 Submit your final presentation and codebase.  Each member of your group should have a speaking role in the presentation, which should last approximately 20 minutes (15 minutes speaking and demonstration, with 5 minutes of questions and answers).  You should rehearse your presentation as a group at least once before presenting!  Dress appropriately for the presentation, if you are able.

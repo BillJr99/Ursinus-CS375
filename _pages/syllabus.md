@@ -1,5 +1,6 @@
 ---
 layout: syllabus
+tags: [syllabus]
 permalink: /
 title: "CS375: Software Engineering"
 
@@ -10,14 +11,14 @@ info:
   - section: "A"
   course_title: "Software Engineering"
   credit_hours: "4 Semester Hours"
-  course_homepage: "https://www.billmongan.com/Ursinus-CS375-Spring2025/"
+  course_homepage: "https://www.billmongan.com/Ursinus-CS375/"
   class_notebook: https://ursinuscollege365-my.sharepoint.com/personal/wmongan_ursinus_edu/Documents/Class%20Notebooks/CS375%20Spring%202025
   teamshelproom: https://teams.microsoft.com/l/channel/19%3AYlwiq3gdUgkGHpdG32JhKwdn2zIYZE4QOLqUF5U2rEU1%40thread.tacv2/?groupId=f2920d68-3bf2-4d1d-a726-e10f577ac5ab
   ical: files/CS375.ics
-  course_prerequisites: "CS174"
+  course_prerequisites: "A grade of C- or higher in CS-271"
   course_start_date: "2025/01/20"
   course_end_date: "2025/05/07"
-  course_description: "Topics integral to the design, implementation and testing of a medium-scale software system combined with the practical experience of implementing such a project as a member of a programming team. Use of the Unified Modeling Language (UML) for software design. Prerequisite: A grade of C– or higher in CS-271. Offered in the spring semester. Three hours per week. Four semester hours. (Q.)"
+  course_description: "Topics integral to the design, implementation and testing of a medium-scale software system combined with the practical experience of implementing such a project as a member of a programming team. Use of the Unified Modeling Language (UML) for software design. Prerequisite: A grade of C- or higher in CS-271. Offered in the spring semester. Three hours per week. Four semester hours. (Q.)"
   welcome_message: "Welcome to CS375!" 
   questions: |
     Specifically, we will collectively consider questions like:
@@ -627,7 +628,7 @@ university:
   academicyear: "2024-25"
   fall:
   - kname: "Add Deadline"
-    kdate: "2024/09/6"
+    kdate: "2024/09/06"
     kdisplay: true
   - kname: "Mid Semester Grades Posted"
     kdate: "2024/10/11"
@@ -646,10 +647,10 @@ university:
     kdisplay: false
   spring:
   - kname: "Add Deadline"
-    kdate: "2025/02/4"
+    kdate: "2025/02/04"
     kdisplay: true
   - kname: "Mid Semester Grades Posted"
-    kdate: "2025/03/7"
+    kdate: "2025/03/07"
     kdisplay: false
   - kname: "Drop with a W Deadline"
     kdate: "2025/04/18"
@@ -658,7 +659,7 @@ university:
     kdate: "2025/04/23"
     kdisplay: true   
   - kname: "Reading Day"
-    kdate: "2025/05/8"
+    kdate: "2025/05/08"
     kdisplay: false
   - kname: "Finals Week Begins"
     kdate: "2025/05/09"

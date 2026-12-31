@@ -210,6 +210,42 @@ tags:
 
 The Requirements Report is the first of the four graded project documents (Requirements, Objects/API Summary, Test Plan, and User Manual).  It is submitted in **two installments**: **Part 1 (Project Concept)** early in the semester, in which you propose what you will build, for whom, and with what team; and the **full report** a few weeks later, which incorporates a (possibly revised) Part 1 along with your stakeholder-informed functional and non-functional requirements and project schedule.  Each installment is submitted and graded on the schedule; the full report is graded using the complete rubric on this page, and Part 1 using its Project Concept criteria.
 
+## Cybersecurity projects
+
+If you are a Cybersecurity major, choose a cybersecurity project. In a mixed team, choose a project that meets this requirement for every Cybersecurity major on the team. Any team may choose this track. Identify the security decision your software supports and whose information or access depends on that decision. Confirm your track with the instructor at the concept stage.
+
+Every student must create a private repository for their results. Include a README, the work you can share, instructions for reproducing your results and a summary of what you learned. Use synthetic examples. Keep grades, feedback about classmates, credentials and other people's data out of the repository and its history. Give the instructor private access. You may choose to make your own work public after checking the entire history and confirming that you have permission to share every file. Publication is optional and earns no points.
+
+The optional Cybersecurity Capstone exercise is separate. It does not replace the project requirement for Cybersecurity majors.
+
+The [Ursinus College catalog](https://www.ursinus.edu/academics/catalog/courses/mathematics-and-computer-science/) and [department requirements](https://www.ursinus.edu/academics/mathematics-computer-science-and-statistics/requirements/) list three B.S. in Cybersecurity program outcomes under Cybersecurity, Program Outcomes. Accessed December 31, 2026. The following summaries follow the published order.
+
+1. Use established frameworks to plan, implement and assess safeguards, detect threats and respond to incidents.
+2. Put policies, procedures and emergency measures into practice while meeting legal requirements and protecting rights and assets.
+3. Weigh ethical, legal, psychological and social effects when deciding how to protect privacy, human rights and security.
+
+For cybersecurity projects, use the cybersecurity criteria on each project page. These criteria replace the standard final rubric for that document. All other projects use the standard rubric. Each final document is scored out of 100. The concept still belongs to the requirements category. Course weights, deadlines and draft feedback stay the same.
+
+### Scoring each criterion
+
+Award 40 or 30 for complete evidence another person can check, 30 or 22.5 for sound work with one missing connection, 20 or 15 for a partial example that leaves the central claim unverified, and 0 for missing or unrelated evidence. Add the three scores. The first number applies to the 40-point column and the second to either 30-point column.
+
+### Project concept rubric for cybersecurity projects
+
+| Criterion | Points | What to show |
+| --- | ---: | --- |
+| Safeguards and evidence | 40 | Identify an asset and a plausible loss. Select a relevant framework outcome and state a measurable success condition. |
+| Policies and response | 30 | Identify a policy or legal obligation. Name the role responsible for responding if protection fails. |
+| People and rights | 30 | Identify affected users, describe a harm and explain how you will check your assumption about their needs. |
+
+### Requirements rubric for cybersecurity projects
+
+| Criterion | Points | What to show |
+| --- | ---: | --- |
+| Safeguards and evidence | 40 | Number each protection requirement. Connect it to the selected framework and give a testable acceptance condition. |
+| Policies and response | 30 | Cite an applicable obligation and translate it into rules for routine access, escalation and recovery. Identify the owner of each rule. |
+| People and rights | 30 | Describe a realistic user decision, a privacy or access risk and an acceptance condition that protects the affected person. |
+
 ## Part 1: Project Concept
 
 For the project concept, you will identify a potential software project based on an existing perceived need.  You do not have to fully specify all the details of your project at this stage; however, the goal is to define the goal of your project, the members of your project, and identify a compelling need for that project.  As part of this "compelling need," you will identify multiple stakeholders: people who would use or be impacted by the use of your software project.  
@@ -284,7 +320,7 @@ Write up a "press release" document that describes your project to the layperson
 
 ## Website
 
-A goal of this project is to help you develop a portfolio that you can share with others as you start your career.  To aid with this, one member of your group will create a github repository to hold the website for your project, where you will house your reports.  This repository must be shared with all members of your group.  Post your project concept, and later your full requirements report, as pages to this repository.  You will publish this repository as a GitHub Pages website as part of your [User Manual deliverable](./DocumentationFinalReport), so it pays to keep it organized from the start.
+Keep the team repository private and give each teammate and the instructor access. Put the reports in Markdown and link them from a README. Use the private README link wherever a deliverable requests a project website. For your own results, create your own private repository. You decide whether to publish your own work. Do not publish shared files or anyone else's data.
 
 ### Setting Up Your Team Repository
 
@@ -301,7 +337,7 @@ This is exactly the branch -> pull request -> review -> merge cycle from the git
 
 Submit in Canvas the link to the pages on your project website for this report. The same list applies to the first draft, with the parts it covers.
 
-1. **Part 1 (Project Concept)**: one concept page on your project website with all nine required elements, in the order listed above, and a list of your team members and their roles.
+1. **Part 1 (Project Concept)**: one concept page on your project website with all nine required elements, in the order listed above, and a list of team roles. Submit the roster privately to the instructor.
 2. **Full report**: one requirements page with your stakeholder questions, responses, and reflections, the numbered functional requirements (R1, R2, and so on) with their use cases or user stories, the non-functional requirements, the Gantt chart with an owner for every task, and the press release with its frequently asked questions.
 3. Share the team repository with every member, and make sure every link opens for the grader.
 4. Leave out earlier drafts beside the final, unrelated files, and personal data from your stakeholders. Add a `.gitignore` file so build output and editor files stay out of the repository.

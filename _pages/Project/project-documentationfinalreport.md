@@ -10,12 +10,12 @@ info:
   points: 100
   goals:
     - To prepare a final user manual and technical manual for a medium-sized software project
-    - To publish the project documentation as a GitHub Pages website
+    - To organize the project documentation so the instructor can open every page
 
   contract:
     a: 
     - "Each item required for a grade of B is included"
-    - "The user manual and technical documentation are published on the project's GitHub Pages website"
+    - "The instructor can open the user manual and technical documentation from the project index"
     - "The manual is written to a standard such that it represents the culmination of knowledge that the group would have wished for prior to starting the project."
     - "The manual includes results from stakeholders or group members executing the user acceptance test plan"
     b:
@@ -102,11 +102,11 @@ info:
     progressing: "You report results for most tests, without saying who ran them"
     proficient: "You report the result of every user acceptance test and who ran it (stakeholders or group members)"
   - weight: !!int "6"
-    description: "Published as a GitHub Pages website"
-    preemerging: "You do not publish your documentation"
-    beginning: "You keep your documentation in the repository, but the site does not load"
-    progressing: "Your site loads, but some pages are missing or it is not at a public URL"
-    proficient: "You publish your manual and documentation as a GitHub Pages site at a live, public URL, and put that URL at the top of your submission"
+    description: "Access to the documentation index"
+    preemerging: "You provide no documentation link"
+    beginning: "You provide a link, but the instructor cannot open the documentation"
+    progressing: "The instructor can open the index, but some required pages are missing or unreachable"
+    proficient: "You place the documentation index link at the top of your submission. The instructor can open every required page from it with the access you granted"
   - weight: !!int "4"
     description: "Landing page and links"
     preemerging: "You have no landing page"
@@ -121,10 +121,10 @@ info:
     proficient: "The group's submission is time-stamped on or before the due date and time, with no late penalty"
   - weight: !!int "4"
     description: "Submission logistics"
-    preemerging: "Nothing is in the place the schedule names, with the live GitHub Pages URL at the top, or the grader cannot open what was submitted"
-    beginning: "You submitted something, but it is in the wrong place or format, or several of these checks fail: the URL opens for anyone without signing in, the repository is shared with every member, and the right branch is published"
-    progressing: "You submitted in the place the schedule names, with the live GitHub Pages URL at the top, with at most one small slip in these checks: the URL opens for anyone without signing in, the repository is shared with every member, and the right branch is published"
-    proficient: "You submitted once, in the place the schedule names, with the live GitHub Pages URL at the top, and every check passes: the URL opens for anyone without signing in, the repository is shared with every member, and the right branch is published"
+    preemerging: "Nothing is in the place the schedule names, with the documentation index link at the top, or the grader cannot open what was submitted"
+    beginning: "You submitted something, but it is in the wrong place or format, or several of these checks fail: the instructor can open the index, the repository is shared with every member, and the index links to the submitted revision"
+    progressing: "You submitted in the place the schedule names, with the documentation index link at the top, with at most one small slip in these checks: the instructor can open the index, the repository is shared with every member, and the index links to the submitted revision"
+    proficient: "You submitted once, in the place the schedule names, with the documentation index link at the top, and every check passes: the instructor can open the index, the repository is shared with every member, and the index links to the submitted revision"
   - weight: !!int "5"
     description: "Documentation"
     preemerging: "You wrote no manual, so a reader cannot follow your work"
@@ -145,10 +145,10 @@ info:
     proficient: "Your submission includes only what the assignment asks for. It has none of these: build output, node_modules, large data, or old drafts of the manual. It has no duplicates or old copies and no secrets."
   - weight: !!int "4"
     description: "Organization"
-    preemerging: "Your published site has no visible structure, so the grader must hunt for each part"
-    beginning: "Your published site has some structure, but the order is illogical or the formatting changes from section to section"
-    progressing: "Your published site follows a sensible order with headings or folders, with a few inconsistencies"
-    proficient: "Your published site follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
+    preemerging: "Your documentation index has no visible structure, so the grader must hunt for each part"
+    beginning: "Your documentation index has some structure, but the order is illogical or the formatting changes from section to section"
+    progressing: "Your documentation index follows a sensible order with headings or folders, with a few inconsistencies"
+    proficient: "Your documentation index follows the order the assignment lists, with clear headings or folders and consistent formatting throughout"
   - weight: !!int "3"
     description: "Naming"
     preemerging: "Your names follow neither the names the assignment specifies (page names that match the links on your landing page) nor a consistent convention, so the grader cannot tell what each item is"
@@ -164,6 +164,16 @@ tags:
   - project
   
 ---
+## Cybersecurity project rubric
+
+If you are doing a cybersecurity project, use these criteria in place of the standard final rubric below. See [project choice, repository access and scoring](./Requirements#cybersecurity-projects) for the three program outcomes and how to earn partial credit. All other projects use the standard rubric. A private documentation index shared with the instructor counts as your project website.
+
+| Criterion | Points | What to show |
+| --- | ---: | --- |
+| Safeguards and evidence | 40 | Give reproducible instructions to configure and verify the implemented safeguards. Include expected results and known limits. |
+| Policies and response | 30 | Document the routine procedure, escalation contact by role and recovery checklist. Cite the obligation each step supports. |
+| People and rights | 30 | Explain what information the system retains, how a user can correct an error and where to request help. |
+
 ## What to Do
 
 The User Manual (formerly called the Final Report) is the last of the four graded project documents (Requirements, Objects/API Summary, Test Plan, and User Manual).  It documents the work that you've done so that a) non-technical audiences can use your software, and b) technical users can deploy, maintain, and enhance your project.
@@ -182,26 +192,16 @@ Written for the next developer: how to obtain, build, deploy (see your [CI/CD pi
 
 In this manual, include the results of your test plans: execute your unit tests, and indicate how many passed.  Also include the code coverage report, and a link to (or screenshot of) a passing continuous integration run.  Indicate the results of each user acceptance test that your stakeholders (or, if they are unavailable, your project group members) executed.
 
-### Publish It: Your Documentation as a GitHub Pages Website
+### Share your documentation
 
-Your user manual and documentation must be **published as a GitHub Pages website** from your project repository -- a live, public URL you can put on a resume, not just a PDF in a folder.  Since your reports are already Markdown files in your repository, this takes about five minutes:
-
-1. In your project repository on GitHub, make sure your documentation pages are Markdown files (for example, `index.md` for the landing page, plus `usermanual.md`, `requirements.md`, and so on) either at the repository root or in a `/docs` folder.
-2. Go to **Settings**, then **Pages** (in the left sidebar).
-3. Under **Build and deployment**, set **Source** to "Deploy from a branch," choose your `main` branch (and `/` root or `/docs`, matching step 1), and click **Save**.
-4. Within a minute or two, your site is live at `https://<username>.github.io/<repository>/`.  GitHub renders your Markdown with a default Jekyll theme automatically; you can pick a different theme by adding a one-line `_config.yml` (see the Quickstart in the readings).
-5. Confirm every report is reachable by link from your landing page, then put the URL at the top of your submission.
-
-(Alternatively, teams who want full control can deploy with a GitHub Actions Pages workflow -- **Settings**, **Pages**, **Source: GitHub Actions** -- which is the same mechanism your CI already uses; the deploy-from-branch route is entirely sufficient for this course.)
-
-Your published site should include, at minimum: a landing page describing the project, the user manual, the technical documentation, and links to your other three project documents (Requirements, Objects/API Summary, and Test Plan) and to the repository itself.
+Link the manual, technical documentation, reports and test results from the README in your private team repository. Give every teammate and the instructor access. Ask a teammate to open each link. You can earn full credit without making any material public.
 
 ## What to Turn In
 
-Submit in Canvas the live URL of your GitHub Pages website, placed at the top of your submission.
+Submit in Canvas the link to your documentation index, placed at the top of your submission.
 
-1. The published site, with a landing page, the user manual, the technical documentation, the code coverage report with your test results, and links to your Requirements Report, Objects/API Summary, and Test Plan and to the repository.
-2. Share the repository with every member of your group, and make sure the site opens for anyone without signing in.
+1. The documentation index, with a landing page, the user manual, the technical documentation, the code coverage report with your test results, and links to your Requirements Report, Objects/API Summary, and Test Plan and to the repository.
+2. Share the repository with every member of your group, and make sure the instructor can open the index.
 3. Leave out build output, `node_modules`, large data files, credentials, environment files, and old drafts of the manual. Use a `.gitignore` file to keep them out.
 4. One person submits the URL for the group.
 
@@ -210,5 +210,5 @@ Name your pages clearly and use the same convention throughout, so the links on 
 ## Self-Check
 
 - Can someone from your stakeholder group follow the manual with no help?
-- Is the site live for anyone, with every report linked from the landing page?
+- Can the instructor open the index, with every report linked from the landing page?
 - Does it include the test results and the coverage report?

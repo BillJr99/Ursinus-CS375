@@ -173,6 +173,16 @@ tags:
   - project
   
 ---
+## Cybersecurity project rubric
+
+If you are doing a cybersecurity project, use these criteria in place of the standard final rubric below. See [project choice, repository access and scoring](./Requirements#cybersecurity-projects) for the three program outcomes and how to earn partial credit. All other projects use the standard rubric. A private documentation index shared with the instructor counts as your project website.
+
+| Criterion | Points | What to show |
+| --- | ---: | --- |
+| Safeguards and evidence | 40 | Map each safeguard to a normal case and a failure case. Specify synthetic inputs, expected evidence and a pass condition. |
+| Policies and response | 30 | Walk through a simulated incident. State who makes each decision, what record they need and how to check recovery. |
+| People and rights | 30 | Test a user-facing safeguard for clarity and accessibility. Explain how the test avoids exposing personal information. |
+
 ## What to Do
 
 For the test plan, you will create a document that lists and describes all the tests that you will perform to validate your software project.  These will become unit tests, integration or output tests, and user acceptance test scripts (that a non-technical user could follow to validate the functionality of your project).

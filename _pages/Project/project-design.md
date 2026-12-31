@@ -173,6 +173,16 @@ tags:
   - project
   
 ---
+## Cybersecurity project rubric
+
+If you are doing a cybersecurity project, use these criteria in place of the standard final rubric below. See [project choice, repository access and scoring](./Requirements#cybersecurity-projects) for the three program outcomes and how to earn partial credit. All other projects use the standard rubric. A private documentation index shared with the instructor counts as your project website.
+
+| Criterion | Points | What to show |
+| --- | ---: | --- |
+| Safeguards and evidence | 40 | Trace a synthetic record through the design. Mark where a safeguard acts and how the system reports failure. |
+| Policies and response | 30 | Show which role can authorize an exception, what gets recorded and how ordinary service resumes. |
+| People and rights | 30 | Compare two design options. Explain how mistakes, workload or unequal access affect the choice and what information you avoid collecting. |
+
 ## What to Do
 
 The Objects/API Summary (formerly called the Design Report) is the second of the four graded project documents (Requirements, Objects/API Summary, Test Plan, and User Manual).  It is a catalog of the *things* your system is made of -- the classes/objects, the API endpoints or microservices, and the data schema -- and how your requirements map onto them.  Think of it as the document a new developer would read to learn what exists in your system and where each responsibility lives.

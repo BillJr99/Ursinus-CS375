@@ -41,9 +41,9 @@ jobs:
       matrix:
         python-version: ["3.9"]
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v6
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v6
         with:
           python-version: $&#123;&#123; matrix.python-version &#125;&#125;
       - name: Install dependencies
@@ -149,7 +149,7 @@ jobs:
       contents: read
       packages: write
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v6
       - name: Log in to the GitHub Container Registry
         uses: docker/login-action@v3
         with:

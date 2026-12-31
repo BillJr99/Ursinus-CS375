@@ -36,7 +36,7 @@ Some students will have seen SQL before and some will not. Slow down at the join
 | 2 | Alex | 25 |
 | 3 | Lee | 19 |
 
-**Do:** Open the [Express MySQL Example](https://www.billmongan.com/Ursinus-CS375-Spring2025/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS375%2Fgh-pages%2Ffiles%2Freplit%2FExpressMySQLExample.zip&title=Express%20MySQL%20Example) and draw a flow chart of the function calls in the program.
+**Do:** Open the [Express MySQL Example](https://www.billmongan.com/Ursinus-CS375/assets/code-viewer.html?zip=https%3A%2F%2Fraw.githubusercontent.com%2FBillJr99%2FUrsinus-CS375%2Fgh-pages%2Ffiles%2Freplit%2FExpressMySQLExample.zip&title=Express%20MySQL%20Example) and draw a flow chart of the function calls in the program.
 
 ## The SQL Join
 

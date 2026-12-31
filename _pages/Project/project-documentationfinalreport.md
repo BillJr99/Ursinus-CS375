@@ -196,6 +196,15 @@ In this manual, include the results of your test plans: execute your unit tests,
 
 Link the manual, technical documentation, reports and test results from the README in your private team repository. Give every teammate and the instructor access. Ask a teammate to open each link. You can earn full credit without making any material public.
 
+### Optional: publish your documentation
+
+Publishing earns no points. Before making the repository or any pages public, check the full commit history and every file for private information and material you lack permission to share. Get every team member's agreement. If anyone prefers to keep the project private, use the private index above.
+
+1. Put an `index.md` landing page and the Markdown reports you have permission to publish in the repository root or in `/docs`. Link the reports from the landing page.
+2. On GitHub, open **Settings**, then **Pages**. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select `main` and either `/ (root)` or `/docs` to match the folder you used. Click **Save**.
+4. When GitHub displays the site address, open it and test every link. You can include the site address alongside your private submission.
+
 ## What to Turn In
 
 Submit in Canvas the link to your documentation index, placed at the top of your submission.

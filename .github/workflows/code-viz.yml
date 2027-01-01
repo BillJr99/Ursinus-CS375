@@ -29,4 +29,4 @@ jobs:
     permissions:
       contents: write
       actions: write
-    uses: BillJr99/Ursinus-Boilerplate-Code/.github/workflows/code-viz.yml@main
+    uses: BillJr99/Ursinus-Boilerplate-Code/.github/workflows/code-viz.yml@pi/sem-ci-actions

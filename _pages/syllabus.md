@@ -376,6 +376,12 @@ schedule:
     title: "CI/CD with GitHub Actions and Docker"
     link: "Activities/liascript-cicd.md"
     liapage: true
+    deliverables:
+      - dtitle: "Homework Assignment: Standup Reflection First Draft Due"
+        dlink: "./Assignments/StandupReflection"
+        points: 9
+        rubricpath: "_pages/Assignments/assignment-standupreflection.md"
+        rubricsection: first_draft
     readings:
       - rtitle: "Activity: Reproducible Environments with Docker"
         rlink: "Activities/liascript-containers.md"
@@ -394,11 +400,6 @@ schedule:
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-standupreflection.md"
-      - dtitle: "Homework Assignment: Standup Reflection First Draft Due"
-        dlink: "./Assignments/StandupReflection"
-        points: 9
-        rubricpath: "_pages/Assignments/assignment-standupreflection.md"
-        rubricsection: first_draft
       - dtitle: "Software Test Plan: Test Plan First Draft Due"
         dlink: "./Project/TestPlan"
         points: 9

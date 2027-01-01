@@ -490,7 +490,7 @@ schedule:
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-securitycodereview.md"
-      - dtitle: "Cybersecurity Capstone (Optional Specialization) Handed Out"
+      - dtitle: "Cybersecurity Capstone (Specialization) Handed Out"
         dlink: "./Assignments/SecurityCapstone"
         points: 100
         submission_types: "written"
@@ -596,7 +596,7 @@ schedule:
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Project/project-documentationfinalreport.md"
-      - dtitle: "Cybersecurity Capstone (Optional Specialization) Due"
+      - dtitle: "Cybersecurity Capstone (Specialization) Due"
         dlink: "./Assignments/SecurityCapstone"
         points: 100
         submission_types: "written"

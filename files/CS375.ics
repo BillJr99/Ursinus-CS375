@@ -221,9 +221,9 @@ PRIORITY:3
 END:VEVENT
 BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc15
-DTSTAMP:20250319T000000Z
-DTSTART;VALUE=DATE:20250319
-SUMMARY:CS375 Software Engineering: Homework Assignment: Standup Reflection Due
+DTSTAMP:20250307T000000Z
+DTSTART;VALUE=DATE:20250307
+SUMMARY:CS375 Software Engineering: Homework Assignment: Standup Reflection First Draft Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -232,7 +232,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc16
 DTSTAMP:20250319T000000Z
 DTSTART;VALUE=DATE:20250319
-SUMMARY:CS375 Software Engineering: Homework Assignment: Standup Reflection First Draft Due
+SUMMARY:CS375 Software Engineering: Homework Assignment: Standup Reflection Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -313,7 +313,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc1f
 DTSTAMP:20250409T000000Z
 DTSTART;VALUE=DATE:20250409
-SUMMARY:CS375 Software Engineering: Cybersecurity Capstone (Optional Specialization) Handed Out
+SUMMARY:CS375 Software Engineering: Cybersecurity Capstone (Specialization) Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -421,7 +421,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc2b
 DTSTAMP:20250502T000000Z
 DTSTART;VALUE=DATE:20250502
-SUMMARY:CS375 Software Engineering: Cybersecurity Capstone (Optional Specialization) Due
+SUMMARY:CS375 Software Engineering: Cybersecurity Capstone (Specialization) Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3

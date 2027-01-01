@@ -312,7 +312,6 @@ The video below demonstrates how to create and add your ssh key to your github a
 <iframe width="560" height="315" src="https://www.youtube.com/embed/zl7fgkRjG_c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 #### Summary
-{: style="font-size:0.83em; font-weight:700; line-height:1.7; margin:1.67em 0"}
 
 In summary, you can execute the following commands to create an SSH Key.
 
@@ -363,7 +362,6 @@ Before git came along, repositories would often automatically sync to the remote
 It is strongly recommended that you **pull** from the repository with a `git pull` command prior to pushing your own commits using `git push` to resolve any conflicts that may exist.  More on this later.
 
 #### Removing Files
-{: style="font-size:0.83em; font-weight:700; line-height:1.7; margin:1.67em 0"}
 
 In addition to adding files, you can also remove files from the repository with ``git rm``.  You'll commit and push these changes just like with add operations.  
 

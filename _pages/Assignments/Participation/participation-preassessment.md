@@ -11,7 +11,7 @@ info:
     - To set personal participation goals for the course
   points: 10
   rubric:
-  - weight: !!int "20"
+  - weight: !!int "21"
     description: "Ways you are comfortable contributing"
     preemerging: "You describe no way you contribute to the class"
     beginning: "You comment on your participation but name no specific way (for example, message boards, chat, or answering in class)"
@@ -35,12 +35,12 @@ info:
     beginning: "You name an area but do not say what help you want"
     progressing: "You name one area and say what help you want"
     proficient: "You name one area, say what help you want, and say how you would like the chance to practice it"
-  - weight: !!int "6"
+  - weight: !!int "5"
     description: "Submitted on time"
-    preemerging: "The submission arrived after the deliverable closed (10 days past the due date, or in finals week), or never arrived, so it earns no credit"
-    beginning: "The submission arrived 5 to 10 days after the due date, so the late penalty of 10% per day is at least 50%"
-    progressing: "The submission arrived 1 to 4 days after the due date, so the late penalty of 10% per day applies"
-    proficient: "The submission is time-stamped on or before the due date and time, with no late penalty"
+    preemerging: "Not submitted before it closes, 10 days after the due date."
+    beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+    progressing: "Submitted up to one day late. The 10% late penalty also applies."
+    proficient: "Submitted on or before the due date and time."
   - weight: !!int "5"
     description: "Submission logistics"
     preemerging: "Nothing is in the place the course names for participation work (the class notebook or Canvas, as directed), or the grader cannot open what was submitted"

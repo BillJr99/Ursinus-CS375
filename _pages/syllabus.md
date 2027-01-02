@@ -490,11 +490,12 @@ schedule:
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-securitycodereview.md"
-      - dtitle: "Cybersecurity Capstone (Specialization) Handed Out"
+      - dtitle: "Cybersecurity Capstone (Specialization) First Draft Handed Out"
         dlink: "./Assignments/SecurityCapstone"
-        points: 100
+        points: 18
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-securitycapstone.md"
+        rubricsection: first_draft
     readings:
       - rtitle: "OWASP Top 10"
         rlink: "https://owasp.org/www-project-top-ten/"
@@ -535,11 +536,12 @@ schedule:
     date: "1"
     title: "Project Workshop"
     deliverables:
-      - dtitle: "User Manual: Manual and Documentation Handed Out"
+      - dtitle: "User Manual: Manual and Documentation First Draft Handed Out"
         dlink: "./Project/DocumentationFinalReport"
-        points: 100
+        points: 18
         submission_types: "written"
         rubricpath: "_pages/Project/project-documentationfinalreport.md"
+        rubricsection: first_draft
   - week: "12"
     date: "2"
     title: "Project Workshop"
@@ -575,6 +577,28 @@ schedule:
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
+      - dtitle: "Cybersecurity Capstone (Specialization) First Draft Due"
+        dlink: "./Assignments/SecurityCapstone"
+        points: 18
+        submission_types: "written"
+        rubricpath: "_pages/Assignments/assignment-securitycapstone.md"
+        rubricsection: first_draft
+      - dtitle: "Cybersecurity Capstone (Specialization) Handed Out"
+        dlink: "./Assignments/SecurityCapstone"
+        points: 100
+        submission_types: "written"
+        rubricpath: "_pages/Assignments/assignment-securitycapstone.md"
+      - dtitle: "User Manual: Manual and Documentation First Draft Due"
+        dlink: "./Project/DocumentationFinalReport"
+        points: 18
+        submission_types: "written"
+        rubricpath: "_pages/Project/project-documentationfinalreport.md"
+        rubricsection: first_draft
+      - dtitle: "User Manual: Manual and Documentation Handed Out"
+        dlink: "./Project/DocumentationFinalReport"
+        points: 100
+        submission_types: "written"
+        rubricpath: "_pages/Project/project-documentationfinalreport.md"
   - week: "14"
     date: "0"
     title: "Project Workshop"

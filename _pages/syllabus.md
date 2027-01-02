@@ -313,7 +313,7 @@ schedule:
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Project/project-requirements.md"
-      - dtitle: "Objects/API Summary: Summary Report Handed Out"
+      - dtitle: "Objects/API Summary Report Handed Out"
         dlink: "./Project/Design"
         points: 100
         submission_types: "written"
@@ -336,7 +336,7 @@ schedule:
         points: 10
         submission_types: "written"    
         rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
-      - dtitle: "Objects/API Summary: Summary Report First Draft Due"
+      - dtitle: "Objects/API Summary Report First Draft Due"
         dlink: "./Project/Design"
         points: 21
         rubricpath: "_pages/Project/project-design.md"
@@ -358,7 +358,7 @@ schedule:
     link: "Activities/liascript-testingcodecoverage.md"
     liapage: true
     deliverables:
-      - dtitle: "Objects/API Summary: Summary Report Due"
+      - dtitle: "Objects/API Summary Report Due"
         dlink: "./Project/Design"
         points: 100
         submission_types: "written"
@@ -391,9 +391,13 @@ schedule:
   - week: "8"
     date: "0"
     title: "Code Coverage"
+    link: "Activities/liascript-testingcodecoverage.md"
+    liapage: true
   - week: "8"
     date: "1"
     title: "Control Flow Coverage"
+    link: "Activities/liascript-testingcodecoverage.md"
+    liapage: true
     deliverables:
       - dtitle: "Homework Assignment: Standup Reflection Due"
         dlink: "./Assignments/StandupReflection"
@@ -536,7 +540,7 @@ schedule:
     date: "1"
     title: "Project Workshop"
     deliverables:
-      - dtitle: "User Manual: Manual and Documentation First Draft Handed Out"
+      - dtitle: "User Manual and Technical Documentation First Draft Handed Out"
         dlink: "./Project/DocumentationFinalReport"
         points: 18
         submission_types: "written"
@@ -588,13 +592,13 @@ schedule:
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-securitycapstone.md"
-      - dtitle: "User Manual: Manual and Documentation First Draft Due"
+      - dtitle: "User Manual and Technical Documentation First Draft Due"
         dlink: "./Project/DocumentationFinalReport"
         points: 18
         submission_types: "written"
         rubricpath: "_pages/Project/project-documentationfinalreport.md"
         rubricsection: first_draft
-      - dtitle: "User Manual: Manual and Documentation Handed Out"
+      - dtitle: "User Manual and Technical Documentation Handed Out"
         dlink: "./Project/DocumentationFinalReport"
         points: 100
         submission_types: "written"
@@ -615,7 +619,7 @@ schedule:
     date: "2"
     title: "Project Workshop"
     deliverables:
-      - dtitle: "User Manual: Manual and Documentation Due"
+      - dtitle: "User Manual and Technical Documentation Due"
         dlink: "./Project/DocumentationFinalReport"
         points: 100
         submission_types: "written"

@@ -50,9 +50,9 @@ info:
   - weight: !!int "16"
     description: "Syllabus lookup questions 6 to 10"
     preemerging: "None of your answers to questions 6 to 10 is correct"
-    beginning: "1 or 2 of your 5 answers are correct (help room, office hours, tutoring link, late reduction, flexible submission)"
+    beginning: "1 or 2 of your 5 answers are correct (help room, office hours, tutoring link, late reduction, Late Work Policy)"
     progressing: "3 or 4 of your 5 answers are correct"
-    proficient: "All 5 of your answers are correct: the help room location, your instructor's office hours, the tutoring sign-up link, the per-day late reduction, and how flexible submission works"
+    proficient: "All 5 of your answers are correct: the help room location, your instructor's office hours, the tutoring sign-up link, the per-day late reduction, and how the Late Work Policy works"
   - weight: !!int "10"
     description: "Syllabus Quiz completed"
     preemerging: "You did not take the Syllabus Quiz in Canvas"
@@ -149,7 +149,7 @@ Read [the course syllabus]({{ site.baseurl }}). Then **include your answers to t
 7.  When and where are my office hours?
 8.  What is the link to sign up for one-on-one tutoring with the Institute for Student Success?
 9.  What is the grade reduction per day for late work?
-10.  How does the flexible submission policy work?
+10.  How does the Late Work Policy work?
 <!--11.  What happens if you show up after the lecture has already started?-->
 <!--12.  Extra credit (+2) Send me a selfie of yourself inside of the help room.-->
 

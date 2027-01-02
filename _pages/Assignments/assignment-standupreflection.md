@@ -214,7 +214,7 @@ Submit the following in Canvas each time a reflection is due. The scrum lead for
 1. Your individual reflection, answering the six prompts above in order, as one document (Markdown or PDF).
 2. The group standup minutes for that week, as one Markdown file in the `minutes/` folder of your project repository, named by date. Submit the link to the file. The scrum lead writes it, and every member submits the same link.
 3. The Kanban screenshot that shows your Gantt chart tasks and their state, placed in or linked from your reflection.
-4. Leave out minutes from other weeks, old drafts, and unrelated screenshots. The first draft contains a shorter version of the same items.
+4. Leave out minutes from other weeks, old drafts, and unrelated screenshots. The schedule lists one weekly reflection as "First Draft Due"; that submission is the first draft, and the other listed "Due" dates are the weekly final reflections. The first draft contains a shorter version of the same items.
 
 Name your reflection clearly and use the same convention each week.
 

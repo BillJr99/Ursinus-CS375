@@ -169,7 +169,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc0f
 DTSTAMP:20250224T000000Z
 DTSTART;VALUE=DATE:20250224
-SUMMARY:CS375 Software Engineering: Objects/API Summary: Summary Report Handed Out
+SUMMARY:CS375 Software Engineering: Objects/API Summary Report Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -196,7 +196,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc12
 DTSTAMP:20250226T000000Z
 DTSTART;VALUE=DATE:20250226
-SUMMARY:CS375 Software Engineering: Objects/API Summary: Summary Report First Draft Due
+SUMMARY:CS375 Software Engineering: Objects/API Summary Report First Draft Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -205,7 +205,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc13
 DTSTAMP:20250305T000000Z
 DTSTART;VALUE=DATE:20250305
-SUMMARY:CS375 Software Engineering: Objects/API Summary: Summary Report Due
+SUMMARY:CS375 Software Engineering: Objects/API Summary Report Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -349,7 +349,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc23
 DTSTAMP:20250416T000000Z
 DTSTART;VALUE=DATE:20250416
-SUMMARY:CS375 Software Engineering: User Manual: Manual and Documentation First Draft Handed Out
+SUMMARY:CS375 Software Engineering: User Manual and Technical Documentation First Draft Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -421,7 +421,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc2b
 DTSTAMP:20250425T000000Z
 DTSTART;VALUE=DATE:20250425
-SUMMARY:CS375 Software Engineering: User Manual: Manual and Documentation First Draft Due
+SUMMARY:CS375 Software Engineering: User Manual and Technical Documentation First Draft Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -430,7 +430,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc2c
 DTSTAMP:20250425T000000Z
 DTSTART;VALUE=DATE:20250425
-SUMMARY:CS375 Software Engineering: User Manual: Manual and Documentation Handed Out
+SUMMARY:CS375 Software Engineering: User Manual and Technical Documentation Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -448,7 +448,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-03691d6afc2e
 DTSTAMP:20250502T000000Z
 DTSTART;VALUE=DATE:20250502
-SUMMARY:CS375 Software Engineering: User Manual: Manual and Documentation Due
+SUMMARY:CS375 Software Engineering: User Manual and Technical Documentation Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3

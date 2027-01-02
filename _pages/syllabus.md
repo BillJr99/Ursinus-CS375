@@ -230,7 +230,7 @@ schedule:
         rubricpath: "_pages/Assignments/asmt-warmup.md"
       - dtitle: "Software Requirements Report: Project Concept First Draft Due"
         dlink: "./Project/Requirements"
-        points: 9
+        points: 21
         rubricpath: "_pages/Project/project-requirements.md"
         rubricsection: first_draft
   - week: "1"
@@ -338,7 +338,7 @@ schedule:
         rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
       - dtitle: "Objects/API Summary: Summary Report First Draft Due"
         dlink: "./Project/Design"
-        points: 9
+        points: 21
         rubricpath: "_pages/Project/project-design.md"
         rubricsection: first_draft
     readings:
@@ -379,7 +379,7 @@ schedule:
     deliverables:
       - dtitle: "Homework Assignment: Standup Reflection First Draft Due"
         dlink: "./Assignments/StandupReflection"
-        points: 9
+        points: 18
         rubricpath: "_pages/Assignments/assignment-standupreflection.md"
         rubricsection: first_draft
     readings:
@@ -402,7 +402,7 @@ schedule:
         rubricpath: "_pages/Assignments/assignment-standupreflection.md"
       - dtitle: "Software Test Plan: Test Plan First Draft Due"
         dlink: "./Project/TestPlan"
-        points: 9
+        points: 21
         rubricpath: "_pages/Project/project-testplan.md"
         rubricsection: first_draft
   - week: "8"
@@ -528,7 +528,7 @@ schedule:
         rubricpath: "_pages/Assignments/Participation/participation-securityquiz.md"
       - dtitle: "Homework Assignment: Securing Your Software First Draft Due"
         dlink: "./Assignments/Security"
-        points: 9
+        points: 18
         rubricpath: "_pages/Assignments/assignment-security.md"
         rubricsection: first_draft
   - week: "12"

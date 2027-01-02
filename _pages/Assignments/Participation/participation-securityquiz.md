@@ -13,7 +13,7 @@ info:
     - To match common vulnerabilities to their OWASP Top 10 category and their defense
     - To distinguish authentication from authorization, hashing from encryption, and encoding from encryption
   rubric:
-  - weight: !!int "10"
+  - weight: !!int "11"
     description: "CIA triad (question 1)"
     preemerging: "You do not name the CIA triad"
     beginning: "You name one or two properties and give no attack examples"
@@ -55,12 +55,12 @@ info:
     beginning: "You name one letter and give no example"
     progressing: "You name two letters with their threats and give a general example"
     proficient: "You name two letters with their threats and give an example against the note-taking service from the MVC activity"
-  - weight: !!int "6"
+  - weight: !!int "5"
     description: "Submitted on time"
-    preemerging: "The submission arrived after the deliverable closed (10 days past the due date, or in finals week), or never arrived, so it earns no credit"
-    beginning: "The submission arrived 5 to 10 days after the due date, so the late penalty of 10% per day is at least 50%"
-    progressing: "The submission arrived 1 to 4 days after the due date, so the late penalty of 10% per day applies"
-    proficient: "The submission is time-stamped on or before the due date and time, with no late penalty"
+    preemerging: "Not submitted before it closes, 10 days after the due date."
+    beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+    progressing: "Submitted up to one day late. The 10% late penalty also applies."
+    proficient: "Submitted on or before the due date and time."
   - weight: !!int "5"
     description: "Submission logistics"
     preemerging: "Nothing is in the place the course names for participation activities (the class notebook or as instructed), or the grader cannot open what was submitted"

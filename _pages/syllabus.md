@@ -228,11 +228,6 @@ schedule:
         dlink: "./Assignments/Warmup"
         points: 10
         rubricpath: "_pages/Assignments/asmt-warmup.md"
-      - dtitle: "Software Requirements Report: Project Concept First Draft Due"
-        dlink: "./Project/Requirements"
-        points: 21
-        rubricpath: "_pages/Project/project-requirements.md"
-        rubricsection: first_draft
   - week: "1"
     date: "2"
     title: "Version Control with git"
@@ -252,11 +247,11 @@ schedule:
     title: "From Waterfall to Agile"
     link: "./files/software-engineering/04-software-processes.pdf"
     deliverables:
-      - dtitle: "Software Requirements Report: Project Concept Due"
+      - dtitle: "Software Requirements Report: Project Concept First Draft Due"
         dlink: "./Project/Requirements"
-        points: 100
-        submission_types: "written"
+        points: 21
         rubricpath: "_pages/Project/project-requirements.md"
+        rubricsection: first_draft
   - week: "3"
     date: "1"
     title: "Stakeholder-based Design"
@@ -290,6 +285,12 @@ schedule:
     readings:
       - rtitle: "MMM Chapter 2"
         rlink: false
+    deliverables:
+      - dtitle: "Software Requirements Report: Project Concept Due"
+        dlink: "./Project/Requirements"
+        points: 100
+        submission_types: "written"
+        rubricpath: "_pages/Project/project-requirements.md"
   - week: "4"
     date: "1"
     title: "Requirements Engineering"
@@ -336,11 +337,6 @@ schedule:
         points: 10
         submission_types: "written"    
         rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
-      - dtitle: "Objects/API Summary Report First Draft Due"
-        dlink: "./Project/Design"
-        points: 21
-        rubricpath: "_pages/Project/project-design.md"
-        rubricsection: first_draft
     readings:
       - rtitle: "DPE Textbook"
         rlink: false
@@ -352,17 +348,18 @@ schedule:
     date: "0"
     title: "User Acceptance Testing"
     link: "./files/software-engineering/11-testing-ci.pdf"
+    deliverables:
+      - dtitle: "Objects/API Summary Report First Draft Due"
+        dlink: "./Project/Design"
+        points: 21
+        rubricpath: "_pages/Project/project-design.md"
+        rubricsection: first_draft
   - week: "6"
     date: "1"
     title: "Unit and Output Testing"
     link: "Activities/liascript-testingcodecoverage.md"
     liapage: true
     deliverables:
-      - dtitle: "Objects/API Summary Report Due"
-        dlink: "./Project/Design"
-        points: 100
-        submission_types: "written"
-        rubricpath: "_pages/Project/project-design.md"    
       - dtitle: "Software Test Plan: Test Plan Handed Out"
         dlink: "./Project/TestPlan"
         points: 100
@@ -393,6 +390,12 @@ schedule:
     title: "Code Coverage"
     link: "Activities/liascript-testingcodecoverage.md"
     liapage: true
+    deliverables:
+      - dtitle: "Objects/API Summary Report Due"
+        dlink: "./Project/Design"
+        points: 100
+        submission_types: "written"
+        rubricpath: "_pages/Project/project-design.md"    
   - week: "8"
     date: "1"
     title: "Control Flow Coverage"
@@ -416,12 +419,6 @@ schedule:
     readings:
       - rtitle: "Refactoring Guru (Courtesy of Eugene Thompson)"
         rlink: "https://refactoring.guru/"
-    deliverables:
-      - dtitle: "Participation: First Self-Assessment Due"
-        dlink: "./Assignments/Participation/SelfAssessment"
-        points: 10
-        submission_types: "written"      
-        rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
   - week: "10"
     date: "0"
     title: "GUI"
@@ -433,6 +430,11 @@ schedule:
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-standupreflection.md"
+      - dtitle: "Participation: First Self-Assessment Due"
+        dlink: "./Assignments/Participation/SelfAssessment"
+        points: 10
+        submission_types: "written"      
+        rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
     readings:
       - rtitle: "User Interface Design Basics from usability.gov"
         rlink: "https://www.usability.gov/what-and-why/user-interface-design.html"
@@ -455,6 +457,11 @@ schedule:
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Project/project-testplan.md"
+      - dtitle: "Participation: Security Knowledge Check Handed Out"
+        dlink: "./Assignments/Participation/SecurityQuiz"
+        points: 10
+        submission_types: "written"
+        rubricpath: "_pages/Assignments/Participation/participation-securityquiz.md"
     readings:
       - rtitle: "Regli et al., A Reference Model for Agent-Based Systems"
         rlink: "https://tjkopena.com/publications/04926156.pdf"
@@ -484,11 +491,6 @@ schedule:
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-security.md"
-      - dtitle: "Participation: Security Knowledge Check Handed Out"
-        dlink: "./Assignments/Participation/SecurityQuiz"
-        points: 10
-        submission_types: "written"
-        rubricpath: "_pages/Assignments/Participation/participation-securityquiz.md"
       - dtitle: "Secure Code Review Assessment Handed Out"
         dlink: "./Assignments/SecurityCodeReview"
         points: 100
@@ -517,6 +519,12 @@ schedule:
         rlink: "https://onlineethics.org/cases/therac-25/therac-25-case-narrative"
       - rtitle: "THERAC-25: History's Worst Software Error by Kyle Hill"
         rlink: "https://www.youtube.com/watch?v=Ap0orGCiou8"
+    deliverables:
+      - dtitle: "Participation: Security Knowledge Check Due"
+        dlink: "./Assignments/Participation/SecurityQuiz"
+        points: 10
+        submission_types: "written"
+        rubricpath: "_pages/Assignments/Participation/participation-securityquiz.md"
   - week: "12"
     date: "0"
     title: "Project Workshop"
@@ -526,16 +534,6 @@ schedule:
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-standupreflection.md"
-      - dtitle: "Participation: Security Knowledge Check Due"
-        dlink: "./Assignments/Participation/SecurityQuiz"
-        points: 10
-        submission_types: "written"
-        rubricpath: "_pages/Assignments/Participation/participation-securityquiz.md"
-      - dtitle: "Homework Assignment: Securing Your Software First Draft Due"
-        dlink: "./Assignments/Security"
-        points: 18
-        rubricpath: "_pages/Assignments/assignment-security.md"
-        rubricsection: first_draft
   - week: "12"
     date: "1"
     title: "Project Workshop"
@@ -546,6 +544,16 @@ schedule:
         submission_types: "written"
         rubricpath: "_pages/Project/project-documentationfinalreport.md"
         rubricsection: first_draft
+      - dtitle: "Homework Assignment: Securing Your Software First Draft Due"
+        dlink: "./Assignments/Security"
+        points: 18
+        rubricpath: "_pages/Assignments/assignment-security.md"
+        rubricsection: first_draft
+      - dtitle: "Secure Code Review Assessment Due"
+        dlink: "./Assignments/SecurityCodeReview"
+        points: 100
+        submission_types: "written"
+        rubricpath: "_pages/Assignments/assignment-securitycodereview.md"
   - week: "12"
     date: "2"
     title: "Project Workshop"
@@ -558,16 +566,6 @@ schedule:
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-standupreflection.md"
-      - dtitle: "Homework Assignment: Securing Your Software Due"
-        dlink: "./Assignments/Security"
-        points: 100
-        submission_types: "written"
-        rubricpath: "_pages/Assignments/assignment-security.md"
-      - dtitle: "Secure Code Review Assessment Due"
-        dlink: "./Assignments/SecurityCodeReview"
-        points: 100
-        submission_types: "written"
-        rubricpath: "_pages/Assignments/assignment-securitycodereview.md"
       - dtitle: "Final Presentation: Code and Presentation Handed Out"
         dlink: "./Project/Presentation"
         points: 100
@@ -592,17 +590,16 @@ schedule:
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-securitycapstone.md"
-      - dtitle: "User Manual and Technical Documentation First Draft Due"
-        dlink: "./Project/DocumentationFinalReport"
-        points: 18
-        submission_types: "written"
-        rubricpath: "_pages/Project/project-documentationfinalreport.md"
-        rubricsection: first_draft
       - dtitle: "User Manual and Technical Documentation Handed Out"
         dlink: "./Project/DocumentationFinalReport"
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Project/project-documentationfinalreport.md"
+      - dtitle: "Homework Assignment: Securing Your Software Due"
+        dlink: "./Assignments/Security"
+        points: 100
+        submission_types: "written"
+        rubricpath: "_pages/Assignments/assignment-security.md"
   - week: "14"
     date: "0"
     title: "Project Workshop"
@@ -612,6 +609,12 @@ schedule:
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-peerreview.md"
+      - dtitle: "User Manual and Technical Documentation First Draft Due"
+        dlink: "./Project/DocumentationFinalReport"
+        points: 18
+        submission_types: "written"
+        rubricpath: "_pages/Project/project-documentationfinalreport.md"
+        rubricsection: first_draft
   - week: "14"
     date: "1"
     title: "Project Workshop"
@@ -619,16 +622,17 @@ schedule:
     date: "2"
     title: "Project Workshop"
     deliverables:
-      - dtitle: "User Manual and Technical Documentation Due"
-        dlink: "./Project/DocumentationFinalReport"
-        points: 100
-        submission_types: "written"
-        rubricpath: "_pages/Project/project-documentationfinalreport.md"
       - dtitle: "Cybersecurity Capstone (Specialization) Due"
         dlink: "./Assignments/SecurityCapstone"
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-securitycapstone.md"
+      - dtitle: "Peer Review: Peer Review Survey Due"
+        dlink: "./Assignments/PeerReview"
+        points: 10
+        submission_types: "written"
+            
+        rubricpath: "_pages/Assignments/assignment-peerreview.md"
   - week: "15"
     date: "0"
     title: "Project Workshop"
@@ -638,6 +642,11 @@ schedule:
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
+      - dtitle: "User Manual and Technical Documentation Due"
+        dlink: "./Project/DocumentationFinalReport"
+        points: 100
+        submission_types: "written"
+        rubricpath: "_pages/Project/project-documentationfinalreport.md"
   - week: "15"
     date: "1"
     title: "Project Workshop"
@@ -646,12 +655,6 @@ schedule:
         dlink: "./Project/Presentation"
         points: 100
         rubricpath: "_pages/Project/project-presentation.md"
-      - dtitle: "Peer Review: Peer Review Survey Due"
-        dlink: "./Assignments/PeerReview"
-        points: 10
-        submission_types: "written"
-            
-        rubricpath: "_pages/Assignments/assignment-peerreview.md"
 university:
   semester: "Spring"
   academicyear: "2024-25"

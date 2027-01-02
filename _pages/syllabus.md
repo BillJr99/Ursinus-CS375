@@ -457,6 +457,11 @@ schedule:
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Project/project-testplan.md"
+      - dtitle: "Participation: Security Knowledge Check Handed Out"
+        dlink: "./Assignments/Participation/SecurityQuiz"
+        points: 10
+        submission_types: "written"
+        rubricpath: "_pages/Assignments/Participation/participation-securityquiz.md"
     readings:
       - rtitle: "Regli et al., A Reference Model for Agent-Based Systems"
         rlink: "https://tjkopena.com/publications/04926156.pdf"
@@ -486,11 +491,6 @@ schedule:
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-security.md"
-      - dtitle: "Participation: Security Knowledge Check Handed Out"
-        dlink: "./Assignments/Participation/SecurityQuiz"
-        points: 10
-        submission_types: "written"
-        rubricpath: "_pages/Assignments/Participation/participation-securityquiz.md"
       - dtitle: "Secure Code Review Assessment Handed Out"
         dlink: "./Assignments/SecurityCodeReview"
         points: 100
@@ -585,12 +585,12 @@ schedule:
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-securitycapstone.md"
         rubricsection: first_draft
-      - dtitle: "Cybersecurity Capstone (Specialization) Final Draft Handed Out"
+      - dtitle: "Cybersecurity Capstone (Specialization) Handed Out"
         dlink: "./Assignments/SecurityCapstone"
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-securitycapstone.md"
-      - dtitle: "User Manual and Technical Documentation Final Draft Handed Out"
+      - dtitle: "User Manual and Technical Documentation Handed Out"
         dlink: "./Project/DocumentationFinalReport"
         points: 100
         submission_types: "written"
